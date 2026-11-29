@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "artikel-auto",
+  "checked_at": "2026-11-29T19:58:45.689Z",
+  "content_sha": "45272363e84698f2",
+  "hard_scan": "PASS",
+  "note": "automatisch aus dem Videopaket abgeleitet (artikel-auto.py)",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Text und Zahlen unveraendert aus Marcos gepruefter Videobeschreibung (/home/mbcap/incoming/videos/Shipping_Gas_Spezial/PAKET/yt-meta.json, Video MKblUGPD2nU)",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
