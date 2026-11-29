@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "artikel-auto",
+  "checked_at": "2026-11-29T16:31:08.263Z",
+  "content_sha": "9125fc8dbde11b16",
+  "hard_scan": "PASS",
+  "note": "automatisch aus dem Videopaket abgeleitet (artikel-auto.py)",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Text und Zahlen unveraendert aus Marcos gepruefter Videobeschreibung (/home/mbcap/incoming/videos/Shipping_Tanker/PAKET/yt-meta.json, Video d3Yf81JC5JQ)",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
