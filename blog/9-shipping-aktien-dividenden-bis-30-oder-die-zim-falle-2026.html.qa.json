@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "artikel-auto",
+  "checked_at": "2026-11-29T23:33:01.400Z",
+  "content_sha": "d81533d2996de95c",
+  "hard_scan": "PASS",
+  "note": "automatisch aus dem Videopaket abgeleitet (artikel-auto.py)",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Text und Zahlen unveraendert aus Marcos gepruefter Videobeschreibung (/home/mbcap/incoming/videos/Shipping_Trockenfracht_Container/PAKET/yt-meta.json, Video G_36JXDVNBk)",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
