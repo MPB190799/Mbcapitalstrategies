@@ -240,6 +240,35 @@
       </ul>
     </section>
 
+<!-- Growth CTA (monetization-agent, 01.12.2026) — Anmeldehinweis in meistbesuchtem Artikel; Muster = TORM/Pipeline-Teil2 -->
+<div class="mb-newsletter-cta" style="background:#0f0f1a;padding:24px 28px;border-radius:8px;border-left:4px solid #D4AF37;margin:36px 0;font-family:Outfit,sans-serif;">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+    <span style="color:#D4AF37;font-size:1.1rem;">&#x1F4CA;</span>
+    <h3 style="color:#D4AF37;margin:0;font-size:1rem;font-weight:700;">Dividenden &amp; Hard Assets &mdash; jede Woche kostenlos</h3>
+  </div>
+  <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;">Marcos Wochen-Insider: Shipping, Mining, Energie, REITs &amp; Dividenden &mdash; mit Quellensteuer- und YOC-Sicht. Jeden Sonntag, kein Spam, abmeldbar.</p>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <input type="email" autocomplete="email" id="mb-mid-email-quellensteuer" placeholder="deine@email.de" required
+      style="padding:11px 14px;border:1px solid #1e1e35;background:#080810;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
+    <button onclick="mbMidSubscribeQuellensteuer()" data-cta="newsletter-de-quellensteuer"
+      style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
+  </div>
+  <p id="mb-mid-msg-quellensteuer" style="color:#6b7a99;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
+  <p style="color:#6b7a99;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
+</div>
+<script>
+(function(){if(window._mbMidSubQuellensteuer)return;window._mbMidSubQuellensteuer=true;
+window.mbMidSubscribeQuellensteuer=function(){
+  var e=document.getElementById("mb-mid-email-quellensteuer"),m=document.getElementById("mb-mid-msg-quellensteuer");
+  var email=e?e.value.trim():"";
+  if(!email||!email.includes("@")){if(m){m.style.display="block";m.style.color="#ef4444";m.textContent="Bitte eine gueltige E-Mail eingeben.";}return;}
+  if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}
+  if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"blog-quellensteuer"});}
+  window.location.href = '/insider/?email=' + encodeURIComponent(email);
+};})();
+</script>
+<!-- END Growth CTA -->
+
   </article>
 </main>
 
