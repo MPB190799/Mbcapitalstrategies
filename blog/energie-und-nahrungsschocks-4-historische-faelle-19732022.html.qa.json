@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-01T14:44:00.876Z",
+  "content_sha": "1cc3a070abf23455",
+  "hard_scan": "PASS",
+  "note": "Entwurf aus Beschreibung und Transkript (artikel-auto.py --altbestand), freigegeben nach Pruefung",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Entwurf von content-qa gegen Videobeschreibung und Transkript geprueft (/home/mbcap/mb-evolution/output/blog-inhalte/quellen/uRwQddgjCTc.md, Video uRwQddgjCTc); Zahlen-Riegel: nur Zahlen aus der Quelle",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
