@@ -357,7 +357,7 @@
     .table-note { font-size: 0.8rem; color: rgba(255,255,255,0.5); margin-top: 0.5rem; }
     .table-wrapper { overflow-x: auto; }
   </style>
-  <section class="comparison-table-section">
+  <section class="comparison-table-section" id="vergleich">
     <p style="margin-bottom:0.5em;"><a href="/rohstoff-superzyklus-master.html">Öl & Gas Aktien — der komplette Investment-Guide</a></p>
 <h2>Tankeraktien 2026 im Vergleich – Kennzahlen auf einen Blick</h2>
     <div class="table-wrapper">
@@ -366,7 +366,7 @@
           <tr>
             <th>Aktie</th>
             <th>Kurs (USD)</th>
-            <th>Marktk.</th>
+            <th>Dividende 12 M.*</th>
             <th>Div.-Rendite*</th>
             <th>Segment</th>
             <th>Dividendenpolitik</th>
@@ -374,55 +374,55 @@
           </tr>
         </thead>
         <tbody>
-          <tr>
+          <tr data-ticker="TRMD">
             <td><strong>TORM (TRMD)</strong> <span style="display:inline-block;background:#d4af37;color:#0c0b09;font-size:0.62rem;font-weight:700;padding:2px 7px;border-radius:9px;margin-left:6px;vertical-align:middle;white-space:nowrap;">★ TOP-PICK PRODUKTENTANKER</span></td>
-            <td>~$26</td>
-            <td>$2,6 Mrd.</td>
-            <td>~7,7 %</td>
+            <td data-field="kurs">$35,38</td>
+            <td data-field="div12m">$5,15</td>
+            <td data-field="rendite">14,6 %</td>
             <td>Produkt (MR/LR)</td>
-            <td>Variable (FCF-basiert), $0,70/Q</td>
+            <td>Variable (FCF-basiert); zuletzt <span data-field="letzte">$1,35</span> je Aktie</td>
             <td>Mittel</td>
           </tr>
-          <tr>
+          <tr data-ticker="FRO">
             <td><strong>Frontline (FRO)</strong></td>
-            <td>~$31</td>
-            <td>$6,9–7,5 Mrd.</td>
-            <td>~12,8 %</td>
+            <td data-field="kurs">$49,42</td>
+            <td data-field="div12m">$5,99</td>
+            <td data-field="rendite">12,1 %</td>
             <td>VLCC / Suezmax</td>
-            <td>Variable (Quartal), $1,03/Q</td>
+            <td>Variable (Quartal); zuletzt <span data-field="letzte">$3,41</span> je Aktie</td>
             <td>Hoch</td>
           </tr>
-          <tr>
+          <tr data-ticker="TNK">
             <td><strong>Teekay Tankers (TNK)</strong></td>
-            <td>~$78</td>
-            <td>~$2,7 Mrd.</td>
-            <td>variabel</td>
+            <td data-field="kurs">$89,53</td>
+            <td data-field="div12m">$2,00</td>
+            <td data-field="rendite">2,2 %</td>
             <td>Aframax / Suezmax</td>
-            <td>Variable + Buybacks</td>
+            <td>Variable + Buybacks; zuletzt <span data-field="letzte">$0,25</span> je Aktie</td>
             <td>Mittel</td>
           </tr>
-          <tr>
+          <tr data-ticker="INSW">
             <td><strong>Int. Seaways (INSW)</strong></td>
-            <td>~$72</td>
-            <td>~$3,5 Mrd.</td>
-            <td>7–10 %</td>
+            <td data-field="kurs">$106,20</td>
+            <td data-field="div12m">$12,61</td>
+            <td data-field="rendite">11,9 %</td>
             <td>VLCC + MR + Aframax</td>
-            <td>Basis + Sonderdividende</td>
+            <td>Basis + Sonderdividende; zuletzt <span data-field="letzte">$5,05</span> je Aktie</td>
             <td>Mittel-Niedrig</td>
           </tr>
-          <tr>
+          <tr data-ticker="CMBT">
             <td><strong>CMB.TECH</strong></td>
-            <td>—</td>
-            <td>—</td>
-            <td>3–6 %</td>
+            <td data-field="kurs">$18,49</td>
+            <td data-field="div12m">$0,80</td>
+            <td data-field="rendite">4,3 %</td>
             <td>Mixed + Green Shipping</td>
-            <td>Wachstumsorientiert</td>
+            <td>Wachstumsorientiert; zuletzt <span data-field="letzte">$0,64</span> je Aktie</td>
             <td>Hoch</td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="table-note">*Kurse und Renditen sind Naherungswerte (Stand: 23. Maerz 2026). Dividendenrenditen bei Tankeraktien sind zyklisch und nicht garantiert. Keine Anlageberatung.</p>
+    <p class="table-note">*Schlusskurse vom <span data-field="stand">1. Dezember 2026</span>. „Dividende 12 M.“ = Summe der in den letzten 12 Monaten ausgeschütteten Dividenden je Aktie inkl. Sonderdividenden; Rendite = Dividende 12 M. ÷ Kurs. Quelle: Yahoo Finance, wöchentlich automatisch aktualisiert. Dividenden bei Tankeraktien sind variabel, zyklisch und nicht garantiert. Keine Anlageberatung.</p>
   </section>
 
   <!-- INTRO -->
@@ -491,7 +491,7 @@ window.mbMidSubscribe=function(){
 
     <!-- 1: TORM -->
     <h3>1️⃣ TORM (TRMD) – Produktentanker-Champion</h3>
-    <p><strong>Kurs:</strong> ~$26 | <strong>Marktk.:</strong> $2,6 Mrd. | <strong>Div.-Rendite:</strong> ~7,7 % | <strong>KGV:</strong> ~8,9x</p>
+    <p><strong>Kurs &amp; Rendite:</strong> <a href="#vergleich">aktuell in der Vergleichstabelle</a></p>
     <ul>
       <li>Größter boersennotierter Produktentanker-Betreiber (MR/LR-Flotte, ~90 Schiffe)</li>
       <li>Quartalsdividende: $0,698 (Ex-Datum: 12. Maerz 2026)</li>
@@ -510,7 +510,7 @@ window.mbMidSubscribe=function(){
 
     <!-- 2: Frontline -->
     <h3>2️⃣ Frontline (FRO) – VLCC-Gigant mit Rekord-Cashflow</h3>
-    <p><strong>Kurs:</strong> ~$31 | <strong>Marktk.:</strong> $6,9–7,5 Mrd. | <strong>Div.-Rendite:</strong> ~12,8 % | <strong>Q4-Dividende:</strong> $1,03/Aktie</p>
+    <p><strong>Kurs &amp; Rendite:</strong> <a href="#vergleich">aktuell in der Vergleichstabelle</a></p>
     <ul>
       <li>Einer der weltgroessten VLCC-Tanker-Betreiber (~82 Schiffe, moderne Flotte)</li>
       <li>Maximale Spot-Exponierung – profitiert direkt von VLCC-Raten über $200.000/Tag</li>
@@ -539,7 +539,7 @@ window.mbMidSubscribe=function(){
 
     <!-- 4: Teekay -->
     <h3>4️⃣ Teekay Tankers (TNK) – Schuldenfrei mit Rekord-Liquiditaet</h3>
-    <p><strong>Kurs:</strong> ~$78 | <strong>Marktk.:</strong> ~$2,7 Mrd. | <strong>Q4-Umsatz:</strong> $258,3 Mio. | <strong>Q4-Gewinn:</strong> $3,47/Aktie</p>
+    <p><strong>Kurs &amp; Rendite:</strong> <a href="#vergleich">aktuell in der Vergleichstabelle</a> | <strong>Q4-2025-Umsatz:</strong> $258,3 Mio. | <strong>Q4-2025-Gewinn:</strong> $3,47/Aktie</p>
     <ul>
       <li>Nettoverschuldung 2025 komplett eliminiert – $775 Mio. Liquiditaet zum Jahresstart 2026</li>
       <li>Q4-Umsatz von $258,3 Mio. deutlich über Analystenerwartungen</li>
@@ -553,7 +553,7 @@ window.mbMidSubscribe=function(){
 
     <!-- 5: INSW -->
     <h3>5️⃣ International Seaways (INSW) – Solider Allrounder</h3>
-    <p><strong>Kurs:</strong> ~$72 | <strong>Marktk.:</strong> ~$3,5 Mrd. | <strong>Div.-Rendite:</strong> 7–10 %</p>
+    <p><strong>Kurs &amp; Rendite:</strong> <a href="#vergleich">aktuell in der Vergleichstabelle</a></p>
     <ul>
       <li>Diversifizierte Flotte aus VLCCs, MR-Tankern und Aframax</li>
       <li>Kombination aus stabiler Basisdividende + Sonderdividenden in Hochphasen</li>
