@@ -23,9 +23,27 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 VERSION = 1
 LINK = f'<link rel="stylesheet" href="/assets/css/glass.css?v={VERSION}">'
 LINK_RE = re.compile(r'<link rel="stylesheet" href="/assets/css/glass\.css\?v=\d+">')
-BARE_CONSENT_RE = re.compile(
-    r'(</script>\s*\n)([ \t]*)(var mbcsExistingConsent = \(function\(\)\{.*?\}\)\(\);)[ \t]*\n'
-)
+BARE_CONSENT_LINE_RE = re.compile(r'^([ \t]*)(var mbcsExistingConsent = \(function\(\)\{.*?\}\)\(\);)[ \t]*$', re.M)
+# Inline-Skripte alter Kopfzeilen, die auf entfernte Nav-Elemente zugreifen -> null-sicher
+NAV_JS_RE = re.compile(r"document\.getElementById\('(navHamburger|navMobile|navToggle)'\)\.addEventListener\(")
+
+
+def outside_script(html, pos):
+    """True, wenn pos nicht innerhalb eines <script>…</script>-Blocks liegt."""
+    last_open = html.rfind('<script', 0, pos)
+    if last_open < 0:
+        return True
+    return html.rfind('</script>', last_open, pos) >= 0
+
+
+def fix_bare_consent(html):
+    out, last = [], 0
+    for m in BARE_CONSENT_LINE_RE.finditer(html):
+        if outside_script(html, m.start()):
+            out.append(html[last:m.start()] + m.group(1) + '<script>' + m.group(2) + '</script>')
+            last = m.end()
+    out.append(html[last:])
+    return ''.join(out)
 ORPHAN_EXCLUDE = ('insider/', 'newsletter/', 'earnings-archive/', 'community/', 'investingpro-', 'newsletter-sample', 'musterbericht-')
 SKIP_DIRS = {'.git', 'node_modules', '.claude', '.github'}
 
@@ -115,7 +133,8 @@ def process(path, rel):
     orig = html
 
     # Consent-Snippet reparieren
-    html = BARE_CONSENT_RE.sub(lambda m: f'{m.group(1)}{m.group(2)}<script>{m.group(3)}</script>\n', html)
+    html = fix_bare_consent(html)
+    html = NAV_JS_RE.sub(lambda m: "(document.getElementById('%s')||{addEventListener:function(){}}).addEventListener(" % m.group(1), html)
 
     # Verwaiste Seiten (ohne gemeinsames Stylesheet) an das Seitensystem anhängen:
     # Basis-Stylesheet, Nav-Platzhalter und nav.js (Navigation + Cookie-Banner).
@@ -130,14 +149,20 @@ def process(path, rel):
             html = html.replace('</head>', base_link + '\n</head>', 1)
         if not re.search(r'<(nav|header)[^>]*class="nav"', html):
             html = re.sub(r'(<body[^>]*>)', r'\1\n<nav class="nav"></nav>', html, count=1)
-        if 'nav.min.js' not in html and 'nav.js' not in html:
+        if not re.search(r'<script[^>]+src="[^"]*/nav(?:\.min)?\.js', html):
             html = html.replace('</body>', '<script src="/assets/js/nav.min.js" defer></script>\n</body>', 1)
 
     # Seiten mit eigener statischer Kopfzeile, aber ohne nav.js: kanonische Navigation,
     # Cookie-Banner und Autoren-Box fehlen dort. Kopfzeile -> Platzhalter, nav.js laden.
-    if 'nav.min.js' not in html and 'nav.js' not in html and not rel.startswith(ORPHAN_EXCLUDE):
-        html = replace_leading_nav(html, '<nav class="nav"></nav>')
-        html = html.replace('</body>', '<script src="/assets/js/nav.min.js" defer></script>\n</body>', 1)
+    # Kriterium ist das echte <script src> bzw. ein echtes nav.nav/header.nav-Element —
+    # nicht das Wort "nav.js", das auch in HTML-Kommentaren vorkommt.
+    if not rel.startswith(ORPHAN_EXCLUDE):
+        has_navjs = re.search(r'<script[^>]+src="[^"]*/nav(?:\.min)?\.js', html)
+        has_slot = re.search(r'<(nav|header)\b[^>]*class="nav"', html)
+        if not has_slot:
+            html = replace_leading_nav(html, '<nav class="nav"></nav>')
+        if not has_navjs:
+            html = html.replace('</body>', '<script src="/assets/js/nav.min.js" defer></script>\n</body>', 1)
 
     # Glass-CSS einbinden / Version aktualisieren
     if LINK_RE.search(html):

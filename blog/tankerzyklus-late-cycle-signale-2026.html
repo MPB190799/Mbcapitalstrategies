@@ -523,7 +523,7 @@ Veröffentlicht: 21.07.2026 &nbsp;·&nbsp; Von Marco Bozem &nbsp;·&nbsp; Katego
 
 <script src="/assets/js/nav.min.js" defer></script>
 <script>
-document.getElementById('navHamburger').addEventListener('click', function() {
+(document.getElementById('navHamburger')||{addEventListener:function(){}}).addEventListener('click', function() {
   var nav = document.getElementById('navMobile');
   var expanded = this.getAttribute('aria-expanded') === 'true';
   this.setAttribute('aria-expanded', !expanded);
