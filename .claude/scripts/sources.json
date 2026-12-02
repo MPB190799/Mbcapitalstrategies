@@ -654,5 +654,11 @@
   "name": "Südzucker",
   "rx": "S(?:ü|ue)dzucker",
   "url": "https://www.suedzucker.de/en/investor-relations"
+ },
+ "CCEC": {
+  "kind": "co",
+  "name": "Capital Clean Energy Carriers",
+  "rx": "Capital Clean Energy Carriers",
+  "url": "https://www.capitalcleanenergycarriers.com/"
  }
 }
