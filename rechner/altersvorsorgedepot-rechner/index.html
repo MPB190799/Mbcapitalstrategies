@@ -476,17 +476,23 @@ function drawChart(rows) {
 }
 
 function renderProviders() {
-  $('providers').innerHTML = PROVIDERS.map(pv => {
-    const href = pv.link || pv.url;
-    const rel = pv.link ? 'nofollow sponsored noopener' : 'noopener';
-    return `<div class="avd-prov${pv.featured ? ' featured' : ''}">
+  $('providers').innerHTML = PROVIDERS.map(pv => `<div class="avd-prov${pv.featured ? ' featured' : ''}">
       <span class="tag">${pv.tag}</span>
       <h3>${pv.name}</h3>
       <ul>${pv.points.map(t => `<li>${t}</li>`).join('')}</ul>
       <p class="open">${pv.open}</p>
-      <a class="btn" href="${href}" target="_blank" rel="${rel}">Zu ${pv.name}${pv.link ? ' *' : ''} →</a>
-    </div>`;
-  }).join('');
+    </div>`).join('');
+  // Button per DOM setzen (Affiliate-Link, sonst normale Anbieterseite)
+  document.querySelectorAll('#providers .avd-prov').forEach((box, i) => {
+    const pv = PROVIDERS[i];
+    const a = document.createElement('a');
+    a.className = 'btn';
+    a.href = pv.link || pv.url;
+    a.target = '_blank';
+    a.rel = pv.link ? 'nofollow sponsored noopener' : 'noopener';
+    a.textContent = 'Zu ' + pv.name + (pv.link ? ' *' : '') + ' →';
+    box.appendChild(a);
+  });
 }
 
 // Berufseinsteiger-Bonus automatisch vorschlagen, wenn Alter < 25
