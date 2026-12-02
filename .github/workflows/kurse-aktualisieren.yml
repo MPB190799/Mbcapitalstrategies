@@ -1,0 +1,48 @@
+# Wöchentliche Aktualisierung der Kurs-/Dividenden-Tabellen auf den Bestenlisten.
+# Skript: .claude/scripts/update-kurstabellen.py (Yahoo Finance, Sicherungen gegen
+# Ausreißer). Pusht nur, wenn sich Werte geändert haben, und stößt danach den Deploy an
+# (Pushes mit GITHUB_TOKEN lösen pages.yml nicht selbst aus; workflow_dispatch schon).
+name: Kurse aktualisieren
+
+on:
+  schedule:
+    - cron: '23 7 * * 6'   # samstags 07:23 UTC, nach US-Wochenschluss
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: kurse-aktualisieren
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Kurstabellen aktualisieren
+        run: python3 .claude/scripts/update-kurstabellen.py
+
+      - name: Änderungen committen und deployen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "Keine Kursänderungen."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bestenlisten
+          git commit -m "Kurse aktualisiert: Bestenlisten (update-kurstabellen.py)"
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              gh workflow run pages.yml --ref main
+              exit 0
+            fi
+            sleep $((i * 10))
+          done
+          echo "::warning::Push fehlgeschlagen – nächster Lauf holt es nach."

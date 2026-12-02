@@ -52,6 +52,13 @@ am meisten; massenhaft erzeugte Seiten ohne Mehrwert gelten als Spam („scaled 
 KI-Texte vor Veröffentlichung manuell faktenprüfen; keine Seiten pro Suchvariante. FAQ-Rich-Results
 gibt es seit 07.05.2026 nicht mehr, `llms.txt` ignoriert Google — beides ist kein Ranking-Hebel.
 
+**10. Kurstabellen werden automatisch gepflegt.** Zellen mit `data-ticker`/`data-field`
+(z. B. Tanker-Bestenliste) aktualisiert `.claude/scripts/update-kurstabellen.py` jeden Samstag
+(Workflow `kurse-aktualisieren.yml`, Quelle Yahoo Finance) — nie von Hand überschreiben. Aktuelle
+Kurse/Renditen gehören NUR in diese Tabellen, nicht in Fließtext, Karten, Title oder Meta
+(dort auf die Tabelle verweisen). Neue Bestenliste mit Kurstabelle → Zeilen markieren und die
+Seite in `PAGES` im Skript eintragen.
+
 **Automatisch abgesichert (läuft vor jedem Deploy, `.claude/scripts/post-publish.sh`):**
 `fix-names.py` → `add-sources.py` → `build-archiv.py` (DE). Das ersetzt die Regeln oben NICHT,
 sondern fängt nur bekannte Fehler ab.
