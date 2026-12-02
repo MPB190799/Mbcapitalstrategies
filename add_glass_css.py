@@ -20,7 +20,7 @@ import re
 import sys
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-VERSION = 2
+VERSION = 3
 LINK = f'<link rel="stylesheet" href="/assets/css/glass.css?v={VERSION}">'
 LINK_RE = re.compile(r'<link rel="stylesheet" href="/assets/css/glass\.css\?v=\d+">')
 BARE_CONSENT_LINE_RE = re.compile(r'^([ \t]*)(var mbcsExistingConsent = \(function\(\)\{.*?\}\)\(\);)[ \t]*$', re.M)
