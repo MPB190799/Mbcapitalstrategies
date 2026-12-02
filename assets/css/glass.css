@@ -296,6 +296,12 @@ html body .site-footer a:hover { color: var(--gold); }
 /* Breadcrumbs */
 html body .breadcrumbs, html body .breadcrumb { color: var(--text-muted); font-size: 0.86rem; }
 html body .breadcrumbs a, html body .breadcrumb a { color: var(--gold); }
+/* Brotkrumen als <ol>: horizontal mit "›" statt nummerierter Liste (Fix 02.12.2026) */
+html body .breadcrumbs ol, html body .breadcrumb ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
+html body .breadcrumbs ol li, html body .breadcrumb ol li { margin: 0; padding: 0; }
+html body .breadcrumbs ol li:not(:last-child)::after, html body .breadcrumb ol li:not(:last-child)::after { content: "›"; margin-left: 6px; color: var(--text-muted); }
+html body .breadcrumbs ol li:last-child::after, html body .breadcrumb ol li:last-child::after { content: none; }
+html body .breadcrumbs:has(> ol) { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
 
 /* Section-Label (Pill) */
 html body .section-label {
