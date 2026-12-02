@@ -12,7 +12,7 @@ This is **not** a JavaScript/Node.js application — it is a **static HTML site*
 |---|---|
 | Hosting | GitHub Pages (custom domain: `mbcapitalstrategies.com`) |
 | Language | Static HTML, inline CSS, vanilla JavaScript |
-| Font | Montserrat (Google Fonts, weights 400–800) |
+| Font | Outfit (Fließtext, H2–H4) + DM Serif Display (H1), selbst gehostet via `/fonts/fonts.css` |
 | Monetization | Google AdSense (`ca-pub-7097302643579933`) |
 | Analytics | Google Consent Mode v2 (DSGVO/GDPR compliant) |
 | Structured Data | JSON-LD (Schema.org: FAQPage, BreadcrumbList, BlogPosting, WebApplication, Organization, WebSite) |
@@ -201,7 +201,7 @@ Additional blog pages not in index filters: Toolbox/Broker review, Wise/Airalo t
 
 - **Dark theme** with gold (#d4af37) accents throughout
 - **Glassmorphism** cards with `backdrop-filter: blur()` and semi-transparent backgrounds
-- **Montserrat** font family (400–800 weights via Google Fonts)
+- **Outfit** für Fließtext/H2–H4, **DM Serif Display** für alle H1 (vereinheitlicht durch `glass.css`)
 - Gradient gold headings using `-webkit-background-clip: text`
 - Hover effects: `translateY(-6px)` lift with gold border glow
 - Reading progress bar on article pages (gold gradient, fixed top)
@@ -212,7 +212,7 @@ Additional blog pages not in index filters: Toolbox/Broker review, Wise/Airalo t
 | Class | Purpose |
 |---|---|
 | `.nav`, `.nav-inner`, `.nav-links` | Main sticky navigation bar |
-| `.nav-hamburger`, `.nav-mobile` | Mobile navigation (breakpoint: 700px) |
+| `.nav-hamburger`, `.nav-mobile` | Hamburger-Menü unter 1200px (Handy + Tablet; Tablet zweispaltig), eigener Scrollbereich |
 | `.dropdown`, `.dropdown-btn`, `.dropdown-content` | Dropdown menus in nav |
 | `.container`, `.page-wrapper` | Content wrapper (max-width: 960px) |
 | `.page-header` | Centered page title section with gold gradient |
@@ -243,6 +243,20 @@ Additional blog pages not in index filters: Toolbox/Broker review, Wise/Airalo t
 | `.reading-progress` | Reading progress bar (injected by nav.js) |
 
 ## Stylesheets
+
+### Glass Design System (`/assets/css/glass.css`) — seit Dezember 2026
+
+Einheitliche Design-Schicht für **alle Unterseiten** (nicht `index.html`). Wird als **letztes** Stylesheet vor `</head>` geladen:
+```html
+<link rel="stylesheet" href="/assets/css/glass.css?v=1">
+```
+- Vereinheitlicht Tokens (Gold `#d4af37`, BG `#06070b`), Typografie, Glas-Oberflächen (Karten, Boxen, Tabellen, Formulare, Buttons, Nav, Footer).
+- Selektoren beginnen mit `html body`, damit sie lokale Inline-`<style>`-Regeln schlagen. Neue Seiten brauchen **keine** eigenen Farb-Tokens mehr.
+- Responsive: Hamburger bis 1199px, Tabellen auf dem Handy horizontal scrollbar, `overflow-x: clip` gegen seitliches Scrollen.
+- Barrierefreiheit: `prefers-reduced-transparency` (feste Flächen), `prefers-reduced-motion`, `prefers-contrast`, `@supports`-Fallback ohne `backdrop-filter`, Fokus-Ringe, 44px Touch-Ziele. Echte Unschärfe (`backdrop-filter`) nur ab 700px (Handy-Performance).
+- **Rollout/Update:** `python3 add_glass_css.py` (idempotent). Bei CSS-Änderungen `VERSION` im Script erhöhen und erneut ausführen (Cache-Busting). Das Script hängt außerdem verwaiste Seiten (ohne `blog/styles`) an Nav + Stylesheet an und repariert den Consent-Snippet-Bug.
+- **Nicht** auf hellen Inline-Hintergründen (`#fff…`, `#f8f9fa`) bauen — das Theme ist durchgehend dunkel.
+
 
 There are **two main CSS sources** — pages use one or the other:
 
@@ -558,6 +572,8 @@ When adding new financial terms, add them to `terms.json` and regenerate the sit
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="/blog/styles.css?v=3">
+  <!-- Glass Design System: immer als LETZTES Stylesheet -->
+  <link rel="stylesheet" href="/assets/css/glass.css?v=1">
 
   <!-- JSON-LD: BlogPosting -->
   <script type="application/ld+json">
@@ -711,7 +727,7 @@ Self-contained (~1654 lines) with ALL styles inline. Features:
 ### Adding a New Blog Article
 1. Create `blog/<slug>.html` following the blog article template above
 2. Include favicon links, AdSense script, meta tags (title, description, author, canonical, OG, Twitter)
-3. Add `<link rel="stylesheet" href="/blog/styles.css?v=3">`
+3. Add `<link rel="stylesheet" href="/blog/styles.css?v=3">` and as LAST stylesheet `<link rel="stylesheet" href="/assets/css/glass.css?v=1">`
 4. Add JSON-LD `BreadcrumbList` schema (3 items: Startseite → Blog → Article)
 5. Add JSON-LD `BlogPosting` schema (or rely on nav.js auto-injection for legacy articles)
 6. Optionally add `FAQPage` schema (5 relevant Q&As for E-E-A-T)

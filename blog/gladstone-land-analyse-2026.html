@@ -198,58 +198,12 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
   <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
   <meta name="robots" content="index, follow"><!-- 05.09.2026 r23-guard: Berichtsperiode + Kennzahl + Zahl -->
+<link rel="stylesheet" href="/assets/css/glass.css?v=1">
 </head>
 
 <body>
 
-<header class="nav">
-  <div class="nav-inner">
-    <a href="/" class="nav-brand">
-      <picture><source srcset="/Logo.webp" type="image/webp"><img src="/Logo.webp" alt="MB Capital Strategies" width="40" height="40" fetchpriority="high"></picture>
-      <span>MB Capital Strategies</span>
-    </a>
-    <button class="nav-hamburger" id="navHamburger" aria-label="Menü öffnen" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="nav-links" aria-label="Hauptnavigation">
-      <a href="/">Startseite</a>
-      <a href="/depot-strategie/">Depot-Strategie</a>
-      <a href="/hard-asset-guide/">Hard Asset Guide</a>
-      <div class="dropdown">
-        <button class="dropdown-btn" aria-haspopup="true" aria-label="Themen-Menü öffnen">Themen &#9662;</button>
-        <div class="dropdown-content">
-          <a href="/shipping/">Shipping</a>
-          <a href="/midstream/">Pipelines / Midstream</a>
-          <a href="/mining-aktien/">Mining Aktien</a>
-          <a href="/upstream-aktien/">Upstream Aktien</a>
-          <hr>
-          <a href="/kategorien/high-yield-aktien.html">High-Yield Aktien</a>
-          <a href="/rohstoff-superzyklus-master.html">Rohstoff Superzyklus</a>
-        </div>
-      </div>
-      <a href="/blog/">Blog</a>
-      <a href="/toolbox.html">Toolbox</a>
-      <a href="/glossar/">Glossar</a>
-      <a href="/werbung.html">Partner</a>
-    </nav>
-  </div>
-  <nav class="nav-mobile" id="navMobile" aria-label="Mobile Navigation">
-    <a href="/">Startseite</a>
-    <a href="/depot-strategie/">Depot-Strategie</a>
-    <a href="/hard-asset-guide/">Hard Asset Guide</a>
-    <div class="mob-label">Themen</div>
-    <a href="/shipping/">Shipping</a>
-    <a href="/midstream/">Midstream / Pipelines</a>
-    <a href="/mining-aktien/">Mining Aktien</a>
-    <a href="/upstream-aktien/">Upstream Aktien</a>
-    <a href="/kategorien/high-yield-aktien.html">High-Yield Aktien</a>
-    <div class="mob-label">Content</div>
-    <a href="/blog/">Blog</a>
-    <a href="/toolbox.html">Toolbox</a>
-    <a href="/glossar/">Glossar</a>
-    <a href="/werbung.html">Werbung &amp; Partner</a>
-  </nav>
-</header>
+<nav class="nav"></nav>
 
 <style>
   .info-box{background:#1a1f2b;padding:14px;border-left:4px solid #d4af37;border-radius:8px;margin:22px 0}
@@ -624,5 +578,6 @@ Meine Position: Ich halte 37 St&uuml;ck und bin &minus;29,1&nbsp;% im Minus. Ich
   <div style="font-size:.72rem;color:#9aa0b8;margin-top:10px;">Premium-Tiefgang für 5 €/Monat · Jederzeit abbestellbar · Keine Anlageberatung</div>
 </div>
 
+<script src="/assets/js/nav.min.js" defer></script>
 </body>
 </html>
