@@ -25,7 +25,7 @@ jobs:
         uses: actions/checkout@v4
 
       # 2026-12-02: Neue (auch automatisch generierte) Artikel bekommen vor dem Veröffentlichen
-      # Glow-Design, Quellen-Box und einen Archiv-Eintrag. Idempotent; Fehler erzeugen nur eine
+      # Namenskorrektur, Quellen-Box und einen Archiv-Eintrag. Idempotent; Fehler erzeugen nur eine
       # Warnung und blockieren den Deploy nie. Details: .claude/scripts/post-publish.sh
       - name: Neue Artikel nachbearbeiten
         continue-on-error: true

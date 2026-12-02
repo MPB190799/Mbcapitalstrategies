@@ -712,7 +712,7 @@ Self-contained (~1654 lines) with ALL styles inline. Features:
 
 > **Automatik (seit 02.12.2026):** Vor jedem Deploy läuft `.claude/scripts/post-publish.sh`
 > (Schritt in `.github/workflows/pages.yml`): bekannte Firmennamen-Tippfehler korrigieren
-> (`fix-names.py`), Glow-Design einbinden (`apply-glow.py`), Quellen-Box mit verifizierten
+> (`fix-names.py`), Quellen-Box mit verifizierten
 > Primärquellen ergänzen (`add-sources.py` + `sources.json`), fehlende Artikel ins Blog-Archiv
 > eintragen (`build-archiv.py`). Neue Unternehmen → URL prüfen und in `sources.json` ergänzen;
 > neue Tippfehler → in `fix-names.py` ergänzen. Zahlen in Titel/H1/Meta müssen zur Tabelle der
