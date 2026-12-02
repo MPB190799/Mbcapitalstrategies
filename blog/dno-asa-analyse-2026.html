@@ -9,12 +9,12 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <!-- LCP-Critical-CSS: Inline Above-the-Fold styles (web-design-agent batch-167, LCP fix) -->
 <style>
-:root{--gold:#d4af37;--bg:#050508;--bg-soft:#0c0e16;--text:#f0f1f5;--text-muted:#9aa0b8;--radius:16px}
+:root{--gold:#d4af37;--bg:#0c0b09;--bg-soft:#151310;--text:#f0f1f5;--text-muted:#9aa0b8;--radius:16px}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:'Outfit',system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
 h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin:0 0 18px;line-height:1.1;letter-spacing:-0.02em}
-.nav,header.header{position:sticky;top:0;z-index:100;background:rgba(5,5,8,0.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(212,175,55,0.1)}
+.nav,header.header{position:sticky;top:0;z-index:100;background:rgba(12,11,9,0.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(212,175,55,0.1)}
 .nav-inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:60px}
 .nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
 .nav-brand span{color:var(--gold);font-weight:700;font-size:.9rem;letter-spacing:.02em;white-space:nowrap}
@@ -47,7 +47,7 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
   <meta name="twitter:image" content="https://mbcapitalstrategies.com/assets/og-energy.jpg">
 
   <!-- Critical inline CSS for LCP text render (Batch 137) -->
-<style>body{margin:0;background:#0f1115;color:#f0f4ff;font-family:system-ui,-apple-system,sans-serif}h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.25;color:#f0f4ff;margin:0 0 .5em}section.container{max-width:900px;margin:0 auto;padding:20px 16px}</style>
+<style>body{margin:0;background:#0c0b09;color:#f0f4ff;font-family:system-ui,-apple-system,sans-serif}h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.25;color:#f0f4ff;margin:0 0 .5em}section.container{max-width:900px;margin:0 auto;padding:20px 16px}</style>
 <link rel="preload" as="style" href="/blog/styles.min.css?v=5" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="/blog/styles.min.css?v=5"></noscript>
 
@@ -86,16 +86,16 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
 </script>
 
   <style>
-    .info-box{background:#1a1f2b;padding:14px;border-left:4px solid #d4af37;border-radius:8px;margin:22px 0}
+    .info-box{background:#1d1a15;padding:14px;border-left:4px solid #d4af37;border-radius:8px;margin:22px 0}
     .risk-box{background:#22151a;padding:14px;border-left:4px solid #ff6b6b;border-radius:8px;margin:22px 0}
-    .cta-box{background:#151821;padding:22px;border-radius:12px;border:1px solid rgba(212,175,55,.35);margin:40px 0}
+    .cta-box{background:#151310;padding:22px;border-radius:12px;border:1px solid rgba(212,175,55,.35);margin:40px 0}
     .cta-btn{display:inline-block;padding:12px 18px;background:#d4af37;color:#000;font-weight:700;border-radius:8px;text-decoration:none}
     .breadcrumbs{max-width:900px;margin:20px auto;font-size:.9rem;color:#aaa}
     .breadcrumbs a{color:#d4af37;text-decoration:none}
     .metrics-table{width:100%;border-collapse:collapse;margin:16px 0}
     .metrics-table td{padding:10px 14px;border-bottom:1px solid rgba(212,175,55,.12);font-size:.93rem}
     .metrics-table td:first-child{color:#d4af37;font-weight:600;width:45%}
-    .highlight-box{background:linear-gradient(135deg,#1a1f2b,#151821);padding:18px 20px;border-radius:10px;border:1px solid rgba(212,175,55,.4);margin:24px 0}
+    .highlight-box{background:linear-gradient(135deg,#1d1a15,#151310);padding:18px 20px;border-radius:10px;border:1px solid rgba(212,175,55,.4);margin:24px 0}
     .related-articles{background:rgba(212,175,55,.06);border:1px solid rgba(212,175,55,.2);border-radius:12px;padding:24px 28px;margin:40px 0}
     .related-articles h3{color:#d4af37;font-size:1rem;font-weight:700;margin:0 0 16px;letter-spacing:.04em;text-transform:uppercase}
     .related-articles ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
@@ -158,7 +158,7 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
 <!-- CLS-Ad-Reservation-Sweep 2026-07-10 web-design-agent: inline min-height fallback -- nav.js injects the same rule but only after defer-script execution, which reflows already-laid-out ins.adsbygoogle elements (late shift). Inline <style> in <head> guarantees the reserved space exists at first paint, zero visual change for filled slots. -->
 <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}[id^="google_anchor"],.gad-anchor-container{display:none!important}ins.adsbygoogle[data-anchor-shown="true"]{display:none!important}</style>
-<link rel="stylesheet" href="/assets/css/glow.css?v=1" data-mbg>
+<link rel="stylesheet" href="/assets/css/glass.css?v=2">
 </head>
 
 <body>
@@ -176,7 +176,7 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
 
 <h1>DNO ASA Aktie Analyse 2026 &ndash; 9,5 % Dividende &amp; Rekordproduktion: Vom Kurdistan-Zocker zum Nordsee-Player</h1>
 <!-- AEO Answer-First Block — Batch 214 -->
-<div class="aeo-block" style="background:#0e1117;border:1px solid rgba(212,175,55,0.35);border-radius:10px;padding:20px 24px;margin:16px 0 20px;font-size:0.95rem;line-height:1.65;color:#cfd6e6">
+<div class="aeo-block" style="background:#14120f;border:1px solid rgba(212,175,55,0.35);border-radius:10px;padding:20px 24px;margin:16px 0 20px;font-size:0.95rem;line-height:1.65;color:#cfd6e6">
   <p style="margin:0 0 10px"><strong style="color:#D4AF37">Ist DNO ASA 2026 als norwegischer Öl-Kleinproduzent eine Dividenden-Chance?</strong><br>
   DNO ASA (OSE: DNO) ist 2026 ein norwegisches Öl- und Gas-E&P-Unternehmen mit Fokus auf Kurdistan/Irak und Nordmeer mit 6–10% Dividendenrendite. Kurdistan-Assets (Tawke): Operativer Cashflow bei $4/Barrel Vollkosten – marginalstes Öl der Branche. Nordsee-Portfolio: ergänzende Stabilität. <a href="/blog/quellensteuer-kanada-australien.html">Quellensteuer</a> Norwegen: 25% (DE-Investoren können über DBA teilweise rückfordern). Risiko: Kurdistan-Zahlungsrisiken (SOMO/Kurdistan Regional Government), geopolitische Instabilität Irak. Fazit: High-Risk-High-Yield-Nischenposition für risikotolerante Energieinvestoren.</p>
 </div>
@@ -218,7 +218,7 @@ der Information und persönlichen Einordnung. Keine Kauf- oder Verkaufsempfehlun
 </div>
 
 <!-- MB Capital Insider — Growth CTA (Blog-Mitte, CF Worker) -->
-<div class="mb-newsletter-cta" style="background:#0f0f1a;padding:24px 28px;border-radius:8px;border-left:4px solid #D4AF37;margin:36px 0;font-family:Outfit,sans-serif;">
+<div class="mb-newsletter-cta" style="background:#12100d;padding:24px 28px;border-radius:8px;border-left:4px solid #D4AF37;margin:36px 0;font-family:Outfit,sans-serif;">
   <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
     <span style="color:#D4AF37;font-size:1.1rem;">&#x1F4CA;</span>
     <h3 style="color:#D4AF37;margin:0;font-size:1rem;font-weight:700;">Wochenr&#xFC;ckblick Hard Assets &amp; Dividenden &mdash; kostenlos</h3>
@@ -227,7 +227,7 @@ der Information und persönlichen Einordnung. Keine Kauf- oder Verkaufsempfehlun
 <p style="font-size:0.9em;color:#aaa;margin-top:8px"><em>Tipp: <a href="/tools/dividendenrechner.html">Dividende berechnen</a> — kostenlos und ohne Anmeldung.</em></p>
   <div style="display:flex;gap:8px;flex-wrap:wrap;">
     <input type="email" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
-      style="padding:11px 14px;border:1px solid #1e1e35;background:#080810;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
+      style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
     <button onclick="mbMidSubscribe()" data-cta="newsletter-de-mid"
       style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
   </div>
@@ -362,7 +362,7 @@ von Wertpapieren dar. Alle Angaben ohne Gewähr.
 <div class="cta-box" style="border-left:4px solid #d4af37;margin:28px 0;">
   <h3 style="margin:0 0 8px;color:#d4af37;">&#129518; Deine persönliche Dividendenrendite berechnen</h3>
   <p style="margin:0 0 12px;color:#cfd6e6;">Wie stark arbeitet dein eingesetztes Kapital wirklich? Der <strong>Yield-on-Cost-Rechner</strong> zeigt dir deine persönliche Rendite auf den Einstandskurs.</p>
-  <a href="/tools/yield-on-cost-rechner.html" style="display:inline-block;background:#d4af37;color:#0f1115;font-weight:700;padding:10px 22px;border-radius:6px;text-decoration:none;">Zum YOC-Rechner &rarr;</a>
+  <a href="/tools/yield-on-cost-rechner.html" style="display:inline-block;background:#d4af37;color:#0c0b09;font-weight:700;padding:10px 22px;border-radius:6px;text-decoration:none;">Zum YOC-Rechner &rarr;</a>
   <a href="/rechner/" style="display:inline-block;margin-left:10px;color:#d4af37;font-weight:600;text-decoration:none;font-size:0.9em;">Alle Rechner &rarr;</a>
 </div>
 
@@ -387,14 +387,14 @@ von Wertpapieren dar. Alle Angaben ohne Gewähr.
 <!-- Upstream Playlist -->
 <section style="max-width:980px;margin:40px auto;padding:0 16px;">
   <h2 style="color:#d4af37;font-size:1.4em;margin-bottom:12px;">&#128250; Upstream Analyse-Serie &ndash; alle Videos</h2>
-  <div style="border-radius:16px;overflow:hidden;border:1px solid rgba(212,175,55,.22);background:#0d0f13;box-shadow:0 10px 26px rgba(0,0,0,.28);"><iframe loading="lazy" width="100%" height="380" src="https://www.youtube.com/embed/videoseries?list=PLb7T0VuyV9dei7BFRgzB7nRBy4ZYCAl6Q" title="MB Capital Strategies – Upstream Öl & Gas Analyse-Serie" allowfullscreen style="border-radius:12px;border:1px solid #d4af37;"></iframe>
+  <div style="border-radius:16px;overflow:hidden;border:1px solid rgba(212,175,55,.22);background:#12100d;box-shadow:0 10px 26px rgba(0,0,0,.28);"><iframe loading="lazy" width="100%" height="380" src="https://www.youtube.com/embed/videoseries?list=PLb7T0VuyV9dei7BFRgzB7nRBy4ZYCAl6Q" title="MB Capital Strategies – Upstream Öl & Gas Analyse-Serie" allowfullscreen style="border-radius:12px;border:1px solid #d4af37;"></iframe>
     <div class="yt-label">MB Capital Strategies – Upstream Öl & Gas Analyse-Serie</div>
 </div>
   </div>
 
 <!-- ======================== MB CAPITAL INSIDER NEWSLETTER ======================== -->
 <!-- Internal: EBITDA Glossar -->
-<div style="background:#0d1117;border:1px solid rgba(212,175,55,0.3);border-radius:8px;padding:12px 16px;margin:16px 0;">
+<div style="background:#14120f;border:1px solid rgba(212,175,55,0.3);border-radius:8px;padding:12px 16px;margin:16px 0;">
   <p style="margin:0 0 6px;color:#9aa6c0;font-size:0.85rem;">Begriff: <a href="/glossar/ebitda.html" style="color:#D4AF37;font-weight:600;">EBITDA erklärt →</a></p>
 </div>
 
@@ -408,7 +408,7 @@ von Wertpapieren dar. Alle Angaben ohne Gewähr.
   <p style="color:#9aa6c0;font-size:0.87rem;line-height:1.6;margin:0 0 16px;">Im Premium-Newsletter: Dividenden-Sicherheitscheck (FCF-Coverage, Payout-Ratio, Schuldenstand) für Marcos Depot-Positionen — direkt am Quartalstag, bevor der Markt einpreist. Nächste Ausgabe: TORM + FLEX LNG (11.06.2026). Ab 5 €/Monat, kündbar monatlich.</p>
   <a href="/newsletter/?utm_source=blog&utm_medium=cta&utm_campaign=dno-asa-analyse-2026"
      style="display:inline-block;padding:11px 24px;background:#D4AF37;color:#000;font-weight:700;border-radius:4px;text-decoration:none;font-size:0.88rem;">Earnings-Insider testen →</a>
-<div class="related-read" style="background:#1a1a2e;border-left:3px solid #D4AF37;padding:12px 16px;margin:12px 0;border-radius:4px;"><strong style="color:#D4AF37;">Zum Thema:</strong> <a href="../energie-aktien/index.html" style="color:#f0f4ff;text-decoration:none;">Öl-Gas-Upstream Aktien</a></div>
+<div class="related-read" style="background:#1d1a15;border-left:3px solid #D4AF37;padding:12px 16px;margin:12px 0;border-radius:4px;"><strong style="color:#D4AF37;">Zum Thema:</strong> <a href="../energie-aktien/index.html" style="color:#f0f4ff;text-decoration:none;">Öl-Gas-Upstream Aktien</a></div>
 Ab 5 €/Monat · Keine Anlageberatung · Abmeldung jederzeit</p>
 </div>
 <!-- END Premium-CTA -->
@@ -544,6 +544,5 @@ von Wertpapieren dar. Alle Angaben ohne Gewähr.
   ]
 }
 </script>
-<script src="/assets/js/glow.js?v=1" defer data-mbg></script>
 </body>
 </html>

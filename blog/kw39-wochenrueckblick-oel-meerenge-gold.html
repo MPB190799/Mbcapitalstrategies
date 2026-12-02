@@ -36,7 +36,7 @@
   </script>
 
   <style>
-    :root { --gold: #D4AF37; --dark: #080810; --bg: #0f0f1a; --text: #e8e8e8; }
+    :root { --gold: #D4AF37; --dark: #0c0b09; --bg: #12100d; --text: #e8e8e8; }
     body { font-family: 'Outfit', system-ui, sans-serif; background: var(--bg); color: var(--text); max-width: 760px; margin: 0 auto; padding: 2rem 1.5rem; line-height: 1.7; }
     h1 { font-size: 1.8em; border-bottom: 2px solid var(--gold); padding-bottom: 0.5em; color: #fff; }
     h2 { font-size: 1.3em; margin-top: 2em; color: var(--gold); }
@@ -51,9 +51,11 @@
     .disclosure { background: rgba(255,255,255,0.04); padding: 1rem; border-radius: 6px; font-size: 0.88em; color: #999; margin-top: 3rem; }
     .source-ref { font-size: 0.82em; color: #777; }
   </style>
-<link rel="stylesheet" href="/assets/css/glow.css?v=1" data-mbg>
+<link rel="stylesheet" href="/blog/styles.min.css?v=5">
+<link rel="stylesheet" href="/assets/css/glass.css?v=2">
 </head>
 <body>
+<nav class="nav"></nav>
 
 <article>
 <h1>KW39 Wochenrückblick (21.–27. September 2026): Öl stürzt ab, Gold verliert Boden — was die Meerenge antreibt</h1>
@@ -125,14 +127,14 @@
 <strong>Quellen dieses Artikels:</strong> Yahoo Finance Chart-API (^GSPC, BZ=F, CL=F, GC=F, ^TNX), FRED (SP500, DCOILBRENTEU, DGS10), Kitco (Gold Spot 25.09.), stockanalysis.com (Dividenden-Tabellen), Hellenic Shipping News (25./26.09.2026). Alle Zahlen mit ≥2 Quellen verifiziert; Einzelpfade dokumentiert.
 </div>
 
-<div class="video-zur-analyse" style="margin:32px 0;padding:16px;background:#1a1a2e;border-left:4px solid #D4AF37;border-radius:4px;">
+<div class="video-zur-analyse" style="margin:32px 0;padding:16px;background:#1d1a15;border-left:4px solid #D4AF37;border-radius:4px;">
   <a href="https://www.youtube.com/watch?v=yWtAHp_F9FA" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:14px;text-decoration:none;">
     <img src="https://i.ytimg.com/vi/yWtAHp_F9FA/hqdefault.jpg" alt="Öl fällt 8,6 % — während die Meerenge brannte / KW39" width="160" height="90" style="border-radius:4px;flex-shrink:0;">
     <span style="color:#ccc;font-size:0.9rem;"><strong style="color:#D4AF37;">Video zur Analyse:</strong><br>Öl fällt 8,6 % — während die Meerenge brannte / KW39</span>
   </a>
 </div>
 
-<div class="author-box" style="display:flex;align-items:center;gap:16px;margin:40px 0;padding:20px;background:#1a1a2e;border-left:4px solid #D4AF37;border-radius:4px;">
+<div class="author-box" style="display:flex;align-items:center;gap:16px;margin:40px 0;padding:20px;background:#1d1a15;border-left:4px solid #D4AF37;border-radius:4px;">
   <picture><source srcset="/assets/marco-profile.webp" type="image/webp"><img src="/assets/marco-profile.webp" alt="Marco Bozem — MB Capital Strategies" width="64" height="64" style="border-radius:50%;flex-shrink:0;" loading="lazy"></picture>
   <div>
     <p style="margin:0 0 4px;font-weight:700;color:#D4AF37;">Marco Bozem</p>
@@ -144,7 +146,7 @@
 <div style="margin:32px 0;padding:24px;background:linear-gradient(135deg,rgba(212,175,55,.08),rgba(26,26,46,.9));border:1px solid rgba(212,175,55,.25);border-radius:12px;">
   <div style="font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:#d4af37;margin-bottom:8px;font-weight:600;">📬 Wochen-Insider — kostenlos</div>
   <p style="margin:0 0 12px;line-height:1.5;color:#e0e1e8;font-size:.95rem;">Jeden Sonntagmorgen die wichtigsten Dividenden-, Rohstoff- und Shipping-Themen der Woche — direkt in dein Postfach.</p>
-  <a href="/insider/?utm_source=blog&utm_medium=cta-box&utm_campaign=nw-growth" style="display:inline-block;padding:12px 24px;background:#d4af37;color:#050508;text-decoration:none;border-radius:6px;font-weight:700;font-size:.9rem;">Kostenlos abonnieren →</a>
+  <a href="/insider/?utm_source=blog&utm_medium=cta-box&utm_campaign=nw-growth" style="display:inline-block;padding:12px 24px;background:#d4af37;color:#0c0b09;text-decoration:none;border-radius:6px;font-weight:700;font-size:.9rem;">Kostenlos abonnieren →</a>
   <div style="font-size:.72rem;color:#9aa0b8;margin-top:10px;">Premium-Tiefgang für 5 €/Monat · Jederzeit abbestellbar · Keine Anlageberatung</div>
 </div>
 
@@ -158,6 +160,33 @@
 <!-- VideoObject NICHT einfügen — R23: Blog ist eigenständig -->
 
 <p class="footer-bmc" style="margin:14px 0 0;font-size:.85em;opacity:.85;text-align:center">☕ Wenn dir die Analysen helfen, kannst du sie hier unterstützen: <a href="https://buymeacoffee.com/mbcapitalstrategies" target="_blank" rel="noopener" style="color:var(--gold,#D4AF37)">buymeacoffee.com/mbcapitalstrategies</a></p>
-<script src="/assets/js/glow.js?v=1" defer data-mbg></script>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>MB Capital Strategies</h4>
+      <a href="/">Startseite</a>
+      <a href="/ueber-marco-bozem/">Über Marco Bozem</a>
+      <a href="/depot-strategie/">Depot-Strategie</a>
+    </div>
+    <div class="footer-col">
+      <h4>Inhalte &amp; Tools</h4>
+      <a href="/blog/">Alle Analysen</a>
+      <a href="/rechner/">Finanzrechner</a>
+      <a href="/glossar/">Glossar</a>
+    </div>
+    <div class="footer-col">
+      <h4>Rechtliches</h4>
+      <a href="/impressum.html">Impressum</a>
+      <a href="/datenschutz.html">Datenschutz</a>
+      <a href="/affiliate-offenlegung.html">Affiliate-Offenlegung</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 MB Capital Strategies &middot; Marco Bozem</span>
+    <span>Keine Anlageberatung &middot; Alle Angaben ohne Gewähr</span>
+  </div>
+</footer>
+
+<script src="/assets/js/nav.min.js" defer></script>
 </body>
 </html>
