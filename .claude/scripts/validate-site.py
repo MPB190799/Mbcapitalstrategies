@@ -132,8 +132,8 @@ def check_internal_links(filepath, content):
     links = re.findall(r'href=["\'](/[^"\'#]*)["\']', content)
     broken = []
     for link in links:
-        # Normalisiere Link
-        link_path = link.rstrip('/')
+        # Normalisiere Link (Query-String wie ?v=5 für Cache-Busting ignorieren)
+        link_path = link.split('?', 1)[0].rstrip('/')
         if link_path == '':
             continue
 
