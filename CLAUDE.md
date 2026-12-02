@@ -59,6 +59,12 @@ Kurse/Renditen gehören NUR in diese Tabellen, nicht in Fließtext, Karten, Titl
 (dort auf die Tabelle verweisen). Neue Bestenliste mit Kurstabelle → Zeilen markieren und die
 Seite in `PAGES` im Skript eintragen.
 
+**11. Depot-Tabellen werden automatisch gepflegt.** Zellen mit `data-depot`/`data-depot-field`
+(Depot-Tabellen auf `bestenlisten/tankeraktien.html`, `bestenlisten/mining-aktien.html`, EN `pages/mining-stocks.html`,
+Spans „größte Position“/„Stand“) aktualisiert `.claude/scripts/update-depot.py` jeden Sonntag aus Parqet
+(geplante Claude-Sitzung mit Parqet-Connector) — nie von Hand überschreiben. Eigene Positionen und Offenlegungen
+nur mit Parqet-Daten belegen, nie aus dem Gedächtnis oder aus alten Artikeln.
+
 **Automatisch abgesichert (läuft vor jedem Deploy, `.claude/scripts/post-publish.sh`):**
 `fix-names.py` → `add-sources.py` → `build-archiv.py` (DE). Das ersetzt die Regeln oben NICHT,
 sondern fängt nur bekannte Fehler ab.
