@@ -24,6 +24,13 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # 2026-12-02: Neue (auch automatisch generierte) Artikel bekommen vor dem Veröffentlichen
+      # Namenskorrektur, Quellen-Box und einen Archiv-Eintrag. Idempotent; Fehler erzeugen nur eine
+      # Warnung und blockieren den Deploy nie. Details: .claude/scripts/post-publish.sh
+      - name: Neue Artikel nachbearbeiten
+        continue-on-error: true
+        run: bash .claude/scripts/post-publish.sh
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
