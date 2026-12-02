@@ -20,7 +20,7 @@ import re
 import sys
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-VERSION = 1
+VERSION = 2
 LINK = f'<link rel="stylesheet" href="/assets/css/glass.css?v={VERSION}">'
 LINK_RE = re.compile(r'<link rel="stylesheet" href="/assets/css/glass\.css\?v=\d+">')
 BARE_CONSENT_LINE_RE = re.compile(r'^([ \t]*)(var mbcsExistingConsent = \(function\(\)\{.*?\}\)\(\);)[ \t]*$', re.M)
@@ -44,6 +44,32 @@ def fix_bare_consent(html):
             last = m.end()
     out.append(html[last:])
     return ''.join(out)
+FOOTER_HTML = """<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>MB Capital Strategies</h4>
+      <a href="/">Startseite</a>
+      <a href="/ueber-marco-bozem/">Über Marco Bozem</a>
+      <a href="/depot-strategie/">Depot-Strategie</a>
+    </div>
+    <div class="footer-col">
+      <h4>Inhalte &amp; Tools</h4>
+      <a href="/blog/">Alle Analysen</a>
+      <a href="/rechner/">Finanzrechner</a>
+      <a href="/glossar/">Glossar</a>
+    </div>
+    <div class="footer-col">
+      <h4>Rechtliches</h4>
+      <a href="/impressum.html">Impressum</a>
+      <a href="/datenschutz.html">Datenschutz</a>
+      <a href="/affiliate-offenlegung.html">Affiliate-Offenlegung</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 MB Capital Strategies &middot; Marco Bozem</span>
+    <span>Keine Anlageberatung &middot; Alle Angaben ohne Gewähr</span>
+  </div>
+</footer>"""
 ORPHAN_EXCLUDE = ('insider/', 'newsletter/', 'earnings-archive/', 'community/', 'investingpro-', 'newsletter-sample', 'musterbericht-')
 SKIP_DIRS = {'.git', 'node_modules', '.claude', '.github'}
 
@@ -163,6 +189,15 @@ def process(path, rel):
             html = replace_leading_nav(html, '<nav class="nav"></nav>')
         if not has_navjs:
             html = html.replace('</body>', '<script src="/assets/js/nav.min.js" defer></script>\n</body>', 1)
+
+    # Impressum muss überall leicht erreichbar sein: Seiten ohne Impressum-Link
+    # bekommen den Standard-Footer (statisch, nicht per JS).
+    if 'impressum' not in html.lower() and '</body>' in html:
+        idx = html.rfind('</body>')
+        # vor die abschließenden <script>-Tags setzen, falls vorhanden
+        tail = re.search(r'(\s*<script[^>]*>(?:</script>)?\s*)*</body>', html[:idx + 7])
+        pos = tail.start() if tail else idx
+        html = html[:pos] + '\n' + FOOTER_HTML + '\n' + html[pos:]
 
     # Glass-CSS einbinden / Version aktualisieren
     if LINK_RE.search(html):
