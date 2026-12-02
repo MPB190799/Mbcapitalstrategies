@@ -46,6 +46,9 @@ Titel ≤ 60 Zeichen und eindeutig (Hauptseiten: „Tankeraktien“ = `bestenlis
 
 **8. Design nicht anfassen.** Keine eigenen Navigationen, Inline-Designs oder Design-Skripte
 einbauen; das Design kommt zentral aus dem Designsystem. `apply-glow.py` nicht ausführen.
+**Ausnahme (Marco 02.12.2026): `/quartalsberichte/`** behält sein eigenes, einheitliches Layout
+(gleicher Aufbau, gleiche Farben je Bericht) aus `earnings-pipeline/publish_seo_articles.py` — nicht auf
+`glass.css`/`nav.js` umbauen. Mengen-Schutz dort: nur nach Faktencheck-PASS, höchstens 5 Nachprüfungen pro Lauf.
 
 **9. Google-Grundsätze (offiziell, geprüft 02.12.2026).** Vertrauen (E-E-A-T) zählt bei Finanzthemen
 am meisten; massenhaft erzeugte Seiten ohne Mehrwert gelten als Spam („scaled content abuse“);
