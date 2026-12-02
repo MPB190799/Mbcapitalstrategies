@@ -214,6 +214,10 @@ def process(path, rel):
     html = WARM_RE.sub(lambda m: '#' + WARM_MAP[m.group(1).lower()], html)
     html = re.sub(r'rgba\(\s*5\s*,\s*5\s*,\s*8\s*,', 'rgba(12,11,9,', html)
 
+    # Verwaiste Tags der stillgelegten Glow-Schicht entfernen (Dateien existieren nicht mehr)
+    html = re.sub(r'\n?<link[^>]+/assets/css/glow\.css[^>]*>', '', html)
+    html = re.sub(r'\n?<script[^>]+/assets/js/glow\.js[^>]*></script>', '', html)
+
     # Glass-CSS einbinden / Version aktualisieren
     if LINK_RE.search(html):
         html = LINK_RE.sub(LINK, html)
