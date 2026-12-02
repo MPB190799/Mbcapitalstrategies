@@ -70,6 +70,17 @@ FOOTER_HTML = """<footer class="site-footer">
     <span>Keine Anlageberatung &middot; Alle Angaben ohne Gewähr</span>
   </div>
 </footer>"""
+
+# Kühle Blau-Schwarz-Töne älterer Vorlagen -> warme Startseiten-Palette (nur dunkle Flächenfarben)
+WARM_MAP = {
+    '0d1117': '14120f', '0e1117': '14120f', '0f1115': '0c0b09', '1a1a2e': '1d1a15',
+    '151821': '151310', '0f0f1a': '12100d', '1a1d23': '1d1a15', '080810': '0c0b09',
+    '1a1f2b': '1d1a15', '050508': '0c0b09', '0c0e16': '151310', '111420': '1a1712',
+    '161719': '151310', '0e0f11': '0c0b09', '1e2022': '1d1a15', '26292c': '26221b',
+    '0d1127': '14120f', '0a0a14': '0c0b09', '0d0f13': '12100d', '0f1822': '151310',
+}
+WARM_RE = re.compile(r'#(' + '|'.join(WARM_MAP) + r')\b', re.I)
+
 ORPHAN_EXCLUDE = ('insider/', 'newsletter/', 'earnings-archive/', 'community/', 'investingpro-', 'newsletter-sample', 'musterbericht-')
 SKIP_DIRS = {'.git', 'node_modules', '.claude', '.github'}
 
@@ -198,6 +209,10 @@ def process(path, rel):
         tail = re.search(r'(\s*<script[^>]*>(?:</script>)?\s*)*</body>', html[:idx + 7])
         pos = tail.start() if tail else idx
         html = html[:pos] + '\n' + FOOTER_HTML + '\n' + html[pos:]
+
+    # Warme Palette auch in fest einprogrammierten Inline-/Seiten-Stilen
+    html = WARM_RE.sub(lambda m: '#' + WARM_MAP[m.group(1).lower()], html)
+    html = re.sub(r'rgba\(\s*5\s*,\s*5\s*,\s*8\s*,', 'rgba(12,11,9,', html)
 
     # Glass-CSS einbinden / Version aktualisieren
     if LINK_RE.search(html):
