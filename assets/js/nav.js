@@ -138,7 +138,8 @@
     s.src = 'https://www.googletagmanager.com/gtag/js?id=G-J1NWEPPKNE';
     document.head.appendChild(s);
   };
-  if (!window.__mbGaCfg && !document.querySelector('script[src*="googletagmanager.com/gtag"]')) {
+  var mbHatCfg = (window.dataLayer || []).some(function (x) { return x && x[0] === 'config'; });
+  if (!window.__mbGaCfg && !mbHatCfg) {
     window.__mbGaCfg = true;
     window.gtag('js', new Date());
     window.gtag('config', 'G-J1NWEPPKNE', { anonymize_ip: true });
