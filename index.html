@@ -49,7 +49,6 @@
      loading it as a normal blocking stylesheet costs a few ms of render delay but collapses the
      "unstyled -> ruled -> swapped" chain into a single "ruled (fallback) -> swapped" step -- the
      standard, much smaller font-display:swap reflow. No visual change, verified via Playwright. -->
-<link rel="preconnect" href="https://www.clarity.ms" crossorigin>
 <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
 
@@ -76,12 +75,10 @@
        Kandidaten (est. 323ms LCP-Ersparnis). Kein Ad-Netzwerk-Domain (pagead2/doubleclick) -> löst NICHT den
        CMP-Trigger-vor-Hero-Bug vom 15.06., der nur bei Ad-Script-Domains auftrat. Nur DNS+TLS-Handshake vorab,
        kein Request-Vorzug. -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- CWV-Fix 2026-07-31 web-design-agent: Lighthouse "uses-rel-preconnect" (live DE-Home,
        mobil) nennt www.clarity.ms als fehlenden Preconnect-Kandidaten (~219ms Ersparnis).
        Microsoft Clarity ist kein Ad-/CMP-Netzwerk (anders als pagead2/doubleclick, siehe
        06-15-Fix oben) -- kein Risiko, den CMP-vor-Hero-Bug erneut auszulösen. -->
-  <link rel="preconnect" href="https://www.clarity.ms" crossorigin>
   <!-- CWV-Fix 2026-08-03 web-design-agent PROBIERT+VERWORFEN (Eskalation 29.07, LCP-Plateau
        6.9-7.0s): Lighthouses eigene Simulation nannte "Preconnect zu www.googletagmanager.com"
        als groessten Kandidaten (450ms LCP geschaetzt) -- live nachgemessen (fetch-cwv.py,
