@@ -129,16 +129,21 @@
   // ── Google Analytics 4 (loaded AFTER consent defaults are set) ──
   // Guard: skip if page already has a GTM/GA4 script tag (blog pages load it in <head>).
   // Prevents double GA4 initialisation and duplicate HTTP request on blog pages.
-  if (!document.querySelector('script[src*="googletagmanager.com/gtag"]')) {
-    (function() {
-      var s = document.createElement('script');
-      s.async = true;
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-J1NWEPPKNE';
-      document.head.appendChild(s);
-      window.gtag('js', new Date());
-      window.gtag('config', 'G-J1NWEPPKNE', { anonymize_ip: true });
-    })();
+  /* DSGVO 03.12.2026: gtag.js wird erst nach Einwilligung geladen (window.mbLoadGA). Ohne Zustimmung
+     geht keine Anfrage an Google. Die Konfiguration steht in der Warteschlange und greift beim Nachladen. */
+  window.mbLoadGA = window.mbLoadGA || function () {
+    if (document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) return;
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-J1NWEPPKNE';
+    document.head.appendChild(s);
+  };
+  if (!window.__mbGaCfg && !document.querySelector('script[src*="googletagmanager.com/gtag"]')) {
+    window.__mbGaCfg = true;
+    window.gtag('js', new Date());
+    window.gtag('config', 'G-J1NWEPPKNE', { anonymize_ip: true });
   }
+  if (existingConsent === 'granted') { window.mbLoadGA(); }
 
   /* ── Boot ── */
   /* Pages marked with data-luxe-v3="1" on <html> manage their own nav,
