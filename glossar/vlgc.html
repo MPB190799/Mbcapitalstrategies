@@ -206,7 +206,7 @@
     if(!email||!email.includes("@")){if(m){m.style.display="block";m.style.color="#ef4444";m.textContent="Bitte gültige E-Mail eingeben.";}return;}
     if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}
     // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
-    window.location.href = '/insider/?email=' + encodeURIComponent(email);
+    try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
   };})();
   </script>
 

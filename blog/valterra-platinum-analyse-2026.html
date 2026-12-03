@@ -380,7 +380,7 @@ window.mbMidSubscribe=function(){
   if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}
   if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"blog-mid"});}
   // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
-  window.location.href = '/insider/?email=' + encodeURIComponent(email);
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
 };})();
 </script>
 <!-- END Growth CTA -->

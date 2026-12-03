@@ -335,7 +335,7 @@
   </div>
 </div>
 <script>(function(){if(window._mbShippingDef)return;window._mbShippingDef=true;window.mbShippingSubscribe=function(){var e=document.getElementById('shipping-nl-email'),m=document.getElementById('shipping-nl-msg'),email=e?e.value.trim():'';if(!email||!email.includes('@')){if(m)m.textContent='Bitte eine gültige E-Mail eingeben.';return;}if(m)m.textContent='Wird angemeldet...';// Worker entfernt 2026-10-04 — Brevo Form auf /insider/
-  window.location.href = '/insider/?email=' + encodeURIComponent(email);};})();</script>
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */};})();</script>
 
 <div style="margin:32px 0;padding:16px 20px;background:rgba(212,175,55,0.08);border-left:3px solid #D4AF37;border-radius:4px;">
   <p style="margin:0 0 8px;font-size:0.85rem;color:#D4AF37;font-weight:600;text-transform:uppercase;letter-spacing:0.05em;">Weiterführende Analysen</p>

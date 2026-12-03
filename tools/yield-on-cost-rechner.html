@@ -1380,7 +1380,7 @@
     if (!email || !email.includes('@')) { if (msg) msg.textContent = 'Bitte gueltige E-Mail eingeben.'; return; }
     if (msg) msg.textContent = '...';
     // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
-  window.location.href = '/insider/?email=' + encodeURIComponent(email);
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
   }
 
   function toggleFaq(el) {

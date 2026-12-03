@@ -278,7 +278,7 @@ function mbCtaNlSubs(){
   var guard=localStorage.getItem('yoc_nl_subscribed');
   if(guard){if(msg)msg.textContent='Du bist bereits eingetragen.';return;}
   // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
-  window.location.href = '/insider/?email=' + encodeURIComponent(email);
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
 }
 </script>
 
@@ -333,7 +333,7 @@ function mbCtaNlSubs(){
       if(!email||!email.includes('@')){if(msg){msg.style.display='block';msg.style.color='#ef4444';msg.textContent='Bitte gültige E-Mail eingeben.';}return;}
       if(msg){msg.style.display='block';msg.style.color='#D4AF37';msg.textContent='Anmeldung...';}
       // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
-  window.location.href = '/insider/?email=' + encodeURIComponent(email);
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
     };
   }
 })();

@@ -199,7 +199,7 @@ window.mbMidSubscribe=function(){
   if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}
   if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"blog-mid"});}
   // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
-  window.location.href = '/insider/?email=' + encodeURIComponent(email);
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
 };})();
 </script>
 <!-- END Growth CTA -->
@@ -376,7 +376,7 @@ window.mbMidSubscribe=function(){
   </div>
 </div>
 <script>(function(){if(window._mbOpecDef)return;window._mbOpecDef=true;window.mbOpecSubscribe=function(){var e=document.getElementById('opec-nl-email'),m=document.getElementById('opec-nl-msg'),email=e?e.value.trim():'';if(!email||!email.includes('@')){if(m)m.textContent='Bitte eine gültige E-Mail eingeben.';return;}if(m)m.textContent='Wird angemeldet...';// Worker entfernt 2026-10-04 — Brevo Form auf /insider/
-  window.location.href = '/insider/?email=' + encodeURIComponent(email);};})();</script>
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */};})();</script>
 
 <!-- Premium Dual-Block -->
 <div style="background:linear-gradient(135deg,#0d0d1a,#1a1225);border:1px solid rgba(212,175,55,0.35);border-left:4px solid #D4AF37;border-radius:8px;padding:24px 28px;margin:16px 0 32px;font-family:Outfit,sans-serif;">

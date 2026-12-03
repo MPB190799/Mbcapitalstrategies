@@ -502,6 +502,8 @@
 (function(){
   var params = new URLSearchParams(window.location.search);
   var emailFromUrl = params.get('email');
+  try { if (!emailFromUrl) emailFromUrl = sessionStorage.getItem('mbcs_email'); sessionStorage.removeItem('mbcs_email'); } catch(e) {}
+  if (params.get('email') && window.history && history.replaceState) { history.replaceState(null, '', location.pathname); } /* DSGVO 03.12.2026 */
   if(emailFromUrl) {
     document.querySelectorAll('input[name="EMAIL"]').forEach(function(inp){
       inp.value = decodeURIComponent(emailFromUrl);
