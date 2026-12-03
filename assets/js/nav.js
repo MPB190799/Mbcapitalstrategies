@@ -753,6 +753,8 @@
         'ad_user_data':       'granted',
         'ad_personalization': 'granted'
       });
+      /* DSGVO 03.12.2026: Google Analytics erst jetzt nachladen */
+      if (window.mbLoadGA) { window.mbLoadGA(); }
       /* Clarity: consent erteilt → Aufzeichnung freischalten */
       if (window.clarity) { window.clarity('consent', true); }
       banner.remove();
