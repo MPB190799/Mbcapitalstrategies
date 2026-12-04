@@ -340,7 +340,8 @@
     Sendinblue SAS, 106 boulevard Haussmann, 75008 Paris, Frankreich. Die Anmeldung erfolgt im
     Double-Opt-In-Verfahren. Es werden ausschließlich die Daten gespeichert, die zur Zustellung
     notwendig sind (E-Mail-Adresse, optional Name) sowie technische Versand-Metadaten (Öffnungs-/Klick-
-    Zeitstempel zur Qualitätsmessung). Eine Abmeldung ist jederzeit über den Link in jeder E-Mail oder
+    Zeitstempel zur Qualitätsmessung). Zusätzlich speichern wir, über welchen Kanal die Anmeldung kam (zum Beispiel „youtube“ oder „blog“),
+    um zu sehen, welche Inhalte für Leser nützlich sind. Dabei werden keine weiteren Personendaten erhoben. Eine Abmeldung ist jederzeit über den Link in jeder E-Mail oder
     durch formlose Mail an uns möglich. Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung).
     Mit Brevo besteht ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO.
   </p>
@@ -370,9 +371,9 @@
 
   <h2>11. Infrastruktur (Cloudflare)</h2>
   <p>
-    Der Webhook zur Synchronisation zwischen Stripe und Brevo läuft als Cloudflare Worker bei
+    Die Newsletter-Anmeldung und der Webhook zur Synchronisation zwischen Stripe und Brevo laufen als Cloudflare Worker bei
     <a href="https://www.cloudflare.com/de-de/privacypolicy/" target="_blank" rel="noopener">Cloudflare, Inc.</a>
-    Cloudflare verarbeitet hierbei kurzzeitig E-Mail-Adressen und Subscription-Status-Daten zur
+    Cloudflare verarbeitet hierbei kurzzeitig E-Mail-Adressen, die Anmeldequelle und Subscription-Status-Daten zur
     Weiterleitung an Brevo. Mit Cloudflare besteht ein Auftragsverarbeitungsvertrag nach Art. 28 DSGVO.
   </p>
 

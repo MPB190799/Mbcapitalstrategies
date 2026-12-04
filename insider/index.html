@@ -498,6 +498,54 @@
   })();
 </script>
 <script>
+/* Funnel 04.12.2026: Quelle der Anmeldung (ref / utm_source+utm_campaign / Verweis-Seite) wird als
+   Brevo-Merkmal SOURCE gespeichert (nur Kanalname, keine weiteren Personendaten). Anmeldung laeuft ueber den
+   eigenen Cloudflare-Worker mit Double-Opt-In. Faellt der Worker aus, geht das Formular wie bisher an Brevo.
+   Rueckweg: diesen Block entfernen. */
+(function(){
+  var W='https://mb-newsletter-subscribe.mbcapitalstrategies.workers.dev/subscribe';
+  var p=new URLSearchParams(window.location.search), src=p.get('ref')||p.get('src')||'';
+  if(!src && p.get('utm_source')) src=p.get('utm_source')+(p.get('utm_campaign')?'-'+p.get('utm_campaign'):'');
+  try{ if(src) sessionStorage.setItem('mbcs_ref',src); else src=sessionStorage.getItem('mbcs_ref')||''; }catch(e){}
+  if(!src){
+    var r=document.referrer||'';
+    if(/youtube\.com|youtu\.be/.test(r)) src='youtube';
+    else if(/linkedin\./.test(r)) src='linkedin';
+    else if(/reddit\./.test(r)) src='reddit';
+    else if(/spotify\.|podcasts\.apple/.test(r)) src='podcast';
+    else if(/google\.|bing\.|duckduckgo\./.test(r)) src='suche';
+    else if(r.indexOf(location.host)>-1) src='intern';
+    else src=r?'extern':'direkt';
+  }
+  src=src.toLowerCase().replace(/[^a-z0-9_-]+/g,'-').slice(0,80);
+  document.querySelectorAll('form.signup-form-large').forEach(function(f){
+    var placement=f.closest('.hero')?'hero':'anmelden';
+    f.addEventListener('submit',function(ev){
+      if(f.getAttribute('data-fallback')==='1') return;
+      ev.preventDefault();
+      var inp=f.querySelector('input[name="EMAIL"]'), btn=f.querySelector('button[type="submit"]');
+      if(btn) btn.disabled=true;
+      fetch(W,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:inp?inp.value:'',source:'insider-'+placement+'-'+src})})
+        .then(function(r){return r.json();})
+        .then(function(d){
+          if(!d) throw new Error('leer');
+          var msg=document.createElement('p');
+          msg.setAttribute('role','status');
+          msg.style.cssText='margin:12px 0 0;padding:14px 16px;border-radius:6px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.45);line-height:1.5';
+          if(d.ok){
+            msg.textContent='Fast geschafft! Bitte bestätige deine Anmeldung über den Link in der E-Mail, die gerade kommt (auch im Spam-Ordner nachsehen). Danach bekommst du sofort dein Gratis-PDF.';
+            f.replaceWith(msg);
+          } else if(/bereits/.test(d.msg||'')){
+            msg.textContent='Diese E-Mail-Adresse ist schon eingetragen. Der nächste Insider kommt am Sonntag.';
+            f.replaceWith(msg);
+          } else { throw new Error(d.msg||'fehler'); }
+        })
+        .catch(function(){ f.setAttribute('data-fallback','1'); if(btn) btn.disabled=false; f.submit(); });
+    });
+  });
+})();
+</script>
+<script>
 /* Autofill email from URL param (?email=...) — prevents double-entry for homepage redirect */
 (function(){
   var params = new URLSearchParams(window.location.search);
