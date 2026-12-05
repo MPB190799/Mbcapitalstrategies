@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "artikel-auto",
+  "checked_at": "2026-12-05T08:28:29.657Z",
+  "content_sha": "400ec9d3ec7b3d19",
+  "hard_scan": "PASS",
+  "note": "automatisch aus dem Videopaket abgeleitet (artikel-auto.py)",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Text und Zahlen unveraendert aus Marcos gepruefter Videobeschreibung (veroeffentlichte YouTube-Beschreibung (Live-Abruf), Video MSkO5fMr2Rc)",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
