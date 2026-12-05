@@ -91,7 +91,7 @@
     gtag('js', new Date());
   var mbcsExistingConsent = (function(){ try { return localStorage.getItem('mbcs_consent_v1'); } catch(e) { return null; } })();
     gtag('consent', 'default', {'ad_storage':(mbcsExistingConsent === 'granted' ? 'granted' : 'denied'),'analytics_storage':(mbcsExistingConsent === 'granted' ? 'granted' : 'denied'),'ad_user_data':(mbcsExistingConsent === 'granted' ? 'granted' : 'denied'),'ad_personalization':(mbcsExistingConsent === 'granted' ? 'granted' : 'denied')});
-    gtag('config', 'G-J1NWEPPKNE');
+    gtag('config', 'G-J1NWEPPKNE');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;if(!a)return;try{gtag('event','affiliate_click',{link_host:a.hostname,link_url:a.href.slice(0,200),page_path:location.pathname});}catch(_){}},true);
   </script>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/gf-QGYvz_MVcBeNP4NJtEtq.woff2" crossorigin>
   <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
