@@ -58,6 +58,9 @@ Exit-Codes: 0 = sauber · 1 = Verstoß · 2 = nicht pruefbar (Datei fehlt/unbeka
 Als pre-push-Hook (im Website-Repo .git/hooks/pre-push):
   python3 /home/mbcap/mb-evolution/scripts/r23-guard.py --repo "$PWD" --strict || exit 1
 """
+import datetime
+import hashlib
+import json
 import os
 import re
 import sys
@@ -503,6 +506,61 @@ def main():
                 gated += 1
             elif status in ("sample", "approved"):
                 samples += 1
+
+        # WIEDERHOLER-STOPEL (06.12.2026, Auftrag a-20261204T110523Z / MBC-81769):
+        # distribution-agent hat denselben R23-Sperrfrist-Blocker am 05.12. FÜNFMAL verifiziert
+        # statt EINMAL eskaliert und den Lauf zu beenden (Regel seit 01.12. in
+        # knowledge/fach/distribution-agent.md GELERNTE REGELN — als Text ignoriert).
+        # Mechanik: jede blockierte Datei (VIOLATION oder gated) wird pro Slug + Tag gezählt;
+        # ab der 3. Verifikation desselben Blockers am selben Tag beendet sich der Guard mit
+        # Exit 4 und STOPP-Anweisung, statt erneut "Blocker bestätigt" zu liefern.
+        # Reset bei geänderter Datei (anderes SHA) — ein reparierter Artikel darf neu geprüft werden.
+        WD_STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "data", "r23-wiederholungen.json")
+        wd_state_path = os.path.normpath(WD_STATE)
+        try:
+            wd = json.load(open(wd_state_path, encoding="utf-8")) if os.path.isfile(wd_state_path) else {}
+        except Exception:
+            wd = {}
+        heute = datetime.date.today().isoformat()
+        blocked_paths = [p for p in explicit_files
+                         if os.path.isfile(p) and p.lower().endswith((".html", ".htm"))]
+        stop_slugs = []
+        for path in blocked_paths:
+            try:
+                html_wd = open(path, encoding="utf-8", errors="replace").read()
+            except Exception:
+                continue
+            res_wd = scan_file(path)
+            if not res_wd or res_wd[0] not in ("VIOLATION", "gated"):
+                continue  # nicht blockiert → zählt nicht als Wiederholung
+            slug = os.path.splitext(os.path.basename(path))[0].lower()
+            sha = hashlib.sha256(html_wd.encode("utf-8", errors="replace")).hexdigest()[:16]
+            e = wd.get(slug) or {}
+            if e.get("date") == heute and e.get("sha") != sha:
+                e["count"] = 0  # Inhalt geändert → frische Verifikation, Zähler zurück
+            elif e.get("date") != heute:
+                e["count"] = 0
+            if e.get("count", 0) >= 2:
+                stop_slugs.append(slug)
+                continue
+            e.update({"date": heute, "sha": sha, "count": e.get("count", 0) + 1})
+            wd[slug] = e
+        # alte Einträge (nicht mehr heute) aufräumen — Datei bleibt klein
+        for k in [k for k, v in wd.items() if v.get("date") != heute]:
+            del wd[k]
+        try:
+            os.makedirs(os.path.dirname(wd_state_path), exist_ok=True)
+            json.dump(wd, open(wd_state_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        except Exception:
+            pass  # Zähler ist Komfort, kein Gate — darf nie den Guard selbst brechen
+        if stop_slugs:
+            for s in stop_slugs:
+                print(f"⛔ STOPP-WIEDERHOLUNG [{s}]: Blocker wurde heute bereits ≥2× verifiziert.")
+            print("   Regel (knowledge/fach/distribution-agent.md, 01.12.): EINMAL eskalieren — "
+                  "`bash scripts/escalate.sh distribution-agent warn 'R23-Sperrfrist blockt <slug>'` — DANN LAUF BEENDEN.")
+            print("   Keine weitere Verifikation desselben Blockers am selben Tag. Exit 4 = NICHT erneut prüfen, nicht weiterarbeiten an diesem Punkt.")
+            sys.exit(4)
+
         print(f"r23-guard (--files): {scanned} Datei(en) geprueft · {gated} gated(noindex) · {samples} sample/approved · {len(violations)} VERSTÖSSE")
         for path, hits in violations:
             print(f"  ✗ R23-LECK: {path}")
