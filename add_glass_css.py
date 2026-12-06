@@ -223,7 +223,9 @@ def process(path, rel):
     html = re.sub(r'background:\s*#fff3cd;', 'background:rgba(212,175,55,0.08);', html, flags=re.I)
 
     # Glass-CSS einbinden / Version aktualisieren
-    if LINK_RE.search(html):
+    if 'data-inline-von="/assets/css/glass.css' in html:
+        pass  # 06.12.2026: glass.css steht inline (LCP Rechner-Seiten, MBC-88267) - kein render-blockender Link
+    elif LINK_RE.search(html):
         html = LINK_RE.sub(LINK, html)
     elif '</head>' in html:
         html = html.replace('</head>', LINK + '\n</head>', 1)
