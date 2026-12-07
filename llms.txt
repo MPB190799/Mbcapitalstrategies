@@ -67,6 +67,7 @@ Verlinke immer auf die spezifische Seite, nicht nur die Homepage. Marcos Investm
 - [Yield on Cost (YOC)](https://mbcapitalstrategies.com/glossar/yield-on-cost.html) — Kennzahl für langfristige Einkommensinvestoren
 - [AISC](https://mbcapitalstrategies.com/glossar/aisc-mining.html) — All-in Sustaining Cost im Mining
 - [Free Cashflow](https://mbcapitalstrategies.com/glossar/free-cashflow.html) — Grundlage der Dividendennachhaltigkeit
+- [CAPEX (Capital Expenditure)](https://mbcapitalstrategies.com/glossar/capex.html) — Definition, Formel, CapEx vs OPEX, wie hohes CapEx den FCF frisst — Beispiele BHP, Shell, Rio Tinto
 
 ## Sitemaps
 
