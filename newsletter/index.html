@@ -657,6 +657,8 @@
           return;
         }
         if(msg){msg.style.display="block";msg.style.color="#D4AF37";msg.textContent="Anmeldung läuft...";}
+        // Abo-Wachstum 07.12.2026 (MBC-89901): ?src= (a-z 0-9 -, max 60) weiterreichen — /insider/ liest 'mbcs_ref' und sendet es als source an den Anmelde-Worker (Brevo-Merkmal SOURCE). Fehlt src: Verhalten wie bisher.
+        try{var sp=(new URLSearchParams(window.location.search).get("src")||"").toLowerCase().replace(/[^a-z0-9_-]/g,"").slice(0,60); if(sp) sessionStorage.setItem("mbcs_ref",sp);}catch(e){}
         // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
   try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
       };
