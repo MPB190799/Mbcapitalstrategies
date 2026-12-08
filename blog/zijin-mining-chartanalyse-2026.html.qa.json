@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-08T08:35:52.000Z",
+  "content_sha": "6532fbf04f5b83ec",
+  "hard_scan": "PASS",
+  "note": "Erst-QA 08.12.2026 (Einzelimpuls, Quelle: Marcos eigene Chartanalyse im Depot-Update November 2026). Alle Chartwerte gegen Marcos TradingView-Screenshots z1112.jpg/z1090.jpg (Monatschart Zijin Class H, HKEX 2899, Stand 05.12.2026) abgelesen: Hoch 2026 ~46,8-47 HKD (Peak ueber der 45,00-Linie), aktuelle Unterstuetzung 24,54/24,56 HKD (Ticker-Box, 'rund 24,5 HKD' im Artikel korrekt), zweite Linie ~19,4-19,6 HKD, gruene Retracement-Box ~8,2-12,2 HKD, Peak der Seitwaertsphase 2021 genau auf der 17,50-Achsenlinie, Indikator 'Elliott Wave [LuxAlgo] high low 4 8 16 0 5, 0,618 0,764 0,854' lesbar (Kapitel 0,5/0,618/0,764/0,854 korrekt); Retracement-Rechnung konsistent (0,5->~24,4; 0,618->~19,1; 0,764->~12,3; 0,854->~8,2 ab 2020er-Tief). Annotiertes Bild zijin-analyse-2026.webp: alle Labels sitzen an den richtigen Chartstellen, Uebernahme der Werte identisch. Transkript fabrik/transkript.json 1043-1124s bestaetigt die Erzaehlung ('bei drei euro hier in etwa ... nach unten gekommen', Monatschart, naechste Support-Zone 'viele Leute aufgeladen', lange Seitwaertsphase zwischen zwei Preisen, Retracement-Linien eingezeichnet). KORREKTUREN (kleine sachliche Fixes, Backup /home/mbcap/zijin-rep/zijin-mining-chartanalyse-2026.html.vor-qa-08122026): (1) 'Dort lag 2024 das Hoch' -> 'Das Hoch von Ende 2024 lag kurz darueber' — 2024er-Hoch im Chart ~20,5-21,5 HKD, die 19er-Linie liegt darunter; die Behauptung stand nicht im Transkript. (2) AngloGold-Related-Link zeigte auf noindex-Redirect-Stub -2025.html -> -2026.html (DE-Seite-Regel 6). (3) JSON-LD wordCount 750 -> 734 (gemessen am Artikelkoerper). Unternehmensfakten 2 unabhaengige Quellen: zijinmining.com ('copper, gold, zinc, lithium' + IR-Stock-Seite 601899.SH/2899.HK) und en.wikipedia.org/wiki/Zijin_Mining (Gold/Kupfer/Zink Kern, Lithium 3Q-Projekt, SSE 601899, SEHK 2899). FX: EUR/HKD 8,5116 (ECB via frankfurter, 07.12.) -> 24,5 HKD = 2,88 EUR; 'etwa 3 EUR' belassen: Abweichung <5 % und deckt sich mit Marcos gesprochener Aussage (Vermerk, kein Abzug). Seitwaertsphase 'etwa 10-17,5 HKD': Masse der Kerzen 10-14, Peak 17,5, tiefste Dochte ~8-9 gehen in die Tiefe-Zone ueber — identisch mit Marcos Annotation 'ca. 10-17,5 HKD' im Bild (Vermerk). Gate: qa-gate.js --scan exit 0, nur nicht-blockierende Hinweise (MAR-Empfehlungsblock fehlt = Warnung in Messphase; 'R19 externe Links' = Plattform-Fehlinferenz linkedin auf Blog-URLs). Kein CapTrader/IBKR, kein MLP-Ticker, keine Depotsummen, Disclaimer ('keine Anlageberatung', Totalverlust) + Positions-Offenlegung ('Ich halte Zijin Mining Group in meinem Depot') vorhanden, R23 n/a (keine Quartalszahlen), keine Prozessspuren, alle internen Link-Ziele als Dateien vorhanden, Quellen-Box-Links zijinmining.com + hkexnews.hk beide HTTP 200. Kein Abzug Punkt 14: MAR-Methodik/Horizont-Block (Blog-Chartanalyse ohne konkrete Handlungsempfehlung, Meinung mit 'fuer mich/aus meiner Sicht' gerahmt) — im Verdict als Hinweis dokumentiert.",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "basis": "Screenshots /home/mbcap/zijin-rep/z1112.jpg + z1090.jpg (Achsenablesung per Zoom-Crops), Transkript 1043-1124s, zijinmining.com + /investor/stock.htm, en.wikipedia.org/wiki/Zijin_Mining, ECB/Frankfurter EURHKD 07.12.2026; alle Zahlen am 08.12.2026 gegen die Belege geprueft",
+    "note": "Chart/Kurs-Claims visuell gegen die Screenshots des Aufrags belegt, Unternehmensfakten via 2 Web-Quellen; kein facts-ledger-Datei-Artefakt, da keine fundamentalen Finanzkennzahlen im Artikel stehen"
+  }
+}
