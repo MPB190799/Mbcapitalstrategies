@@ -164,7 +164,10 @@
 </script>
 
 
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7097302643579933" crossorigin="anonymous"></script>
+  <script>/* LCP/TBT-Fix 2026-12-08 a-20261206T145051Z: AdSense erst nach Load+Idle oder erster Interaktion, nie im Critical Path. Slots/Platz unveraendert. */
+(function(){var d=0;function l(){if(d)return;d=1;var s=document.createElement("script");s.async=true;s.crossOrigin="anonymous";s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7097302643579933";document.head.appendChild(s)}
+["scroll","pointerdown","keydown","touchstart"].forEach(function(e){addEventListener(e,l,{once:true,passive:true})});
+addEventListener("load",function(){setTimeout(l,6000)})})();</script>
   <link rel="preconnect" href="https://pagead2.googlesyndication.com">
 
   <link rel="icon" href="/favicon.ico" />
