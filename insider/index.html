@@ -534,6 +534,11 @@
           msg.style.cssText='margin:12px 0 0;padding:14px 16px;border-radius:6px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.45);line-height:1.5';
           if(d.ok){
             msg.textContent='Fast geschafft! Bitte bestätige deine Anmeldung über den Link in der E-Mail, die gerade kommt (auch im Spam-Ordner nachsehen). Danach bekommst du sofort dein Gratis-PDF.';
+            /* CRO-KW50 2026-12-09 growth-funnel-agent: bisher wurde nur 'newsletter_signup_submit'
+               gemeldet (Anmelde-Versuch), aber keine bestaetigte Anmeldung. Damit die
+               Newsletter-Anmeldungen in GA4 messbar sind (Nachmessung KW50), wird hier das
+               Erfolgs-Event gefeuert — additive Aenderung, bestehendes Verhalten bleibt unveraendert. */
+            try{ if(typeof gtag==='function'){ gtag('event','newsletter_signup_success',{event_category:'conversion',event_label:'insider-free-hero'}); } }catch(e){}
             f.replaceWith(msg);
           } else if(/bereits/.test(d.msg||'')){
             msg.textContent='Diese E-Mail-Adresse ist schon eingetragen. Der nächste Insider kommt am Sonntag.';
