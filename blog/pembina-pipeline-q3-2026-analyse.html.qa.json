@@ -1,0 +1,18 @@
+{
+  "score": 12,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog-de",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-09T06:23:20.377Z",
+  "content_sha": "6e09dd5292b70250",
+  "hard_scan": "PASS",
+  "note": "",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "/home/mbcap/earnings-pipeline/output/earnings/PPL.TO_2026Q3_Dorian.hosted.html (Paid-Bericht, Zahlen verifiziert: 6-K/PM Accession 0001546066-26-000082 + FMP 05./06.11.2026)",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
