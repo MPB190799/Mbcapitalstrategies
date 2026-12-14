@@ -230,6 +230,35 @@
       </ul>
     </section>
 
+<!-- Growth CTA (growth-funnel-agent, 14.12.2026) — Anmeldehinweis in meistbesuchtem Artikel (GA4 #5); Muster = quellensteuer/TORM -->
+<div class="mb-newsletter-cta" style="background:#12100d;padding:24px 28px;border-radius:8px;border-left:4px solid #D4AF37;margin:36px 0;font-family:Outfit,sans-serif;">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+    <span style="color:#D4AF37;font-size:1.1rem;">&#x1F4CA;</span>
+    <h3 style="color:#D4AF37;margin:0;font-size:1rem;font-weight:700;">Sonderdividenden &amp; YOC &mdash; jede Woche kostenlos</h3>
+  </div>
+  <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;">Marcos Wochen-Insider: Sonderdividenden, Shipping, Mining, Energie &amp; REITs &mdash; mit YOC- und Quellensteuer-Sicht. Jeden Sonntag, kein Spam, abmeldbar.</p>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <input type="email" autocomplete="email" id="mb-mid-email-sonderdividende" placeholder="deine@email.de" required
+      style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
+    <button onclick="mbMidSubscribeSonderdividende()" data-cta="newsletter-de-sonderdividende"
+      style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
+  </div>
+  <p id="mb-mid-msg-sonderdividende" style="color:#6b7a99;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
+  <p style="color:#6b7a99;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
+</div>
+<script>
+(function(){if(window._mbMidSubSonderdividende)return;window._mbMidSubSonderdividende=true;
+window.mbMidSubscribeSonderdividende=function(){
+  var e=document.getElementById("mb-mid-email-sonderdividende"),m=document.getElementById("mb-mid-msg-sonderdividende");
+  var email=e?e.value.trim():"";
+  if(!email||!email.includes("@")){if(m){m.style.display="block";m.style.color="#ef4444";m.textContent="Bitte eine gueltige E-Mail eingeben.";}return;}
+  if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}
+  if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"blog-sonderdividende"});}
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
+};})();
+</script>
+<!-- END Growth CTA -->
+
   </article>
 </main>
 
