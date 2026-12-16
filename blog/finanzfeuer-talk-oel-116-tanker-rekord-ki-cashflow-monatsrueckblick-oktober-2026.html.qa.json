@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "skript-faktencheck-claude",
+  "checked_at": "2026-12-16T16:44:02.936Z",
+  "content_sha": "6cd1a28f7da7be32",
+  "hard_scan": "PASS",
+  "note": "talk-beitrag.py (distribution-agent), Faktencheck-Schleife gruen",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Talk-Beitrag: lokal gegliedert aus Videobeschreibung + Transkript (/home/mbcap/mb-evolution/output/blog-inhalte/talks/monatsrueckblick-oktober-2026/quelle.txt), Zahlenriegel + Zitat-Woertlichkeit, unabhaengiger Faktencheck gruen (/home/mbca",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
