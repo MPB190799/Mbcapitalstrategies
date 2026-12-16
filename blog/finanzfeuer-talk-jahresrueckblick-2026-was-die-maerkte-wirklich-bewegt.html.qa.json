@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "skript-faktencheck-claude",
+  "checked_at": "2026-12-16T16:44:56.106Z",
+  "content_sha": "422f702d4e6e45c9",
+  "hard_scan": "PASS",
+  "note": "talk-beitrag.py (distribution-agent), Faktencheck-Schleife gruen",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Talk-Beitrag: lokal gegliedert aus Videobeschreibung + Transkript (/home/mbcap/mb-evolution/output/blog-inhalte/talks/jahresrueckblick-2026-was-die-maerkte-wirklich-bewegt-hat/quelle.txt), Zahlenriegel + Zitat-Woertlichkeit, unabhaengiger F",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
