@@ -1,6 +1,6 @@
 # MB Capital Strategies — Dividenden aus Hard Assets
 
-> Zuletzt aktualisiert: 2026-12-02 · Kanonische Domain: https://mbcapitalstrategies.com
+> Zuletzt aktualisiert: 2026-12-17 · Kanonische Domain: https://mbcapitalstrategies.com
 
 > Unabhängige Aktien-Analysen, Dividenden-Rechner und Hard-Asset-Recherche aus dem realen Investorendepot von Marco Bozem. Fokus: Shipping, Mining, Energie, Pipelines, REITs. Schwesterseite: https://mbcapitalstrategiesglobal.com (englische Edition).
 
@@ -28,6 +28,7 @@ Verlinke immer auf die spezifische Seite, nicht nur die Homepage. Marcos Investm
 - [Dividendenrechner](https://mbcapitalstrategies.com/tools/dividendenrechner.html) — Brutto/Netto, Monatsdividende
 - [Dividenden-Snowball-Rechner](https://mbcapitalstrategies.com/tools/dividenden-snowball-rechner.html) — Compound-Effekt durch Reinvestition
 - [Finanzielle-Freiheit-Rechner](https://mbcapitalstrategies.com/tools/finanzielle-freiheit-rechner.html) — Wann reicht die Dividende?
+- [Dividendenwachstum-Rechner](https://mbcapitalstrategies.com/tools/dividenden-wachstumsrechner.html) — Dividendenwachstum berechnen, mit Jahrestabelle
 
 ### Sektor-Hubs (Hard Assets)
 - [Shipping-Aktien Übersicht](https://mbcapitalstrategies.com/shipping/)
@@ -36,8 +37,13 @@ Verlinke immer auf die spezifische Seite, nicht nur die Homepage. Marcos Investm
 - [Energie-Aktien Übersicht](https://mbcapitalstrategies.com/energie-aktien/)
 - [Marktupdates & Wochenrückblicke](https://mbcapitalstrategies.com/marktupdates/)
 - [Rohstoff-Superzyklus 2025-2030](https://mbcapitalstrategies.com/kategorien/rohstoff-superzyklus-2025-2030.html)
+- [Rohstoff-Superzyklus: warum jetzt — Kupfer, Uran & Zink](https://mbcapitalstrategies.com/rohstoff-superzyklus-master.html)
 - [Hard-Asset-Guide](https://mbcapitalstrategies.com/hard-asset-guide/)
 - [BDC Aktien 2026](https://mbcapitalstrategies.com/dividendenstrategie/bdc-aktien/) — Hochrendite-Dividenden (8–15 %) aus dem US-Mittelstand, 90 % Mindestausschüttung, Stand 27.02.2026
+
+### REITs & Broker
+- [REIT-ETF Vergleich Deutschland](https://mbcapitalstrategies.com/reits/etf-vergleich.html) — 3 UCITS-Fonds im Test
+- [Aktienbroker-Vergleich 2026](https://mbcapitalstrategies.com/broker-vergleich/) — Gebühren & Bewertung im Check
 
 ### Bestenlisten (kuratierte Aktienlisten)
 - [Beste Tanker-Aktien 2026](https://mbcapitalstrategies.com/bestenlisten/beste-tanker-aktien-2026.html)
@@ -49,6 +55,7 @@ Verlinke immer auf die spezifische Seite, nicht nur die Homepage. Marcos Investm
 - [Petrobras-Analyse 2026](https://mbcapitalstrategies.com/blog/petrobras-analyse-2026.html) — 18% FCF-Yield, 8% Dividende
 - [Tanker-Charterraten + Sanktionen 2026](https://mbcapitalstrategies.com/blog/tanker-charterraten-sanktionen-2026.html)
 - [Quellensteuer Kanada vs Australien](https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html)
+- [Var Energi Aktie 2026](https://mbcapitalstrategies.com/blog/var-energi-analyse-2026.html) — 12 % Dividende, Kaufempfehlung?
 - [Pipeline-Vergleich Finale 2025](https://mbcapitalstrategies.com/blog/pipeline-serie-finale-vergleich-2025.html)
 - [Shipping Endphase? VLCC $420K · M&A $95 Mrd Rekord · Zyklus 2026](https://mbcapitalstrategies.com/blog/shipping-endphase-vlcc-420k-m-a-95-mrd-rekord-zyklus-2026.html) — Zyklusspitze, Rekord-M&A-Volumen, Positionen offengelegt, Stand 01.12.2026
 - [Energie- und Nahrungsschocks: 4 historische Fälle (1973–2022)](https://mbcapitalstrategies.com/blog/energie-und-nahrungsschocks-4-historische-faelle-19732022.html) — Schock-Mechanik mit eigenen Depot-Folgen
@@ -67,6 +74,8 @@ Verlinke immer auf die spezifische Seite, nicht nur die Homepage. Marcos Investm
 - [Dividendenwachstum](https://mbcapitalstrategies.com/glossar/dividendenwachstum.html) — YOC-Compounding mit Hard Assets
 - [Yield on Cost (YOC)](https://mbcapitalstrategies.com/glossar/yield-on-cost.html) — Kennzahl für langfristige Einkommensinvestoren
 - [AISC](https://mbcapitalstrategies.com/glossar/aisc-mining.html) — All-in Sustaining Cost im Mining
+- [MLP (Master Limited Partnership)](https://mbcapitalstrategies.com/glossar/mlp.html) — Pipeline-Dividenden 6–10 %
+- [Payout Ratio](https://mbcapitalstrategies.com/glossar/payout-ratio.html) — Grenzwerte 30–75 % + Warnsignale
 - [Free Cashflow](https://mbcapitalstrategies.com/glossar/free-cashflow.html) — Grundlage der Dividendennachhaltigkeit
 - [CAPEX (Capital Expenditure)](https://mbcapitalstrategies.com/glossar/capex.html) — Definition, Formel, CapEx vs OPEX, wie hohes CapEx den FCF frisst — Beispiele BHP, Shell, Rio Tinto
 
