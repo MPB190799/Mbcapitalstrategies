@@ -1,0 +1,25 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-16T00:00:00Z",
+  "content_sha": "10f63d101681dca4",
+  "hard_scan": "PASS",
+  "verdict": "PASS",
+  "factcheck": "pass",
+  "fakten_check": {
+    "methode": "R16-Doppel-Gate: Kernzahlen gegen Tier-1-Quelle SEC-EDGAR 6-K (21.10.2026, Accession 0001193125-26-427148, EX-99.1 'THIRD QUARTER REPORT FOR PERIOD ENDED 30 SEPTEMBER 2026', live gelesen) + Existenz des Halbjahres-Filings (25.08.2026, Accession 0001193125-26-364293) verifiziert; r23-guard --files = 0 Verstoesse",
+    "zahlen": [
+      {"zahl": "Q3-2026-Produktion 46,2 MMboe (+12 % ggü. Q2 2026)", "quellen": ["SEC-EDGAR 6-K 21.10.2026 EX-99.1: 46,2 MMboe vs Q2 41,3 MMboe (= +11,8 %, gerundet +12 %)"], "befund": "bestaetigt"},
+      {"zahl": "Q3-2026-Erloese USD 4,281 Mrd (+2 % ggü. Q2)", "quellen": ["SEC-EDGAR 6-K 21.10.2026 EX-99.1: $4.281 Mio vs Q2 $4.185 Mio (= +2,3 %)"], "befund": "bestaetigt — beide Werte HOEHER als Q2, Artikel-Claim korrekt"},
+      {"zahl": "Halbjahresergebnis veroeffentlicht am 25.08.2026", "quellen": ["SEC-EDGAR Halbjahres-Filing Accession 0001193125-26-364293, eingereicht 25.08.2026"], "befund": "Datum bestaetigt"}
+    ],
+    "hinweise": [
+      "Disclaimer: vorhanden (R6 gewahrt); R23-Gate clean (Q3-Zahlen vom 21.10.2026, Sperrfrist laengst abgelaufen)"
+    ]
+  },
+  "note": "Erst-Faktencheck 16.12.2026: Termine und Richtungs-Claims (Produktion/Erlues hoeher als Q2) exakt durch SEC-Primarquelle bestaetigt. Voice/Format/Compliance PASS."
+}

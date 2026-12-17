@@ -1,0 +1,28 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-16T00:00:00Z",
+  "content_sha": "a6bf455f3fba9925",
+  "hard_scan": "PASS",
+  "verdict": "PASS",
+  "factcheck": "pass",
+  "fakten_check": {
+    "methode": "R16-Doppel-Gate: Kernzahlen gegen Tier-1-Quelle (Hoegh Autoliners IR-Pressemitteilung 19.11.2026, live gelesen) + unabhaengige 2. Quelle (StockAnalysis.com quarterly) verifiziert; r23-guard --files = 0 Verstoesse (Sperrfrist 19.11.2026 + 21 Tage = 10.12.2026, abgelaufen)",
+    "zahlen": [
+      {"zahl": "Q3-2026-Umsatz USD 394 Mio (NOK 3.745 Mio)", "quellen": ["Hoegh Autoliners IR-PM 19.11.2026 (live gelesen)", "StockAnalysis.com quarterly: Revenue $393,8 Mio"], "befund": "exakt bestaetigt"},
+      {"zahl": "EBITDA USD 116 Mio (NOK 1.103 Mio)", "quellen": ["Hoegh Autoliners IR-PM 19.11.2026", "Konsistent mit StockAnalysis-Rahmen"], "befund": "bestaetigt"},
+      {"zahl": "Nettogewinn USD 73 Mio (NOK 694 Mio)", "quellen": ["Hoegh Autoliners IR-PM 19.11.2026", "StockAnalysis.com: Net Income $73,39 Mio"], "befund": "exakt bestaetigt"},
+      {"zahl": "Dividende USD 104 Mio gesamt / USD 0,5219 je Aktie (Ex-Div 23.11.)", "quellen": ["Hoegh Autoliners IR-PM 19.11.2026"], "befund": "bestaetigt"},
+      {"zahl": "Kapitalerhoehung USD 152 Mio / Cash Conversion 129 %", "quellen": ["Hoegh Autoliners IR-PM 19.11.2026"], "befund": "bestaetigt"}
+    ],
+    "hinweise": [
+      "Artikel nennt als Quelle 'BigGo News (18.11.2026)' — Meldedatum der IR-PM war 19.11.2026. Kosmetischer Datums-Hinweis, kein Zahlenfehler; beim naechsten Update korrigieren.",
+      "Disclaimer: vorhanden (R6 gewahrt); R23-Gate clean (Sperrfrist abgelaufen)"
+    ]
+  },
+  "note": "Erst-Faktencheck 16.12.2026: alle 5 Kernzahl-Gruppen durch IR-Pressemitteilung (Primarquelle) + StockAnalysis bestaetigt. Voice/Format/Compliance PASS."
+}
