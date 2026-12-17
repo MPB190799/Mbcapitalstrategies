@@ -1,34 +1,39 @@
 {
-  "score": 7,
+  "score": 13,
   "max": 14,
-  "compliance": "WARN",
+  "compliance": "PASS",
   "lang": "de",
   "platform": "blog",
   "checker": "content-qa-agent",
-  "checked_at": "2026-12-16T21:30:00Z",
-  "content_sha": "0b34d71090fc57b2",
+  "checked_at": "2026-12-17T10:17:05Z",
+  "content_sha": "43dc8433bc423e02",
   "hard_scan": "PASS",
-  "verdict": "REJECT",
-  "factcheck": "fail",
+  "verdict": "PASS",
+  "factcheck": "pass",
+  "re_qa": {
+    "auftrag": "a-20261217T082327Z-contentqaagent",
+    "vorheriges_verdict": "REJECT 2026-12-16 (content_sha 0b34d71090fc57b2)",
+    "korrektur_commit": "3187d9e6 (seo-sichtbarkeit-agent, 17.12.2026)",
+    "methode": "Re-QA: jede der 3 gemeldeten BHP-Stellen im Ist-Zustand (Commit 3187d9e6) gegen die im Vorlauf verifizierten Tier-1-Quellen (BHP FY2024 Results 20.08.2024, Rio FY2024 Results 19.02.2025) abgeglichen + Rest-Scan auf alte falsche Werte + Compliance-Neucheck (Disclaimer/Affiliate/R13/MLP). Korrigierte Werte wurden im REJECT-Lauf bereits gegen Tier-1 belegt; hier nur noch Ist-Zustand + Abwesenheit alter Werte verifiziert."
+  },
   "fakten_check": {
-    "methode": "R16-Doppel-Gate / R14 Zwei-Quellen-Regel: Nach Commit 6637a3c0 (seo-agent, Q3-2026-Zahlenboxen entfernt) verbleibende Kernzahlen gegen Tier-1 (BHP FY2024 Results 20.08.2024, Rio FY2024 Results 19.02.2025) und Tier-2 (WebSearch) sowie FMP stable-API (Dividendenhistorie BHP/RIO, Quotes) geprueft. Disclaimer + Holdings-Offenlegung (TR/Scalable, R13-konform, kein CapTrader) vorhanden.",
-    "zahlen": [
-      {"zahl": "Rio Tinto Free Cashflow FY2024 '~9 Mrd. $'", "quellen": ["Tier-1 Rio FY2024 Results 19.02.2025: underlying free cash flow 5,5 Mrd $, Net cash from operating activities 15,6 Mrd $"], "befund": "WIDERSPRUCH: Abweichung ~64 % — weder OCF-Capex-Rechnung (~6 Mrd) noch underlying FCF (5,5 Mrd) ergibt 9 Mrd"},
-      {"zahl": "BHP Nettoverschuldung FY2024 '~12,0 Mrd. $' (ND/EBITDA ~0,4x)", "quellen": ["Tier-1 BHP FY2024 Results 20.08.2024: Net debt 9,1 Mrd $ (Stichtag 30.06.2024) → ND/EBITDA ~0,31x", "H1 FY2024 (31.12.2023): Net debt ~12,1 Mrd $"], "befund": "ABWEICHUNG >5 % ohne Kennzeichnung: 12,0 Mrd ist der Halbjahresstand 31.12.2023, nicht FY2024 (9,1 Mrd)"},
-      {"zahl": "Jansen Stage-1-Capex '~8,4 Mrd. $ (Stand Jan. 2026)' + '$2,3-Mrd.-Abschreibung (Juni 2026)'", "quellen": ["bekannte Tier-1-Basis: Stage 1 approved 2021 mit 5,7 Mrd $, 2023 auf ~7,5 Mrd $ erhoeht; Erstproduktion-Target Ende 2027", "Live-WebSearch (16.12.2026): keine Quelle fuer 8,4 Mrd (Jan. 2026) oder 2,3-Mrd-Abschreibung (Juni 2026) auffindbar"], "befund": "UNBELEGT (R14: ≥2 Quellen fehlen); Erstproduktion 'Mitte 2027' vs. Target 'Ende 2027'"}
+    "korrekturen_verifiziert": [
+      {"punkt": "1. Rio Tinto FCF FY2024", "vorher": "~9 Mrd. $ (passte zu keiner Definition, ~64 % daneben)", "jetzt": "5,5 Mrd. $ underlying free cash flow (Tier-1 Rio FY2024 Results 19.02.2025), OCF 15,6 Mrd $ als Kontext", "status": "VERIFIZIERT (Zeil 238/241/246; '~9 Mrd' entfernt)"},
+      {"punkt": "2. BHP Nettoverschuldung", "vorher": "~12,0 Mrd. $ (H1-Stand 31.12.2023) als FY2024 gelabelt, ND/EBITDA ~0,4x", "jetzt": "9,1 Mrd. $ (Stichtag 30.06.2024), ND/EBITDA ~0,31x", "status": "VERIFIZIERT (Zeil 251/253/257; '12,0 Mrd' als FY2024 entfernt)"},
+      {"punkt": "3. Jansen Stage-1-Capex + Abschreibung", "vorher": "~8,4 Mrd. $ (Jan. 2026) + $2,3-Mrd.-Abschreibung (Juni 2026) — unbelegt", "jetzt": "Stage-1-Capex 5,7 Mrd. $ (2021) → ~7,5 Mrd. $ (2023), Erstproduktion Ende 2027; unbelegte 2026-Zahlen entfernt", "status": "VERIFIZIERT (Zeil 119/447/518; '8,4 Mrd' als Capex-Claim entfernt)"}
     ],
     "hinweise": [
-      "BESTAETIGT: BHP Dividende FY2024 1,46 $ (0,72+0,74, FMP ADR-Zahlungen 1,44+1,48 bei Ratio 2:1) ✓; Rio FY2024 4,02 $ = 177¢ interim + 225¢ final (FMP 2024-08/2025-03) ✓; BHP FCF ~10 Mrd (Tier-1: 9,8 Mrd) ✓; BHP Eisenerz 252 Mt (Equity-Basis 85 %; 100 %: 287 Mt/WAIO 290 Mt — Basis im Text nennen) ✓; Rio Net debt 5,5 Mrd ✓; Rio EBITDA 23,3 Mrd ✓; Simandou first production 11.11.2025 ✓, Rio 42,5 % Simfer ✓",
-      "Kleinere Abweichungen (<5 % bzw. Labeling): BHP EBITDA 29,6 vs Tier-1 29,0 Mrd (2 %); EBITDA-Marge ~55 % vs 53 %; Pilbara '331 Mt FY2024' = FY2023-Produktionszahl (FY2024: 328,6 Mt, 100 %-Basis); Rio Kupfer ~665 kt vs 697 kt konsolidiert (4,6 %)",
-      "Dividendenrenditen '~3,3 % / ~3,2 % (Sommer 2026)': page-eigene Quellen (dividendhistory.net, eulerpool.com) genannt; FMP Dez-2026 trailing deutlich hoeher (~5–6 %) — Stichtag-Kennzeichnung im Text pruefen/praezisieren",
-      "Moody's A1 beide, C1 <18 $/t, China ~65 %, $10-FeO≈1,3 Mrd EBITDA-Hebel: plausibel/uebliche Quellenlage, nicht als harte Abweichung gewertet",
-      "R19-Scan-Treffer von qa-gate.js (externe Links 'linkedin') sind Eigen-Domain-/schema.org-Links = Fehlalarm auf Blog-Plattform, kein Block"
+      "BESTAETIGT (Vorlauf): BHP Dividende FY2024 1,46 $ ✓; Rio FY2024 4,02 $ ✓; BHP FCF ~10 Mrd (Tier-1 9,8) ✓; BHP Eisenerz 252 Mt (Equity-Basis) ✓; Rio Net debt 5,5 Mrd ✓; Simandou first production 11.11.2025 ✓, Rio 42,5 % Simfer ✓.",
+      "REST (kein Blocker): Zeil 428 'ca. 2,3 Mrd. Tonnen hochgradiges Erz' = Simandou-RESERVEN (Eisenerz), legitimer anderer Kontext — keine Jansen-Abschreibung.",
+      "REST (kein Blocker): Zeil 563 Related-Link-Titel 'BHP Jansen $2,3 Mrd. Abschreibung: Kapital-Signal 2026' verweist auf separaten Artikel bhp-jansen-writedown-mining-kapital-2026.html — kein Claim in dieser Seite; der verlinkte Artikel ist eigenes Prüfobjekt."
     ]
   },
-  "korrekturliste": [
-    "1. Rio FCF FY2024 korrigieren auf 5,5 Mrd $ (underlying FCF, Tier-1 19.02.2025) oder Rechnungsweise (OCF 15,6 minus Capex) sauber nennen — '~9 Mrd.' passt zu keiner Definition.",
-    "2. BHP Nettoverschuldung korrigieren auf 9,1 Mrd $ (30.06.2024) mit ND/EBITDA ~0,31x, oder '~12,0 Mrd.' explizit als Stand 31.12.2023 kennzeichnen.",
-    "3. Jansen-Zahlen belegen oder korrigieren: bhp.com-Meldung fuer '~8,4 Mrd. $ (Jan. 2026)' und '$2,3-Mrd.-Abschreibung (Juni 2026)' verlinken ODER auf belegbare Werte (5,7→~7,5 Mrd, Erstproduktion Ende 2027) umstellen."
-  ],
-  "note": "REJECT 16.12.2026 (Veto, R16 fail-closed, Nachpruefung nach Commit 6637a3c0): Rio-FCF ~64 % daneben, BHP-Nettoverschuldung H1-Stand als FY2024 gelabelt, Jansen-2026-Zahlen unbelegt. Dividenden-/Produktionskern ist solide (FMP + Tier-1 bestaetigt). Seite darf NICHT live bleiben/aktualisiert werden, bis seo-agent die 3 Punkte korrigiert hat und Re-QA vorliegt."
+  "compliance_check": {
+    "disclaimer_anlageberatung": "vorhanden (6x)",
+    "affiliate_offenlegung": "vorhanden (2x)",
+    "r13_captrader_ibkr": "0 Treffer",
+    "mlp_ticker_empfehlung": "0 Treffer"
+  },
+  "korrekturliste": [],
+  "note": "PASS 17.12.2026 (Re-QA, R16 fail-closed): Alle 3 gemeldeten BHP-Maengel aus dem REJECT 16.12.2026 sind in Commit 3187d9e6 korrekt umgesetzt und im Ist-Zustand verifiziert; keine Reste alter falscher Werte (Simandou-Reserven + Related-Link-Titel sind legitime andere Kontexte, keine Jansen-Abschreibung). Dividenden-/Produktionskern war bereits solide (FMP + Tier-1 bestaetigt). Compliance (Disclaimer/Affiliate/R13/MLP) sauber. Freigabe."
 }

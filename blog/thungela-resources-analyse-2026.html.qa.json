@@ -1,0 +1,40 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-17T10:17:05Z",
+  "content_sha": "a93f0a33d5300792",
+  "hard_scan": "PASS",
+  "verdict": "PASS",
+  "factcheck": "pass",
+  "re_qa": {
+    "auftrag": "a-20261217T082327Z-contentqaagent",
+    "vorheriges_verdict": "REJECT 2026-12-16 (content_sha ab9e72c21beaddea)",
+    "korrektur_commit": "3187d9e6 (seo-sichtbarkeit-agent, 17.12.2026)",
+    "methode": "Re-QA: jede der 4 gemeldeten Thungela-Stellen im Ist-Zustand (Commit 3187d9e6) gegen die im Vorlauf verifizierten Tier-1/2-Quellen abgeglichen + Rest-Scan auf alte falsche Werte + Compliance-Neucheck (Disclaimer/Affiliate/R13/MLP). Korrigierte Werte wurden im REJECT-Lauf bereits gegen SENS-Announcement / Tier-2 belegt; hier nur noch Ist-Zustand + Abwesenheit alter Werte verifiziert."
+  },
+  "fakten_check": {
+    "korrekturen_verifiziert": [
+      {"punkt": "1. Ex-Tag + Dividende", "vorher": "Ex-Tag 23. April 2026 — zahlt 10 % Dividende", "jetzt": "Ex-Tag 7. April 2026, Final-Dividende R6,50/Aktie (SENS-Announcement), FY2025 gesamt R13,50/Aktie", "status": "VERIFIZIERT (Zeil 349/351/353; '10 %'-Yield-Claim entfernt)"},
+      {"punkt": "2. Kursziel", "vorher": "Analysten-Kursziel: 5,45 € → +27 % Upside", "jetzt": "gestrichen (Chancen-Liste)", "status": "VERIFIZIERT (Rest-Scan: kein 'Kursziel'/'5,45'/'Upside' im Artikel)"},
+      {"punkt": "3. Produktionskapazität", "vorher": "Produktionskapazität rund 16–18 Mio. Tonnen jaehrlich", "jetzt": "saleable Produktionskapazität ~22–25 Mt p.a. (FY2024 ~24 Mt); 16–18 Mt jetzt korrekt als rail-begrenzte RBCT-Exportmenge gekennzeichnet", "status": "VERIFIZIERT (Zeil 387; Trennung Kapazitaet vs. Exportmenge sauber)"},
+      {"punkt": "4. RBCT-Claim", "vorher": "groesstes Kohle-Exportterminal der Welt", "jetzt": "groesstes Kohle-Exportterminal Afrikas (Nominalkapazitaet ~91 Mt)", "status": "VERIFIZIERT (Zeil 386; 'der Welt' entfernt)"}
+    ],
+    "hinweise": [
+      "KGV vereinheitlicht auf 'Forward-KGV 4–7' (AEO-Block Zeil 330 + Chancen Zeil 412) — Vorlauf-Hinweis umgesetzt.",
+      "Dividendenrendite-Claim jetzt auf Tatsaechliche Ausschüttung gestützt: 'FY2025-Ausschüttung R13,50/Aktie' (Zeil 408) statt unbelegtem '15 % (Stand 2025)' — Vorlauf-Hinweis umgesetzt.",
+      "REST (kein Blocker): eingebetteter YouTube-Videotitel (data-id=9dBFOWZuhks, Zeil 361–364) laesst weiterhin 'Thungela zahlt 10 % Dividende – Ex-Tag am 23. April!' — das ist der Titel eines externen, bereits veroeffentlichten Videos, kein Artikel-Claim; hier nicht korrigierbar, Video-Titel bleibt beim Video."
+    ]
+  },
+  "compliance_check": {
+    "disclaimer_anlageberatung": "vorhanden (4x)",
+    "affiliate_offenlegung": "vorhanden (4x)",
+    "r13_captrader_ibkr": "0 Treffer",
+    "mlp_ticker_empfehlung": "0 Treffer"
+  },
+  "korrekturliste": [],
+  "note": "PASS 17.12.2026 (Re-QA, R16 fail-closed): Alle 4 gemeldeten Thungela-Maengel aus dem REJECT 16.12.2026 sind in Commit 3187d9e6 korrekt umgesetzt und im Ist-Zustand verifiziert; keine Reste alter falscher Werte; Compliance (Disclaimer/Affiliate/R13/MLP) sauber. Voice/Format unbeanstandet. Einziger Rest: externer eingebetteter YouTube-Videotitel mit altem Ex-Tag — kein Artikel-Claim, kein Blocker. Freigabe."
+}
