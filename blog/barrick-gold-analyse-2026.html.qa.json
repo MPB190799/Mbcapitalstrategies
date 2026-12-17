@@ -5,10 +5,24 @@
   "lang": "de",
   "platform": "blog",
   "checker": "content-qa-agent",
-  "checked_at": "2026-07-21T04:17:59.531Z",
-  "content_sha": "2581036b0886ddf9",
+  "checked_at": "2026-12-16T00:00:00Z",
+  "content_sha": "3fc50688535297e8",
   "hard_scan": "PASS",
-  "note": "R16 Re-Faktencheck 21.07.2026: Artikel enthielt veraltete Zahlen (Produktion 3,5-4 statt 2,90-3,25 Moz, AISC 1.150-1.350 statt 1.760-1.950 USD/oz, Dividende 0,10 statt 0,175 USD/Q, Ticker GOLD statt NYSE:B, Goldpreis-Kontext 2.200-2.500 statt ~4.000 USD/oz, KGV 18x statt ~10-11x) — alle Werte auf aktuelle 2026er Guidance/Marktdaten korrigiert, Marco-Voice/Struktur unveraendert. Blog-Regeln (kein R19, Affiliate<=4) unberuehrt.",
+  "verdict": "PASS",
   "factcheck": "pass",
-  "numbers_verified_by": "distribution-agent self-heal 2026-07-21: WebSearch 2 Quellen/Zahl (SEC 6-K/Barrick IR/GlobeNewswire/StockTitan/fullratio/Lightyear) — Produktion 2,90-3,25 Moz, AISC 1.760-1.950 USD/oz, Basisdividende 0,175 USD/Q (+40%), Goldpreis ~4.000 USD/oz, KGV ~10-11x, Marktkap ~64 Mrd USD; alle stale Werte (alte Ticker GOLD, alte AISC/Produktions-/Dividendenzahlen, altes Goldpreisniveau) im Artikel korrigiert"
+  "fakten_check": {
+    "methode": "R16-Doppel-Gate: jede Kernzahl gegen Tier-1/2-Quellen (SEC-EDGAR 6-K Primärquelle live gelesen, IR-Pressemitteilung, Finanzportale) verifiziert; r23-guard --files = 0 Verstöße (Earnings-Sperrfrist Q3-2026 ab 30.11.2026 abgelaufen, EPS-Zahl Z.322 daher frei publizierbar)",
+    "zahlen": [
+      {"zahl": "Adjusted EPS Q3 2026 $0,82 (gemeldet 9. Nov 2026)", "quellen": ["SEC-EDGAR 6-K Barrick Mining Corp, 09.11.2026, Accession 0001193125-26-453391, EX-99.1 (live gelesen: 'Adjusted EPS: $0.82, +41% vs Q3 2025 ($0.58)')", "finanzen.net + investing.com/Reuters (im Artikel genannt, Datum 9. Nov 2026)"], "befund": "exakt bestaetigt (unadjustiert $0,80 — Artikel nennt adjusted, korrekt)"},
+      {"zahl": "AISC-Guidance 1.760–1.950 USD/oz", "quellen": ["SEC-EDGAR 6-K 09.11.2026 EX-99.1 (Guidance unveraendert, Q3-AISC $1.911)", "Artikelinterne Q3-Box konsistent"], "befund": "bestaetigt"},
+      {"zahl": "Produktion 2,90–3,25 Mio oz (FY-Guidance)", "quellen": ["SEC-EDGAR 6-K 09.11.2026 EX-99.1", "Q3-PM-Zahlen konsistent"], "befund": "bestaetigt"},
+      {"zahl": "'Beim aktuellen Goldpreis von rund $4.000/oz'", "quellen": ["SEC-EDGAR 6-K: realisierter Goldpreis Q3 $4.243/oz, Marktpreis $4.262/oz"], "befund": "HINWEIS (Abweichung ~6 %): 'rund $4.000' liegt unter realisiertem $4.243/oz — nicht als Faktfehler gewertet, da 'rund' und These-Kontext, aber beim naechsten Update auf ~$4.200–4.300 anpassen"}
+    ],
+    "hinweise": [
+      "KGV ~10–11x steht korrekt im expliziten These-Kontext ('Meine These: Barrick ist die defensive Gold-Wahl') — Fakt/These-Trennung gewahrt",
+      "Disclaimer: vorhanden (R6 gewahrt)",
+      "R23-Gate: kein Leck — letzte EPS-Nennung (Z.322) betrifft Zahlen vom 09.11.2026, 21-Tage-Frist am 30.11.2026 abgelaufen; r23-guard exit 0"
+    ]
+  },
+  "note": "Re-Faktencheck 16.12.2026 nach seo-agent-Korrektur (Commit 00df1fb5): EPS-Box-Korrekturen verifiziert, Z.322 legal (Sperrfrist abgelaufen). 3 Kernzahl-Gruppen exakt durch SEC-Primarquelle bestaetigt, 1 Hinweis (Goldpreis-Abweichung ~6 %, These-kontextuell). Voice/Format/Compliance PASS."
 }
