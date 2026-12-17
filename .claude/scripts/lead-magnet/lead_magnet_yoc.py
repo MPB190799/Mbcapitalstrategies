@@ -13,6 +13,9 @@ import base64, datetime as dt, html, json, os, re, sys
 MIN_RENDITE, MIN_ABSTAND, MAX_JE_SEKTOR, MAX_GESAMT = 6.0, 1.10, 3, 10
 FREQ = {"monthly": 12, "quarterly": 4, "semi-annual": 2, "annual": 1}
 GOLD, IVORY, BG = "#d4af37", "#f1ecdf", "#0c0b09"
+# Wie die jüngsten Dividenden gegengeprüft wurden (Handlauf: Firmenmeldungen; Quartalslauf setzt den Text der Zweitquelle).
+ABGLEICH_KURZ = "jüngste Dividenden mit Unternehmensmeldungen abgeglichen"
+ABGLEICH_LANG = "die jüngsten Dividenden je Aktie wurden mit den Meldungen der Unternehmen abgeglichen"
 
 
 def auswerten(daten, stichtag):
@@ -253,7 +256,7 @@ td {{ padding: .9mm 0; color: #d9d2c1; border-bottom: 1px solid rgba(255,255,255
  <div class="kpis"><div><b>{n}</b><span>Aktien bestehen</span></div><div><b>{de(schnitt,1)} %</b><span>Ø Dividendenrendite</span></div><div><b>{len(daten)}</b><span>Werte geprüft</span></div></div>
  <div class="chart"><h2>Rendite heute gegen den eigenen 5-Jahres-Schnitt</h2>{balken}
   <p class="legende"><i></i>Dividendenrendite heute<em></em>Ø Rendite der letzten 5 Jahre</p></div>
- <div class="fuss"><span>Kurse: Schlusskurs {kursdatum} · Daten: Financial Modeling Prep, jüngste Dividenden mit Unternehmensmeldungen abgeglichen</span><span>Keine Anlageberatung</span></div>
+ <div class="fuss"><span>Kurse: Schlusskurs {kursdatum} · Daten: Financial Modeling Prep, {ABGLEICH_KURZ}</span><span>Keine Anlageberatung</span></div>
 </section>
 <section class="seite">
  <div class="kopfzeile">MB CAPITAL STRATEGIES<span>Methode · Seite 2</span></div>
@@ -283,7 +286,7 @@ td {{ padding: .9mm 0; color: #d9d2c1; border-bottom: 1px solid rgba(255,255,255
   <h2 style="font-size:17pt;margin:8mm 0 3mm">Wichtiger Hinweis</h2>
   <p><b>Keine Anlageberatung.</b> Dieses Dokument dient ausschließlich der Information und ist keine Kauf- oder Verkaufsempfehlung. Prüfe jede Entscheidung selbst und berücksichtige dein eigenes Risiko.</p>
   <p><b>Dividenden sind nicht garantiert.</b> Vergangene Zahlungen begründen keinen Anspruch auf künftige. Variable Dividenden aus der Schifffahrt können stark sinken oder ausfallen.</p>
-  <p><b>Datenbasis.</b> Kurse: Schlusskurs {kursdatum}. Dividenden, Payout, Cashflow, Verschuldung und 5-Jahres-Renditen: Financial Modeling Prep (FMP), Stand {st}; die jüngsten Dividenden je Aktie wurden mit den Meldungen der Unternehmen abgeglichen. Alle Beträge in US-Dollar (US-Börsennotiz). „n. v.“ beim Payout auf Gewinnbasis: Gewinn je Aktie laut Datenquelle negativ oder nicht verwertbar, dann zählt der Payout auf Cashflow-Basis. Angaben ohne Gewähr.</p>
+  <p><b>Datenbasis.</b> Kurse: Schlusskurs {kursdatum}. Dividenden, Payout, Cashflow, Verschuldung und 5-Jahres-Renditen: Financial Modeling Prep (FMP), Stand {st}; {ABGLEICH_LANG}. Alle Beträge in US-Dollar (US-Börsennotiz). „n. v.“ beim Payout auf Gewinnbasis: Gewinn je Aktie laut Datenquelle negativ oder nicht verwertbar, dann zählt der Payout auf Cashflow-Basis. Angaben ohne Gewähr.</p>
   <p><b>Interessenkonflikt.</b> Ich kann in einzelnen der genannten Aktien investiert sein.</p>
   <p style="color:{GOLD};margin-top:5mm">© MB Capital Strategies · Marco Bozem · mbcapitalstrategies.com</p>
  </div>
