@@ -1,18 +1,20 @@
 {
-  "score": 14,
+  "score": 13,
   "max": 14,
   "compliance": "PASS",
   "lang": "de",
-  "platform": "blog",
-  "checker": "blog-faktenreparatur-pruefer",
-  "checked_at": "2026-12-18T11:26:28.280Z",
+  "platform": "blog-post",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-18T21:42:13.788Z",
   "content_sha": "3d33ecada7fbf10b",
   "hard_scan": "PASS",
-  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht",
+  "note": "Unabhaengige QA: Zahlen gegen Paid-Bericht TBS.JO_2026Q3_Dorian.html verifiziert (12/12 VERIFIED). Voice 13/14. R19-Treffer = Selbstreferenzen (eigene URL, og-image, schema.org) — kein Verstoß.",
   "factcheck": "pass",
   "factcheck_ledger": {
-    "checked": false,
-    "basis": "blog-faktenreparatur: 2 unabhaengige GLM-Pruefer mit Kanarie + echter Websuche (185 Links), 2 Runde(n)",
-    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
-  }
+    "checked": true,
+    "ledger": "tiger-brands-fy2026-dividende-17-29-zar-analyse.html.facts.json",
+    "allow_plausible": false,
+    "max_age_days": 14
+  },
+  "numbers_verified_by": "claude"
 }

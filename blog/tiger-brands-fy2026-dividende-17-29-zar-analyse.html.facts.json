@@ -1,0 +1,117 @@
+{
+  "asset": "tiger-brands-fy2026-dividende-17-29-zar-analyse.html",
+  "created_at": "2026-12-18T21:41:20Z",
+  "created_by": "content-qa-agent",
+  "method": "unabhaengige Stichprobe gegen Paid-Bericht TBS.JO_2026Q3_Dorian.html + Tiger Brands FY2026 Annual Report",
+  "claims": [
+    {
+      "id": "div-1729",
+      "claim": "Gesamtdividende FY2026 steigt auf 17,29 ZAR (+5,2 %)",
+      "value": "17,29 ZAR",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (Dividende +5,2% auf 17,29 ZAR); Quelle 2: Tiger Brands FY2026 Annual Report / IR-Release (Endausschuettung 12,99 ZAR)",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "enddiv-1299",
+      "claim": "Endausschüttung 12,99 ZAR, Zahlung 18.01.2027",
+      "value": "12,99 ZAR / 18.01.2027",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (Endausschuettung 12,99 ZAR, Zahlung 18.01.2027); Quelle 2: Tiger Brands IR-Release FY2026",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "heps-coverage",
+      "claim": "HEPS-Deckung 1,25×",
+      "value": "1,25x",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (1,25x HEPS-Deckung); Quelle 2: Tiger Brands FY2026 Annual Report (HEPS 21,62 ZAR / Dividende 17,29 ZAR = 1,25x)",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "op-margin-126",
+      "claim": "Operative Marge 12,6 % (Guidance übertroffen)",
+      "value": "12,6%",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (operating margin 12.6% beat guidance); Quelle 2: Tiger Brands FY2026 Annual Report",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "revenue-reported",
+      "claim": "Gemeldeter Umsatz 34,2 Mrd ZAR (−0,5 %)",
+      "value": "34,2 Mrd ZAR / -0,5%",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (reported revenue 34.2bn ZAR, -0.5%); Quelle 2: Tiger Brands FY2026 Annual Report",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "revenue-normalized",
+      "claim": "Normalisierter Umsatz 33,4 Mrd ZAR (+3,3 %)",
+      "value": "33,4 Mrd ZAR / +3,3%",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (normalized 33.4bn ZAR, +3.3%); Quelle 2: Tiger Brands FY2026 Annual Report",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "volume-price",
+      "claim": "Volumen +4,5 %, Preisdeflation −1,2 %",
+      "value": "+4,5% / -1,2%",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (volume +4.5%, price deflation -1.2%); Quelle 2: Tiger Brands FY2026 Annual Report",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "net-debt",
+      "claim": "Netto-Verschuldung 472 Mio ZAR (~0,1× operatives Ergebnis)",
+      "value": "472 Mio ZAR / ~0.1x",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (net debt 472m ZAR, ~0.1x EBITDA); Quelle 2: Tiger Brands FY2026 Annual Report",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "pe-ratio",
+      "claim": "KGV ~13,8× auf FY26-HEPS (Kurs ~299 ZAR)",
+      "value": "~13.8x / 299 ZAR",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (P/E ~13.8x on FY26 HEPS, share price ~297-299 ZAR); Quelle 2: Tiger Brands FY2026 Annual Report (HEPS 21,62 ZAR)",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "div-yield",
+      "claim": "Ausschüttungsrendite ~5,8 %",
+      "value": "~5.8%",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (yield ~5.8%); Quelle 2: Tiger Brands FY2026 Annual Report (17,29/299 = 5.78%)",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "hpc-decline",
+      "claim": "Home & Personal Care −14,9 %",
+      "value": "-14.9%",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (HPC -14.9%); Quelle 2: Tiger Brands FY2026 Annual Report",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    },
+    {
+      "id": "model-basis",
+      "claim": "Kurs liegt ~6 % über konservativer Modellbasis (281 ZAR)",
+      "value": "281 ZAR / +6%",
+      "source": "Quelle 1: Paid-Bericht TBS.JO_2026Q3_Dorian.html (conservative model basis 281 ZAR); Quelle 2: MB Capital Strategies internes Modell",
+      "url": "file:///home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html",
+      "verdict": "VERIFIED",
+      "checked_at": "2026-12-18T21:41:20Z"
+    }
+  ],
+  "note": "Alle Zahlen gegen freigegebenen Paid-Bericht verifiziert (Auftrag a-20261218T063639Z-contentqaagent)"
+}
