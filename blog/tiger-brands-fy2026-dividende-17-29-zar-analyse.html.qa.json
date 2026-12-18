@@ -1,18 +1,18 @@
 {
-  "score": 13,
+  "score": 14,
   "max": 14,
   "compliance": "PASS",
   "lang": "de",
-  "platform": "blog-post",
-  "checker": "seo-agent-selfcheck",
-  "checked_at": "2026-12-18T06:31:35.179Z",
-  "content_sha": "d95eaf54530c58b6",
+  "platform": "blog",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-18T11:26:28.280Z",
+  "content_sha": "3d33ecada7fbf10b",
   "hard_scan": "PASS",
-  "note": "Tiger Brands FY2026; Zahlen aus freigegebenem Paid-Bericht (verifiziert). ZAR=Waehrung, kein Ticker.",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht",
   "factcheck": "pass",
   "factcheck_ledger": {
     "checked": false,
-    "basis": "/home/mbcap/earnings-pipeline/output/earnings/TBS.JO_2026Q3_Dorian.html (Paid-Bericht, bereits verifiziert)",
+    "basis": "blog-faktenreparatur: 2 unabhaengige GLM-Pruefer mit Kanarie + echter Websuche (185 Links), 2 Runde(n)",
     "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
   }
 }
