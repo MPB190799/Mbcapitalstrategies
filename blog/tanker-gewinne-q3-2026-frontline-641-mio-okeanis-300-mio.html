@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <!-- LCP-Fix: Kritische Fonts preloaden -->
+<meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0c0b09">
+<!-- LCP-Critical-CSS: Inline Above-the-Fold styles -->
+<style>
+:root{--gold:#d4af37;--bg:#0c0b09;--bg-soft:#151310;--text:#f0f1f5;--text-muted:#9aa0b8;--radius:16px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Outfit',system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin:0 0 18px;line-height:1.1;letter-spacing:-0.02em}
+.nav,header.header{position:sticky;top:0;z-index:100;background:rgba(12,11,9,0.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(212,175,55,0.1)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-brand span{color:var(--gold);font-weight:700;font-size:.9rem;letter-spacing:.02em;white-space:nowrap}
+.nav-hamburger{display:none;flex-direction:column;gap:4px;background:none;border:none;padding:4px}
+.nav-hamburger span{display:block;width:2px;height:2px;background:var(--gold);border-radius:2px}
+.container,.page-wrapper{max-width:1000px;margin:0 auto;padding:0 24px 80px}
+.breadcrumbs{max-width:940px;margin:16px auto 0;padding:0 20px;font-size:.82em;color:var(--text-muted)}
+.breadcrumbs a{color:var(--text-muted);text-decoration:none}
+.nav-mobile{display:none}@media(max-width:768px){.nav-links{display:none}.nav-hamburger{display:flex}h1{font-size:1.6rem}.nav-mobile.open{display:flex;flex-direction:column;background:#0c0b09;padding:16px 20px;gap:10px;border-radius:var(--radius)}
+.nav-mobile a{color:#cfd6e6;text-decoration:none;font-size:.88rem;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.05);display:block}.nav-mobile .mob-label{color:#d4af37;font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;margin-top:8px}
+.nav-mobile .dropdown-content{display:flex!important;flex-direction:column;gap:0;padding-left:12px;border-left:2px solid rgba(212,175,55,.2)}
+.dropdown-btn::after{content:"▾";margin-left:4px;font-size:.7em}
+h2{font-size:1.3rem;color:var(--gold);margin:40px 0 16px;font-weight:700}
+p{color:#c8cfe0;margin:0 0 16px}
+a{color:var(--gold)}
+.info-box{background:rgba(212,175,55,.08);border-left:3px solid var(--gold);padding:14px 18px;border-radius:0 8px 8px 0;margin:20px 0;font-size:.9rem}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.88rem}
+th,td{padding:10px 14px;border-bottom:1px solid rgba(255,255,255,.06);text-align:left}
+th{background:rgba(212,175,55,.08);color:var(--gold);font-weight:600;font-size:.82rem;text-transform:uppercase;letter-spacing:.04em}
+tr:hover td{background:rgba(255,255,255,.02)}
+.video-embed{position:relative;padding-bottom:56.25%;height:0;margin:24px 0;border-radius:12px;overflow:hidden;border:1px solid rgba(212,175,55,.2)}
+.video-embed iframe{position:absolute;top:0;left:0;width:100%;height:100%}
+.kernpunkte{background:rgba(212,175,55,.04);border:1px solid rgba(212,175,55,.15);border-radius:12px;padding:20px 24px;margin:24px 0}
+.kernpunkte h3{color:var(--gold);font-size:.9rem;text-transform:uppercase;letter-spacing:.06em;margin:0 0 12px}
+.kernpunkte ul{margin:0;padding-left:20px;color:#c8cfe0;font-size:.9rem}
+.kernpunkte li{margin-bottom:8px}
+.footer{background:#0a0908;border-top:1px solid rgba(255,255,255,.06);padding:40px 24px;margin-top:60px;text-align:center;font-size:.82rem;color:#6b7a99}
+.footer a{color:#9aa0b8;text-decoration:none;margin:0 12px}
+.footer a:hover{color:var(--gold)}
+.disclaimer{background:rgba(255,255,255,.03);border-radius:8px;padding:14px 18px;font-size:.78rem;color:#6b7a99;margin:24px 0;line-height:1.6}
+</style>
+<title>Tanker-Gewinne im Q3 2026: Frontline 641 Mio $, Okeanis 300 Mio $ – der Vergleich</title>
+<meta name="description" content="Vier große Tanker-Reeder melden Rekordquartale: Frontline 641 Mio $, Okeanis 300 Mio $, DHT 271 Mio $, Teekay 195 Mio $. Der GAAP-Vergleich mit Dividenden und TCE-Zahlen.">
+<meta property="og:title" content="Tanker-Gewinne im Q3 2026: Frontline 641 Mio $, Okeanis 300 Mio $">
+<meta property="og:description" content="Vier große Tanker-Reeder melden Rekordquartale. Der GAAP-Vergleich mit Dividenden und TCE-Zahlen.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mbcapitalstrategies.com/blog/tanker-gewinne-q3-2026-frontline-641-mio-okeanis-300-mio.html">
+<meta property="og:site_name" content="MB Capital Strategies">
+<link rel="canonical" href="https://mbcapitalstrategies.com/blog/tanker-gewinne-q3-2026-frontline-641-mio-okeanis-300-mio.html">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Tanker-Gewinne im Q3 2026: Frontline 641 Mio $, Okeanis 300 Mio $","description":"Vier große Tanker-Reeder melden Rekordquartale. Der GAAP-Vergleich mit Dividenden und TCE-Zahlen.","author":{"@type":"Person","name":"Marco Bozem"},"publisher":{"@type":"Organization","name":"MB Capital Strategies"},"datePublished":"2026-12-18","mainEntityOfPage":"https://mbcapitalstrategies.com/blog/tanker-gewinne-q3-2026-frontline-641-mio-okeanis-300-mio.html"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoObject","name":"Tanker-Gewinne im Q3: bis 641 Mio $","description":"So stark sind die Tanker-Gewinne im Q3 2026 (GAAP): Frontline 641,4 Mio $, Okeanis 299,6 Mio $, DHT 270,9 Mio $, Teekay 195,2 Mio $.","uploadDate":"2026-12-18T11:15:09Z","contentUrl":"https://www.youtube.com/watch?v=gIkCpTI4ae4","embedUrl":"https://www.youtube.com/embed/gIkCpTI4ae4","duration":"PT1M3S","author":{"@type":"Person","name":"Marco Bozem"}}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6570390838479312" crossorigin="anonymous"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-brand">
+      <picture><source srcset="/Logo.webp" type="image/webp"><img src="/Logo.webp" alt="MB Capital Strategies" width="40" height="40" fetchpriority="high"></picture>
+      <span>MB Capital Strategies</span>
+    </a>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="/">Startseite</a>
+      <a href="/depot-strategie/">Depot-Strategie</a>
+      <a href="/hard-asset-guide/">Hard Asset Guide</a>
+      <div class="dropdown">
+        <button class="dropdown-btn" aria-haspopup="true" aria-label="Themen-Menü öffnen">Themen ▾</button>
+        <div class="dropdown-content">
+          <a href="/shipping/">🚢 Shipping</a>
+          <a href="/midstream/">🛢️ Pipelines / Midstream</a>
+          <a href="/mining-aktien/">⛏️ Mining Aktien</a>
+          <a href="/upstream-aktien/">🛢️ Upstream Aktien</a>
+          <hr>
+          <a href="/kategorien/high-yield-aktien.html">💰 High-Yield Aktien</a>
+          <a href="/rohstoff-superzyklus-master.html">🌋 Rohstoff Superzyklus</a>
+          <hr>
+          <a href="/bestenlisten/beste-lng-aktien-2026.html">🔥 Beste LNG-Aktien 2026</a>
+          <a href="/bestenlisten/beste-tanker-aktien-2026.html">🚢 Beste Tanker-Aktien 2026</a>
+          <a href="/bestenlisten/top-5-high-yield-aktien-2026.html">💸 Top 5 High-Yield Aktien 2026</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-btn" aria-haspopup="true" aria-label="Podcast-Menü öffnen">Podcast ▾</button>
+        <div class="dropdown-content">
+          <a href="/podcast/">🎧 Alle Podcasts</a>
+          <hr>
+          <a href="/podcast/der-finanzfeuer-talk.html">🔥 Finanzfeuer Talk</a>
+          <a href="/podcast/mein-weg-zur-dividendenstrategie-2025.html">💰 Dividenden-Journey</a>
+          <a href="/podcast/timing-ist-alles-dividendenstrategie-podcast-2025.html">⏱️ Timing &amp; Zyklen</a>
+          <hr>
+          <a href="/podcast/maritime-investments-schifffahrtsaktien-2025.html">🚢 Maritime / Shipping</a>
+          <a href="/podcast/bdc-aktien-erklaert-2025.html">🏦 BDC Aktien</a>
+        </div>
+      </div>
+      <a href="/glossar/">Glossar</a>
+    </nav>
+  </div>
+</header>
+<nav class="breadcrumbs" aria-label="Breadcrumb"><a href="/">Startseite</a> › <a href="/shipping/">Shipping</a> › Tanker-Gewinne Q3 2026</nav>
+
+<main class="page-wrapper">
+<h1>Tanker-Gewinne im Q3 2026: Frontline 641 Mio $, Okeanis 300 Mio $</h1>
+<p><em>Vier große Tanker-Reeder melden Rekordquartale. Frontline führt mit 641 Millionen Dollar GAAP-Gewinn – aber die Dividenden erzählen eine andere Geschichte.</em></p>
+
+<div class="info-box">
+<strong>Zahlenstand:</strong> Q3 2026 (Jul–Sep), gemeldet November 2026 · <strong>Quelle:</strong> Unternehmens-Pressemitteilungen, SEC-Fileings<br>
+<strong>Video zum Artikel:</strong> <a href="https://www.youtube.com/watch?v=gIkCpTI4ae4" target="_blank" rel="noopener">Tanker-Gewinne im Q3: bis 641 Mio $</a><br>
+⚠️ Keine Anlageberatung. Eigene Meinung, alle Angaben ohne Gewähr.
+</div>
+
+<!-- Video Embed -->
+<div class="video-embed">
+  <iframe src="https://www.youtube-nocookie.com/embed/gIkCpTI4ae4" title="Tanker-Gewinne im Q3: bis 641 Mio $" allowfullscreen loading="lazy"></iframe>
+</div>
+
+<!-- Ad Slot -->
+<div style="margin:20px 0;min-height:90px;display:flex;align-items:center;justify-content:center;">
+<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6570390838479312" data-ad-slot="auto" data-ad-format="auto" data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</div>
+
+<div class="kernpunkte">
+<h3>Kernpunkte</h3>
+<ul>
+  <li><strong>Frontline:</strong> 641,4 Mio $ GAAP-Gewinn (2,88 $/Aktie) – Dividende 2,38 $ + Sonderdividende 0,80 $</li>
+  <li><strong>Okeanis:</strong> 299,6 Mio $ GAAP (7,67 $/Aktie) – Dividende 7,00 $ je Aktie</li>
+  <li><strong>DHT:</strong> 270,9 Mio $ GAAP (1,68 $/Aktie) – 67. fortlaufende Quartalsdividende à 1,45 $</li>
+  <li><strong>Teekay Tankers:</strong> 195,2 Mio $ GAAP (5,60 $/Aktie) – fixe Quartalsdividende 0,25 $</li>
+  <li>VLCC-Spot-TCE Q3: Frontline 148.500 $/Tag, Okeanis 269.300 $/Tag (Spot), DHT 141.300 $/Tag</li>
+</ul>
+</div>
+
+<h2>Warum die GAAP-Zahlen allein nicht reichen</h2>
+<p>Frontline meldet 641,4 Millionen Dollar GAAP-Gewinn im Q3 2026 – das ist der höchste Wert unter den vier großen Tanker-Reedern. Aber: Okeanis schreibt mit 299,6 Mio $ fast die Hälfte davon, zahlt aber eine Dividende von 7,00 Dollar je Aktie. Frontline zahlt 2,38 Dollar regulär plus 0,80 Dollar Sonderdividende (aus dem Verkauf eines VLCCs, netto 179 Mio $).</p>
+<p>Das bedeutet: Wer auf die Dividendenrendite schaut, sieht Okeanis ganz oben. Wer auf den absoluten Gewinn blickt, führt Frontline. Die Antwort hängt davon ab, was man mit der Aktie machen will.</p>
+
+<h2>Der GAAP-Vergleich im Detail</h2>
+<table>
+<thead><tr><th>Reeder</th><th>GAAP-Gewinn Q3</th><th>$ je Aktie</th><th>Dividende</th><th>VLCC-TCE Q3</th></tr></thead>
+<tbody>
+<tr><td><strong>Frontline (FRO)</strong></td><td>641,4 Mio $</td><td>2,88 $</td><td>2,38 $ + 0,80 $ Sonder</td><td>148.500 $/Tag</td></tr>
+<tr><td><strong>Okeanis (OKE)</strong></td><td>299,6 Mio $</td><td>7,67 $</td><td>7,00 $</td><td>269.300 $/Tag (Spot)</td></tr>
+<tr><td><strong>DHT (DHT)</strong></td><td>270,9 Mio $</td><td>1,68 $</td><td>1,45 $ (67. in Folge)</td><td>141.300 $/Tag</td></tr>
+<tr><td><strong>Teekay Tankers (TNK)</strong></td><td>195,2 Mio $</td><td>5,60 $</td><td>0,25 $ (fix)</td><td>–</td></tr>
+</tbody>
+</table>
+
+<div class="info-box">
+<strong>Wichtig:</strong> GAAP-Gewinn ≠ Dividende. Frontline hat 641 Mio $ verdient, zahlt aber nur 2,38 $ + 0,80 $ Sonderdividende aus. Okeanis verdient weniger (299,6 Mio $), zahlt aber 7,00 $ – fast dreimal so viel pro Aktie. Teekay hält bei einer fixen 0,25 $-Dividende, unabhängig vom Quartalsgewinn.
+</div>
+
+<h2>Was die TCE-Zahlen zeigen</h2>
+<p>Der VLCC-Spot-TCE (Time Charter Equivalent) ist der wichtigste Indikator für die operative Performance. Im Q3 2026:</p>
+<ul>
+<li><strong>Okeanis:</strong> 269.300 $/Tag auf Spot-Basis – das ist extrem hoch und erklärt den hohen Gewinn je Aktie (7,67 $). Okeanis hat zudem 5 VLCCs für 100–150 Tage zu durchschnittlich 449.200 $/Tag fixiert.</li>
+<li><strong>Frontline:</strong> 148.500 $/Tag – solide, aber deutlich unter Okeanis. Dafür ist die Flotte größer und der Break-Even bei nur 24.100 $/Tag sehr niedrig.</li>
+<li><strong>DHT:</strong> 141.300 $/Tag – ähnlich wie Frontline, aber mit reiner VLCC-Flotte (23 Schiffe) und ohne andere Segmente.</li>
+</ul>
+
+<h2>Dividenden: die eigentliche Story</h2>
+<p>Für Dividendeninvestoren ist die Ausschüttung pro Aktie der entscheidende Wert:</p>
+<ul>
+<li><strong>Okeanis 7,00 $/Aktie</strong> – bei einem Kurs von ca. 35 $ ergibt das eine Quartalsrendite von ~20 %. Das ist außergewöhnlich und spiegelt den Rekord-TCE wider.</li>
+<li><strong>Frontline 2,38 $ + 0,80 $ Sonder</strong> – die reguläre Dividende ist moderat, aber die Sonderdividende aus dem VLCC-Verkauf (179 Mio $ netto) zeigt, dass das Management Aktivausschüttungen als Teil der Strategie sieht.</li>
+<li><strong>DHT 1,45 $</strong> – 67. fortlaufende Quartalsdividende ohne Unterbrechung. Das ist eine Track-Record-Story, die viele Tech-Aktien nicht haben.</li>
+<li><strong>Teekay 0,25 $ fix</strong> – bewusst niedrig und stabil. Teekay investiert in Neubauten und Wachstum statt in maximale Ausschüttung.</li>
+</ul>
+
+<!-- Newsletter CTA DE -->
+<div class="mb-newsletter-cta" style="background:#12100d;padding:24px 28px;border-radius:8px;border-left:4px solid #D4AF37;margin:36px 0;font-family:Outfit,sans-serif;">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+    <span style="color:#D4AF37;font-size:1.1rem;">&#x1F4CA;</span>
+    <h3 style="color:#D4AF37;margin:0;font-size:1rem;font-weight:700;">Wochenr&uuml;ckblick Hard Assets &amp; Dividenden &mdash; kostenlos</h3>
+  </div>
+  <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;">Marcos w&ouml;chentlicher Markt&uuml;berblick: Shipping, Mining, Energie, REITs. Jeden Sonntag, kein Spam, abmeldbar.</p>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <input type="email" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
+      style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
+    <button onclick="mbMidSubscribe()" data-cta="newsletter-de-mid"
+      style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
+  </div>
+  <p id="mb-mid-msg" style="color:#6b7a99;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
+  <p style="color:#6b7a99;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
+</div>
+<script>
+(function(){if(window._mbMidSubDefined)return;window._mbMidSubDefined=true;
+window.mbMidSubscribe=function(){
+  var e=document.getElementById("mb-mid-email"),m=document.getElementById("mb-mid-msg");
+  var email=e?e.value.trim():"";
+  if(!email||!email.includes("@")){if(m){m.style.display="block";m.style.color="#ef4444";m.textContent="Bitte eine g\u00f6ltige E-Mail eingeben.";}return;}
+  if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}
+  if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"blog-mid"});}
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){}
+  window.location.href='/insider/';
+};})();
+</script>
+
+<h2>Was das für die Q4-Erwartung bedeutet</h2>
+<p>Die Fixierungszahlen zeigen, dass das Q4 2026 mindestens genauso gut wird:</p>
+<ul>
+<li><strong>Frontline:</strong> 68 % der VLCC-Spot-Tage fixiert zu 562.600 $/Tag – das ist ein Faktor 3,8 über dem Q3-Spot von 148.500 $.</li>
+<li><strong>Okeanis:</strong> 48 % der VLCC-Spot-Tage gebucht zu 688.800 $/Tag.</li>
+<li><strong>DHT:</strong> 68 % der Spot-Tage fixiert zu 579.900 $/Tag; gesamt 86 % zu 267.500 $/Tag.</li>
+</ul>
+<p>Das bedeutet: Die Q4-Gewinne dürften über dem Q3 liegen – vorausgesetzt, die Spot-Raten halten sich an die Fixierungen.</p>
+
+<div class="disclaimer">
+<strong>Disclaimer:</strong> Dieser Artikel dient ausschließlich der Information und stellt keine Anlageberatung, Kauf- oder Verkaufsempfehlung dar. Alle Angaben ohne Gewähr für Richtigkeit, Vollständigkeit und Aktualität. Die genannten Werte stammen aus den Unternehmens-Pressemitteilungen und SEC-Fileings des Q3 2026. Vergangene Ergebnisse sind kein Indikator für zukünftige Performance.
+</div>
+
+<!-- Related Articles -->
+<div class="related-articles">
+<h3>Auch interessant</h3>
+<ul>
+<li><a href="/blog/tankerfrachtraten-auf-allzeithoch-9-aktien-im-check-2026.html">🚢 Tankerfrachtraten auf Allzeithoch: 9 Aktien im Check</a></li>
+<li><a href="/bestenlisten/beste-tanker-aktien-2026.html">💰 Beste Tanker-Aktien 2026 – meine Top-Picks</a></li>
+<li><a href="/blog/5-tanker-aktien-bis-21-6-dividende-auf-einstand-aber-hier-ist-2026.html">📊 5 Tanker-Aktien: bis 21,6 % Dividende auf Einstand</a></li>
+<li><a href="/shipping/">🚢 Alle Shipping-Analysen</a></li>
+</ul>
+</div>
+
+</main>
+
+<footer class="footer">
+  <div style="margin-bottom:20px;">
+    <a href="/impressum.html">Impressum</a>
+    <a href="/datenschutz.html">Datenschutz</a>
+    <a href="/disclaimer.html">Disclaimer</a>
+    <a href="/affiliate-offenlegung.html">Affiliate-Offenlegung</a>
+    <a href="https://mbcapitalstrategiesglobal.com/" target="_blank" rel="noopener noreferrer">English Site</a>
+    <a href="/insider/?src=de-tanker-gewinne-q3-2026-frontline-641-mio-okeanis-300-mio">Newsletter abonnieren</a>
+  </div>
+  <div style="margin-bottom:12px;">
+    <span>&copy; 2026 MB Capital Strategies &middot; Marco Bozem</span>
+    <span style="margin-left:16px;">Keine Anlageberatung &middot; Alle Angaben ohne Gewähr</span>
+  </div>
+  <p style="margin:14px 0 0;font-size:.85em;opacity:.85;text-align:center">☕ Wenn dir die Analysen helfen, kannst du sie hier unterstützen: <a href="https://buymeacoffee.com/mbcapitalstrategies" target="_blank" rel="noopener" style="color:#D4AF37">buymeacoffee.com/mbcapitalstrategies</a></p>
+</footer>
+<script src="/assets/js/nav.min.js" defer></script>
+<script src="/assets/js/glossar-linking.js" defer></script>
+</body>
+</html>
