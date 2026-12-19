@@ -270,6 +270,7 @@
       </label>
       <input type="hidden" name="email_address_check" value="">
       <input type="hidden" name="locale" value="de">
+      <input type="hidden" name="SOURCE" value="" aria-hidden="true">
       <button type="submit" class="btn btn-gold">Kostenlos abonnieren →</button>
     </form>
     <div class="hero-cta hero-cta-secondary">
@@ -370,6 +371,7 @@
       </label>
       <input type="hidden" name="email_address_check" value="">
       <input type="hidden" name="locale" value="de">
+      <input type="hidden" name="SOURCE" value="" aria-hidden="true">
       <button type="submit" class="btn btn-gold btn-block">Sonntag-Brief abonnieren →</button>
     </form>
     
@@ -496,6 +498,36 @@
       });
     }
   })();
+</script>
+<script>
+/* SOURCE-Attribut sicherstellen (19.12.2026, growth-funnel-agent, a-20261218T164007Z):
+   0/22 Kontakte hatten kein SOURCE-Merkmal — die Worker-Fallback-Pfad (natives Brevo-Form)
+   setzte es nicht, dadurch war "src-gefilterte Signup-Zahl" unmessbar. Dieser Block fuellt das
+   SOURCE-Feld in ALLEN signup-form-large-Formularen mit demselben Erkennungs-Schema wie oben
+   (nur Kanalname, keine Personendaten). Additiv: aendert weder Consent noch Versandweg. */
+(function(){
+  function detectSrc(){
+    var p=new URLSearchParams(window.location.search), src=p.get('ref')||p.get('src')||'';
+    if(!src && p.get('utm_source')) src=p.get('utm_source')+(p.get('utm_campaign')?'-'+p.get('utm_campaign'):'');
+    try{ if(src) sessionStorage.setItem('mbcs_ref',src); else src=sessionStorage.getItem('mbcs_ref')||''; }catch(e){}
+    if(!src){
+      var r=document.referrer||'';
+      if(/youtube\.com|youtu\.be/.test(r)) src='youtube';
+      else if(/linkedin\.|linkedin\.com/.test(r)) src='linkedin';
+      else if(/reddit\./.test(r)) src='reddit';
+      else if(/spotify\.|podcasts\.apple/.test(r)) src='podcast';
+      else if(/google\.|bing\.|duckduckgo\.|search\./.test(r)) src='suche';
+      else if(r.indexOf(location.host)>-1) src='intern';
+      else src=r?'extern':'direkt';
+    }
+    return src.toLowerCase().replace(/[^a-z0-9_-]+/g,'-').slice(0,80);
+  }
+  function fill(){
+    var s=detectSrc();
+    document.querySelectorAll('form.signup-form-large input[name="SOURCE"]').forEach(function(i){ i.value=s; });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',fill); else fill();
+})();
 </script>
 <script>
 /* Funnel 04.12.2026: Quelle der Anmeldung (ref / utm_source+utm_campaign / Verweis-Seite) wird als
