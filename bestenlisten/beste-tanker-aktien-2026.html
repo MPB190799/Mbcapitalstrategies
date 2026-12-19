@@ -916,7 +916,7 @@ window.mbMidSubscribe=function(){
   var email=e?e.value.trim():"";
   if(!email||!email.includes("@")){if(m){m.style.display="block";m.style.color="#ef4444";m.textContent="Bitte eine gueltige E-Mail eingeben.";}return;}
   if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}
-  if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"blog-mid"});}
+  if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"de-beste-tanker-aktien-2026"});}
   // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
   try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
 };})();
