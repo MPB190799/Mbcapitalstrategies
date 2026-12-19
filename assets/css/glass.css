@@ -7,7 +7,7 @@
    Einheitliche Design-Schicht für ALLE Unterseiten (nicht index.html).
    Wird als LETZTES Stylesheet vor </head> geladen und vereinheitlicht:
      1. Design-Tokens (überschreibt abweichende Seiten-Tokens)
-     2. Typografie (Outfit + DM Serif Display für H1)
+     2. Typografie (Outfit + Cormorant Garamond für H1)
      3. Glas-Oberflächen (Karten, Boxen, Tabellen, Formulare, Nav, Footer)
      4. Responsive Schutz (Handy / Tablet / Desktop)
      5. Barrierefreiheit (reduzierte Transparenz/Bewegung, Fokus, Fallbacks)
