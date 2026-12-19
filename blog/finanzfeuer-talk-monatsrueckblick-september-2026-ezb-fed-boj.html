@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <!-- LCP-Fix: Kritische Fonts preloaden -->
+<meta charset="UTF-8">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0c0b09">
+<!-- LCP-Critical-CSS: Inline Above-the-Fold styles -->
+<style>
+:root{--gold:#d4af37;--bg:#0c0b09;--bg-soft:#151310;--text:#f0f1f5;--text-muted:#9aa0b8;--radius:16px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Outfit',system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin:0 0 18px;line-height:1.1;letter-spacing:-0.02em}
+.nav,header.header{position:sticky;top:0;z-index:100;background:rgba(12,11,9,0.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(212,175,55,0.1)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-brand span{color:var(--gold);font-weight:700;font-size:.9rem;letter-spacing:.02em;white-space:nowrap}
+.nav-hamburger{display:none;flex-direction:column;gap:4px;background:none;border:none;cursor:pointer;padding:4px}
+.nav-hamburger span{display:block;width:20px;height:2px;background:var(--gold);border-radius:2px}
+.container,.page-wrapper{max-width:1000px;margin:0 auto;padding:0 24px 80px}
+.breadcrumbs{max-width:940px;margin:16px auto 0;padding:0 20px;font-size:.82em;color:var(--text-muted)}
+.breadcrumbs a{color:var(--text-muted);text-decoration:none}
+.nav-mobile{display:none}@media(max-width:768px){.nav-links{display:none}.nav-hamburger{display:flex}h1{font-size:1.6rem}.nav-mobile.open{display:flex;flex-direction:column;background:rgba(12,11,9,.97);padding:16px 20px;gap:10px}.nav-mobile a{color:#cfd6e6;text-decoration:none;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.05);display:block}.nav-mobile .mob-label{color:#d4af37;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:10px 0 4px}}
+</style>
+
+  <title>Monatsrückblick September 2026: EZB, Fed &amp; BoJ erhöhen | Finanzfeuer T</title>
+  <meta name="description" content="Im September 2026 erhöhten EZB, Fed und BoJ binnen acht Tagen die Leitzinsen – ein Wendepunkt im Zinsregime.">
+  <meta name="author" content="Marco Bozem">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="canonical" href="https://mbcapitalstrategies.com/blog/finanzfeuer-talk-monatsrueckblick-september-2026-ezb-fed-boj.html" />
+  <link rel="alternate" hreflang="de" href="https://mbcapitalstrategies.com/blog/finanzfeuer-talk-monatsrueckblick-september-2026-ezb-fed-boj.html">
+  <link rel="alternate" hreflang="en" href="https://mbcapitalstrategies.com/blog/finanzfeuer-talk-monatsrueckblick-september-2026-ezb-fed-boj.html">
+  <link rel="alternate" hreflang="x-default" href="https://mbcapitalstrategies.com/blog/finanzfeuer-talk-monatsrueckblick-september-2026-ezb-fed-boj.html">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Monatsrückblick September 2026: EZB, Fed &amp; BoJ erhöhen | Finanzfeuer T">
+  <meta property="og:description" content="Im September 2026 erhöhten EZB, Fed und BoJ binnen acht Tagen die Leitzinsen – ein Wendepunkt im Zinsregime.">
+  <meta property="og:image" content="https://mbcapitalstrategies.com/assets/og-dividenden.jpg">
+  <meta property="og:url" content="https://mbcapitalstrategies.com/blog/finanzfeuer-talk-monatsrueckblick-september-2026-ezb-fed-boj.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="MB Capital Strategies">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Monatsrückblick September 2026: EZB, Fed &amp; BoJ erhöhen | Finanzfeuer T">
+  <meta name="twitter:description" content="Im September 2026 erhöhten EZB, Fed und BoJ binnen acht Tagen die Leitzinsen – ein Wendepunkt im Zinsregime.">
+  <meta name="twitter:image" content="https://mbcapitalstrategies.com/assets/og-dividenden.jpg">
+  <meta name="twitter:creator" content="@MBCapitalStrat">
+
+  <!-- Critical inline CSS -->
+<style>body{margin:0;background:#0c0b09;color:#f0f4ff;font-family:system-ui,-apple-system,sans-serif}h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.25;color:#f0f4ff;margin:0 0 .5em}section.container{max-width:900px;margin:0 auto;padding:20px 16px}</style>
+<link rel="preload" as="style" href="/blog/styles.min.css?v=5" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/blog/styles.min.css?v=5"></noscript>
+
+  <style>
+    .info-box{background:#1d1a15;padding:14px;border-left:4px solid #d4af37;border-radius:8px;margin:22px 0}
+    .risk-box{background:#22151a;padding:14px;border-left:4px solid #ff6b6b;border-radius:8px;margin:22px 0}
+    .cta-box{background:#151310;padding:22px;border-radius:12px;border:1px solid rgba(212,175,55,.35);margin:40px 0}
+    .cta-btn{display:inline-block;padding:12px 18px;background:#d4af37;color:#000;font-weight:700;border-radius:8px;text-decoration:none}
+    .breadcrumbs{max-width:900px;margin:20px auto;font-size:.9rem;color:#aaa}
+    .breadcrumbs a{color:#d4af37;text-decoration:none}
+    .investing-link-box{background:linear-gradient(135deg,#151310,#1d1a15);padding:22px 26px;border-radius:12px;border:2px solid rgba(212,175,55,.5);margin:30px 0;text-align:center}
+    .investing-link-box p{margin:8px 0 14px;color:#9aa6c0;font-size:.95rem}
+    .investing-link-box a.inv-btn{display:inline-block;padding:12px 22px;background:#d4af37;color:#000;font-weight:700;border-radius:8px;text-decoration:none;font-size:1rem}
+    .metrics-table{width:100%;border-collapse:collapse;margin:16px 0}
+    .metrics-table td,.metrics-table th{padding:10px 14px;border-bottom:1px solid rgba(212,175,55,.12);font-size:.93rem}
+    .metrics-table th{color:#d4af37;font-weight:700;text-align:left;background:#1d1a15}
+    .metrics-table td:first-child{color:#d4af37;font-weight:600}
+    .highlight-box{background:linear-gradient(135deg,#1d1a15,#151310);padding:18px 20px;border-radius:10px;border:1px solid rgba(212,175,55,.4);margin:24px 0}
+    .related-articles{background:rgba(212,175,55,.06);border:1px solid rgba(212,175,55,.2);border-radius:12px;padding:24px 28px;margin:40px 0}
+    .related-articles h3{color:#d4af37;font-size:1rem;font-weight:700;margin:0 0 16px;letter-spacing:.04em;text-transform:uppercase}
+    .related-articles ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+    .related-articles li a{color:#9aa6c0;text-decoration:none;font-size:.88rem;display:flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;border:1px solid rgba(212,175,55,.1);transition:all .2s}
+    .related-articles li a:hover{color:#d4af37;border-color:rgba(212,175,55,.35);background:rgba(212,175,55,.06)}
+    .peer-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.88rem}
+    .peer-table th{background:#1d1a15;color:#d4af37;padding:10px 12px;text-align:left;border-bottom:2px solid rgba(212,175,55,.3)}
+    .peer-table td{padding:9px 12px;border-bottom:1px solid rgba(212,175,55,.1);color:#e0e4ef}
+    .peer-table tr:nth-child(even){background:rgba(255,255,255,.02)}
+    .scenario-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:20px 0}
+    .scenario-card{padding:16px 18px;border-radius:10px;border:1px solid rgba(212,175,55,.25)}
+    .scenario-card.bull{border-color:#22c55e;background:rgba(34,197,94,.05)}
+    .scenario-card.base{border-color:#d4af37;background:rgba(212,175,55,.05)}
+    .scenario-card.bear{border-color:#ff6b6b;background:rgba(255,107,107,.05)}
+    .scenario-card h4{margin:0 0 8px;font-size:.95rem}
+    .scenario-card .price{font-size:1.4rem;font-weight:800;margin:4px 0}
+  </style>
+
+    <script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Monatsrückblick September 2026: EZB, Fed & BoJ erhöhen | Finanzfeuer T", "description": "Im September 2026 erhöhten EZB, Fed und BoJ binnen acht Tagen die Leitzinsen – ein Wendepunkt im Zinsregime.", "author": {"@type": "Person", "name": "Marco Bozem", "url": "https://mbcapitalstrategies.com/ueber-mich.html"}, "publisher": {"@type": "Organization", "name": "MB Capital Strategies", "url": "https://mbcapitalstrategies.com"}, "datePublished": "2026-12-19", "dateModified": "2026-12-19", "inLanguage": "de", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://mbcapitalstrategies.com/blog/finanzfeuer-talk-monatsrueckblick-september-2026-ezb-fed-boj.html"}}
+</script>
+  <script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://mbcapitalstrategies.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mbcapitalstrategies.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Monatsrückblick September 2026: EZB, Fed & BoJ erhöhen", "item": "https://mbcapitalstrategies.com/blog/finanzfeuer-talk-monatsrueckblick-september-2026-ezb-fed-boj.html"}]}
+</script>
+  <script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Warum korrigierte Gold trotz Krieg um 6,4 Prozent?", "acceptedAnswer": {"@type": "Answer", "text": "Im Talk wird erklärt, dass Realzinsen über 5 Prozent die Safe-Haven-Nachfrage überwiegen – Anleihen bieten eine sichere Rendite, die Gold nicht bietet."}}, {"@type": "Question", "name": "Was bedeutet Circular Trading im KI-Sektor?", "acceptedAnswer": {"@type": "Answer", "text": "Es handelt sich um interne Deals zwischen Big Tech-Firmen wie OpenAI, Nvidia und AMD, bei denen Aufträge untereinander platziert werden – die 730 Milliarden Dollar Capex für 2026 sind fast doppelt so hoch wie 2025."}}, {"@type": "Question", "name": "Wie hoch ist die Wahrscheinlichkeit für einen weiteren Fed-Hike im Oktober?", "acceptedAnswer": {"@type": "Answer", "text": "Rund 70 Prozent Wahrscheinlichkeit für einen weiteren Hike an der Fed-Sitzung am 27./28.10. sind eingepreist, wie im Talk genannt wird."}}, {"@type": "Question", "name": "Warum ist die Straße von Hormuz so wichtig für den Ölpreis?", "acceptedAnswer": {"@type": "Answer", "text": "Normalerweise fließen hier rund 20 Prozent des weltweit gehandelten Öls und ein höherer Anteil an LNG durch; aktuell passieren nur noch 12 bis 13 Schiffe pro Tag statt zuvor rund 100."}}]}
+</script>
+  <script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "VideoObject", "name": "Monatsrückblick September 2026: EZB, Fed & BoJ erhöhen | Der Finanzfeuertalk", "description": "Im September 2026 erhöhten EZB, Fed und BoJ binnen acht Tagen die Leitzinsen – ein Wendepunkt im Zinsregime.", "thumbnailUrl": "https://i.ytimg.com/vi/eWyylxSw7PA/hqdefault.jpg", "uploadDate": "2026-10-07", "embedUrl": "https://www.youtube-nocookie.com/embed/eWyylxSw7PA", "contentUrl": "https://www.youtube.com/watch?v=eWyylxSw7PA"}
+</script>
+  <!-- GA4 -->
+<script>window.mbLoadGA=window.mbLoadGA||function(){if(document.querySelector('script[src*="googletagmanager.com/gtag/js"]'))return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-J1NWEPPKNE";document.head.appendChild(s);};/* DSGVO 03.12.2026: Google Analytics erst nach Einwilligung laden */try{if(localStorage.getItem("mbcs_consent_v1")==="granted")window.mbLoadGA();}catch(e){}</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  var mbcsExistingConsent = (function(){ try { return localStorage.getItem('mbcs_consent_v1'); } catch(e) { return null; } })();
+  gtag('consent', 'default', {
+    'ad_storage': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'),
+    'analytics_storage': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'),
+    'ad_user_data': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'),
+    'ad_personalization': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied')
+  });
+  gtag('config', 'G-J1NWEPPKNE');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;if(!a)return;try{gtag('event','affiliate_click',{link_host:a.hostname,link_url:a.href.slice(0,200),page_path:location.pathname});}catch(_){}},true);
+</script>
+
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/gf-QGYvz_MVcBeNP4NJtEtq.woff2" crossorigin>
+  <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
+<!-- CLS-Ad-Reservation-Sweep 2026-07-10 web-design-agent: inline min-height fallback -- nav.js injects the same rule but only after defer-script execution, which reflows already-laid-out ins.adsbygoogle elements (late shift). Inline <style> in <head> guarantees the reserved space exists at first paint, zero visual change for filled slots. -->
+<style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}[id^="google_anchor"],.gad-anchor-container{display:none!important}ins.adsbygoogle[data-anchor-shown="true"]{display:none!important}</style>
+<link rel="stylesheet" href="/assets/css/glass.css?v=3">
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a href="/" class="nav-brand">
+      <picture><source srcset="/Logo.webp" type="image/webp"><img src="/Logo.webp" alt="MB Capital Strategies" width="40" height="40" fetchpriority="high"></picture>
+      <span>MB Capital Strategies</span>
+    </a>
+    <button class="nav-hamburger" id="navHamburger" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="/">Startseite</a>
+      <a href="/depot-strategie/">Depot-Strategie</a>
+      <a href="/hard-asset-guide/">Hard Asset Guide</a>
+      <div class="dropdown">
+        <button class="dropdown-btn" aria-haspopup="true" aria-label="Themen-Menü öffnen">Themen ▾</button>
+        <div class="dropdown-content">
+          <a href="/shipping/">🚢 Shipping</a>
+          <a href="/midstream/">🛢️ Pipelines / Midstream</a>
+          <a href="/mining-aktien/">⛏️ Mining Aktien</a>
+          <a href="/upstream-aktien/">🛢️ Upstream Aktien</a>
+          <hr>
+          <a href="/kategorien/high-yield-aktien.html">💰 High-Yield Aktien</a>
+          <a href="/rohstoff-superzyklus-master.html">🌋 Rohstoff Superzyklus</a>
+          <hr>
+          <a href="/bestenlisten/beste-lng-aktien-2026.html">🔥 Beste LNG-Aktien 2026</a>
+          <a href="/bestenlisten/beste-tanker-aktien-2026.html">🚢 Beste Tanker-Aktien 2026</a>
+          <a href="/bestenlisten/top-5-high-yield-aktien-2026.html">💸 Top 5 High-Yield 2026</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-btn" aria-haspopup="true" aria-label="Podcast-Menü öffnen">Podcast ▾</button>
+        <div class="dropdown-content">
+          <a href="/podcast/">🎧 Alle Podcasts</a>
+          <hr>
+          <a href="/podcast/der-finanzfeuer-talk.html">🔥 Finanzfeuer Talk</a>
+          <a href="/podcast/mein-weg-zur-dividendenstrategie-2025.html">💰 Dividenden-Journey</a>
+          <a href="/podcast/timing-ist-alles-dividendenstrategie-podcast-2025.html">⏱️ Timing &amp; Zyklen</a>
+          <hr>
+          <a href="/podcast/maritime-investments-schifffahrtsaktien-2025.html">🚢 Maritime / Shipping</a>
+          <a href="/podcast/bdc-aktien-erklaert-2025.html">🏦 BDC Aktien</a>
+          <a href="/podcast/mining-serie-high-dividend-ressourcen-2025-2028.html">⛏️ Mining Serie</a>
+        </div>
+      </div>
+      <a href="/blog/">Blog</a>
+      <a href="/investing-analysen.html">Investing.com</a>
+      <a href="/toolbox.html">Toolbox</a>
+      <a href="/glossar/">Glossar</a>
+      <a href="/finanzbildung.html">Finanzbildung</a>
+      <a href="/werbung.html">Partner</a>
+    </nav>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="Mobile Navigation">
+    <a href="/">Startseite</a>
+    <a href="/depot-strategie/">Depot-Strategie</a>
+    <a href="/hard-asset-guide/">Hard Asset Guide</a>
+    <div class="mob-label">Themen</div>
+    <a href="/shipping/">🚢 Shipping</a>
+    <a href="/midstream/">🛢️ Midstream / Pipelines</a>
+    <a href="/mining-aktien/">⛏️ Mining Aktien</a>
+    <a href="/upstream-aktien/">🛢️ Upstream Aktien</a>
+    <a href="/kategorien/high-yield-aktien.html">💰 High-Yield Aktien</a>
+    <a href="/rohstoff-superzyklus-master.html">🌋 Rohstoff Superzyklus</a>
+    <div class="mob-label">Content</div>
+    <a href="/blog/">📰 Blog</a>
+    <a href="/podcast/">🎙️ Podcast</a>
+    <a href="/investing-analysen.html">🔗 Investing.com</a>
+    <a href="/toolbox.html">🧰 Toolbox</a>
+    <a href="/glossar/">📗 Glossar</a>
+    <a href="/werbung.html">🤝 Werbung &amp; Partner</a>
+  </nav>
+</header>
+<script>
+  (document.getElementById('navHamburger')||{addEventListener:function(){}}).addEventListener('click',function(){
+    var m=document.getElementById('navMobile');
+    var open=m.classList.toggle('open');
+    this.setAttribute('aria-expanded',open);
+  });
+</script>
+
+
+<nav class="breadcrumbs">
+  <a href="/">Start</a> &rsaquo;
+  <a href="/blog/">Blog</a> &rsaquo;
+  <span>Monatsrückblick September 2026: EZB, Fed &amp; BoJ erhöhen</span>
+</nav>
+
+<section class="container">
+<!-- AEO Answer-First Block -->
+<div style="background:rgba(212,175,55,0.07);border-left:4px solid #D4AF37;border-radius:8px;padding:16px 20px;margin:0 0 24px;">
+  <p style="margin:0;color:#e8eaf0;font-size:0.97rem;line-height:1.6;">Der September 2026 war geprägt von einer globalen Zinswende nach oben: Binnen acht Tagen erhöhten EZB, Fed und Bank of Japan die Leitzinsen – ausgelöst durch den Energiepreisschock der eskalierten Hormuz-Krise. Im Talk wird dieser Monat als Wendepunkt eingeordnet, in dem das Zinsregime um 180 Grad drehte: von Senkungserwartung zu &#x27;höher für länger&#x27;.</p>
+</div>
+
+<h1>Monatsrückblick September 2026: EZB, Fed &amp; BoJ erhöhen – Der Finanzfeuer Talk</h1>
+
+<p style="font-size:.9rem;color:#9aa6c0">
+Ver&ouml;ffentlicht: 19.12.2026 &nbsp;&middot;&nbsp; Zahlenstand: 2026-10-07 &nbsp;&middot;&nbsp;
+Hinweis: Dieser Beitrag stellt <strong>keine Anlageberatung</strong> dar, sondern dient ausschlie&szlig;lich der Information und pers&ouml;nlichen Einordnung. Keine Kauf- oder Verkaufsempfehlung.
+</p>
+
+<!-- TOP AD -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7097302643579933" crossorigin="anonymous"></script>
+<ins class="adsbygoogle" style="display:block;text-align:center;margin:24px auto"
+     data-ad-client="ca-pub-7097302643579933"
+     data-ad-slot="3778191657"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+
+<div class="info-box">
+&#128204; <strong>Kurzfassung:</strong> Im September 2026 erhöhten EZB, Fed und BoJ binnen acht Tagen die Leitzinsen – ein Wendepunkt im Zinsregime. US-Aktien hielten sich dank KI-Rally (Nasdaq plus 1,9 Prozent), während Europa deutlich verlor (DAX minus 4,0 Prozent). Gold korrigierte trotz Krieg um 6,4 Prozent auf rund 4.210 Dollar, Öl spitzte auf 107 Dollar zu. Der Ausblick für Oktober zeigt weitere Zinsentscheidungen und die anhaltende Hormuz-Krise als zentrale Variablen.
+</div>
+
+<h2>Das Video zum Artikel</h2>
+<div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:16px 0 28px"><iframe src="https://www.youtube-nocookie.com/embed/eWyylxSw7PA" title="Monatsrückblick September 2026: EZB, Fed &amp; BoJ erhöhen | Der Finanzfeuertalk" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+<h2>Die Folge hören und sehen</h2>
+<div style="margin:8px 0 4px"><a href="https://www.youtube.com/watch?v=eWyylxSw7PA" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;border:1px solid rgba(212,175,55,.45);color:#f5f6fa;background:rgba(212,175,55,.08);margin:0 10px 10px 0">▶ YouTube</a><a href="https://open.spotify.com/show/2j9OzcSCsghPvyV7hegLHI" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;border:1px solid rgba(212,175,55,.45);color:#f5f6fa;background:rgba(212,175,55,.08);margin:0 10px 10px 0">🎧 Spotify</a><a href="https://podcasts.apple.com/de/podcast/id1866542893" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;border:1px solid rgba(212,175,55,.45);color:#f5f6fa;background:rgba(212,175,55,.08);margin:0 10px 10px 0">🎙 Apple Podcasts</a></div><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0 6px"><div style="background:rgba(255,255,255,0.035);border:1px solid rgba(212,175,55,.28);border-radius:14px;padding:16px 18px"><div style="color:#D4AF37;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700">Host</div><div style="color:#f5f6fa;font-weight:700;font-size:1.05rem;margin:4px 0">Marco Bozem &middot; MB Capital Strategies</div><div style="color:#9aa6c0;font-size:.9rem;line-height:1.55">Bilanz, Cashflow, Dividende, Bewertung. <a href="https://www.youtube.com/@mbcapitalstrategies" target="_blank" rel="noopener" style="color:#D4AF37">YouTube-Kanal</a></div></div><div style="background:rgba(255,255,255,0.035);border:1px solid rgba(200,38,46,.45);border-radius:14px;padding:16px 18px"><div style="color:#FF6A1A;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700">Host</div><div style="color:#f5f6fa;font-weight:700;font-size:1.05rem;margin:4px 0"><a href="https://www.youtube.com/@AlgTopo_5" target="_blank" rel="noopener" style="color:#f5f6fa;text-decoration:none">AlgTopo_5 - The Finance Dragon</a></div><div style="color:#9aa6c0;font-size:.9rem;line-height:1.55">Relative St&auml;rke, Trendstruktur, Sektorrotation. <a href="https://www.youtube.com/@AlgTopo_5" target="_blank" rel="noopener" style="color:#FF6A1A">Zum Kanal von AlgTopo_5</a></div></div></div>
+
+<h2>Die Kernaussagen</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:14px 0 26px"><div style="background:rgba(255,255,255,0.035);border:1px solid rgba(212,175,55,.22);border-radius:14px;padding:16px 18px;display:flex;gap:14px"><div style="flex:0 0 34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#D4AF37,#8a6d1c);color:#0b0d12;font-weight:800;display:flex;align-items:center;justify-content:center">1</div><div style="color:#e8eaf0;line-height:1.6;font-size:.97rem">EZB, Fed und Bank of Japan erhöhten binnen acht Tagen die Leitzinsen – das Zinsregime 2026 drehte von Senkungserwartung zu &#x27;höher für länger&#x27;.</div></div><div style="background:rgba(255,255,255,0.035);border:1px solid rgba(212,175,55,.22);border-radius:14px;padding:16px 18px;display:flex;gap:14px"><div style="flex:0 0 34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#D4AF37,#8a6d1c);color:#0b0d12;font-weight:800;display:flex;align-items:center;justify-content:center">2</div><div style="color:#e8eaf0;line-height:1.6;font-size:.97rem">Die Straße von Hormuz ist faktisch gesperrt: Nur noch 12 bis 13 Schiffe pro Tag passieren sie, zuvor waren es rund 100. September.</div></div><div style="background:rgba(255,255,255,0.035);border:1px solid rgba(212,175,55,.22);border-radius:14px;padding:16px 18px;display:flex;gap:14px"><div style="flex:0 0 34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#D4AF37,#8a6d1c);color:#0b0d12;font-weight:800;display:flex;align-items:center;justify-content:center">3</div><div style="color:#e8eaf0;line-height:1.6;font-size:.97rem">US-Aktien blieben dank KI-Rally robust (S&amp;P 500 minus 0,4 Prozent, Nasdaq plus 1,9 Prozent), während der DAX um 4,0 Prozent nachgab – getrieben unter anderem von Rheinmetall mit minus 17,2 Prozent.</div></div><div style="background:rgba(255,255,255,0.035);border:1px solid rgba(212,175,55,.22);border-radius:14px;padding:16px 18px;display:flex;gap:14px"><div style="flex:0 0 34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#D4AF37,#8a6d1c);color:#0b0d12;font-weight:800;display:flex;align-items:center;justify-content:center">4</div><div style="color:#e8eaf0;line-height:1.6;font-size:.97rem">Gold korrigierte trotz Krieg um 6,4 Prozent auf rund 4.210 Dollar: Realzinsen über 5 Prozent schlagen die Safe-Haven-Nachfrage.</div></div><div style="background:rgba(255,255,255,0.035);border:1px solid rgba(212,175,55,.22);border-radius:14px;padding:16px 18px;display:flex;gap:14px"><div style="flex:0 0 34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#D4AF37,#8a6d1c);color:#0b0d12;font-weight:800;display:flex;align-items:center;justify-content:center">5</div><div style="color:#e8eaf0;line-height:1.6;font-size:.97rem">Bitcoin schloss den Monat plus 6,3 Prozent bei rund 83.483 Dollar – zum vierten Mal in Folge ein grüner Monat, trotz Ablehnung des CLARITY Act und Fed-Hike.</div></div><div style="background:rgba(255,255,255,0.035);border:1px solid rgba(212,175,55,.22);border-radius:14px;padding:16px 18px;display:flex;gap:14px"><div style="flex:0 0 34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#D4AF37,#8a6d1c);color:#0b0d12;font-weight:800;display:flex;align-items:center;justify-content:center">6</div><div style="color:#e8eaf0;line-height:1.6;font-size:.97rem">Die Blasen-Debatte um KI-Capex (730 Milliarden Dollar für 2026) und Circular Trading ist Mainstream; die Rotation von GPU zu CPU beschleunigte sich im September mit AMD erstmals über 1 Billion Dollar Marktkapitalisierung.</div></div></div>
+
+<!-- Newsletter CTA DE -->
+<div class="mb-newsletter-cta" style="background:#12100d;padding:24px 28px;border-radius:8px;border-left:4px solid #D4AF37;margin:36px 0;font-family:Outfit,sans-serif;">
+  <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
+    <span style="color:#D4AF37;font-size:1.1rem;">&#x1F4CA;</span>
+    <h3 style="color:#D4AF37;margin:0;font-size:1rem;font-weight:700;">Wochenr&#xFC;ckblick Hard Assets &amp; Dividenden &mdash; kostenlos</h3>
+  </div>
+  <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;">Marcos wöchentlicher Marktüberblick: Shipping, Mining, Energie, REITs. Jeden Sonntag, kein Spam, abmeldbar.</p>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;">
+    <input type="email" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
+      style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
+    <button onclick="mbMidSubscribe()" data-cta="newsletter-de-mid"
+      style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
+  </div>
+  <p id="mb-mid-msg" style="color:#6b7a99;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
+  <p style="color:#6b7a99;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
+</div>
+<script>
+(function(){if(window._mbMidSubDefined)return;window._mbMidSubDefined=true;
+window.mbMidSubscribe=function(){
+  var e=document.getElementById("mb-mid-email"),m=document.getElementById("mb-mid-msg");
+  var email=e?e.value.trim():"";
+  if(!email||!email.includes("@")){if(m){m.style.display="block";m.style.color="#ef4444";m.textContent="Bitte eine gueltige E-Mail eingeben.";}return;}
+  if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}
+  if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"blog-mid"});}
+  // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
+  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
+};})();
+</script>
+
+<h2>Kapitel im Überblick</h2>
+<ol style="list-style:none;padding:0;margin:16px 0 26px"><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=5s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">00:05</a><strong style="color:#f5f6fa;font-size:1.02rem">Themenüberblick des Monats</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Im Talk werden die zentralen Ereignisse des September 2026 vorgestellt: Zinserhöhungen der großen Notenbanken, die eskalierte Hormuz-Krise, der Meta Muse Launch und die Ablehnung des CLARITY Act. Die beiden skizzieren den Rahmen für die folgende Analyse.</p></li><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=142s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">02:22</a><strong style="color:#f5f6fa;font-size:1.02rem">Globale Zinswende nach oben</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Der Kernsatz des Monats wird formuliert: Binnen acht Tagen erhöhten EZB, Fed und BoJ die Leitzinsen. Ausgelöst wurde die Wende durch den Energiepreisschock der Hormuz-Krise; das Zinsregime drehte von Senkungserwartung zu &#x27;höher für länger&#x27;.</p></li><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=325s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">05:25</a><strong style="color:#f5f6fa;font-size:1.02rem">Bauzinsen und Immobilienmarkt in Deutschland</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Die Refinanzierungswelle für Kredite, die vor acht bis zehn Jahren zu Niedrigzinsen abgeschlossen wurden, könnte den Konsum und die Immobilienpreise belasten.</p></li><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=644s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">10:44</a><strong style="color:#f5f6fa;font-size:1.02rem">Marktperformance im September</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Die Performance wird aufgeteilt: S&amp;P 500 minus 0,4 Prozent dank KI-Rally, Nasdaq plus 1,9 Prozent mit Meta Muse und CPU-Rotation. Der DAX verlor 4,0 Prozent, getrieben von Rheinmetall (minus 17,2 Prozent) und der EZB-Erhöhung.</p></li><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=780s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">13:00</a><strong style="color:#f5f6fa;font-size:1.02rem">Stagflation-Dilemma der Notenbanken</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Im Talk wird das Zwickmühle-Szenario beschrieben: Die Notenbanken müssen die Zinsen erhöhen wegen hartnäckiger Inflation, können es aber nicht ohne Risiko für eine ohnehin schwächelnde Konjunktur. Der Auslöser ist diesmal kein Nachfrageschock, sondern ein Angebotschock im Energiebereich.</p></li><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=1739s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">28:59</a><strong style="color:#f5f6fa;font-size:1.02rem">Hormuz-Krise als Taktgeber</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Die Straße von Hormuz bleibt faktisch gesperrt mit nur 12 bis 13 Schiffen pro Tag. Brent spitzte auf 107 Dollar zu, die IEA revidierte ihre Jahresprognose 2026 nach oben. Jede Öffnungs- oder Eskalationsmeldung bewegt den Ölpreis um rund 10 Dollar.</p></li><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=2155s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">35:55</a><strong style="color:#f5f6fa;font-size:1.02rem">KI-Rotation und Meta Muse Launch</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Der Markt rotiert von GPU zu CPU: AMD erreichte erstmals über 1 Billion Dollar Marktkapitalisierung, Intel legte 12,1 Prozent zu. Der Meta Muse Launch trieb die Aktie an einem Tag um 11,4 Prozent – der KI-Trade wird breiter und zugleich fragiler.</p></li><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=2567s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">42:47</a><strong style="color:#f5f6fa;font-size:1.02rem">Blasen-Debatte: Circular Trading und Capex</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Die Kritik an internen Deals zwischen Big Tech-Firmen (OpenAI, Nvidia, AMD) und die 730 Milliarden Dollar KI-Capex für 2026 stehen im Zentrum. Die Analogie zum frühen Internet wird gezogen: Werbung und Provisionen als Geschäftsmodell könnten die hohen Investitionen tragen.</p></li><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=2884s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">48:04</a><strong style="color:#f5f6fa;font-size:1.02rem">Bitcoin trotzt CLARITY Act Niederlage</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Trotz Ablehnung des Kryptomarktstrukturgesetzes mit 49 zu 50 Stimmen und dem Fed-Hike schloss Bitcoin den Monat plus 6,3 Prozent. Es ist der vierte grüne Monat in Folge; die Jahresbilanz bleibt jedoch rot.</p></li><li style="position:relative;padding:0 0 22px 28px;border-left:2px solid rgba(212,175,55,.35);margin-left:8px"><span style="position:absolute;left:-7px;top:4px;width:12px;height:12px;border-radius:50%;background:#D4AF37;box-shadow:0 0 0 4px rgba(212,175,55,.15)"></span><a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=3157s" target="_blank" rel="noopener" style="display:inline-block;font-family:monospace;font-size:.85rem;color:#0b0d12;background:#D4AF37;border-radius:6px;padding:2px 8px;margin-right:10px;text-decoration:none;font-weight:700">52:37</a><strong style="color:#f5f6fa;font-size:1.02rem">Ausblick Oktober 2026</strong><p style="margin:8px 0 0;color:#e8eaf0;line-height:1.65">Die wichtigsten Termine werden vorgestellt: US-Jobs Report am 2.10., US-CPI am 14.10., Fed-Sitzung am 27./28.10. mit rund 70 Prozent Wahrscheinlichkeit für einen weiteren Hike, EZB am 29.10. sowie laufende Hormuz-Verhandlungen und Q3-Earnings ab Mitte Oktober.</p></li></ol>
+
+<h2>Einordnung für langfristige Anleger</h2>
+<p>Für langfristige Anleger zeigt der September ein klares Bild: Realzinsen über 5 Prozent setzen Aktien unter Bewertungsdruck, während gleichzeitig die Inflation durch Energiepreise anzieht. Im Talk wird betont, dass Anleihen mit rund 5 Prozent Rendite eine Alternative darstellen und der Aktienmarkt darüber liegen muss – was Bewertungen komprimiert. Gleichzeitig bleibt Energie der einzige strukturell positive Aktiensektor, solange Hormuz gesperrt ist.</p><p>Die genannten Risiken sind vielschichtig: Die Yen-Carry-Trade-Auflösung könnte globale Aktienverkäufe auslösen, die Refinanzierungswelle im Immobilienmarkt drückt den Konsum, und die politische Lage in den USA (nächste Shutdown-Klippe am 11.12.) erhöht das Politikrisiko. In Deutschland kommt hinzu: Energieimporteuer ohne eigenen KI-Boom, Autokrise und Friedenshoffnungen, die Rüstungswerte treffen.</p><p>Im Talk wird abschließend darauf hingewiesen, dass der September zwar ein schwieriger Monat war, aber drei aufeinanderfolgende grüne Monate bei Bitcoin und die anhaltende KI-Nachfrage positive Signale setzen. Die Empfehlung lautet, nicht aus dem Markt zu steigen – Kursrücksetzer werden als Chance für zusätzliche Einzahlungen eingeordnet.</p>
+
+<h2>Zitate aus dem Talk</h2>
+<figure style="margin:0 0 16px;padding:18px 22px;border-left:4px solid #D4AF37;background:linear-gradient(90deg,rgba(212,175,55,.09),rgba(212,175,55,0));border-radius:0 12px 12px 0"><blockquote style="margin:0;color:#f5f6fa;font-size:1.08rem;line-height:1.6;font-style:italic">&bdquo;Aktuell fließen ca. 12 bis 13 Schiffe pro Tag durch.&ldquo;</blockquote><figcaption style="margin-top:8px;color:#9aa6c0;font-size:.85rem">Aus dem Finanzfeuer Talk &middot; <a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=1739s" target="_blank" rel="noopener" style="color:#D4AF37">bei 28:59 anh&ouml;ren</a></figcaption></figure><figure style="margin:0 0 16px;padding:18px 22px;border-left:4px solid #D4AF37;background:linear-gradient(90deg,rgba(212,175,55,.09),rgba(212,175,55,0));border-radius:0 12px 12px 0"><blockquote style="margin:0;color:#f5f6fa;font-size:1.08rem;line-height:1.6;font-style:italic">&bdquo;Der größte Fehler ist es nicht investiert zu sein.&ldquo;</blockquote><figcaption style="margin-top:8px;color:#9aa6c0;font-size:.85rem">Aus dem Finanzfeuer Talk &middot; <a href="https://www.youtube.com/watch?v=eWyylxSw7PA&amp;t=3294s" target="_blank" rel="noopener" style="color:#D4AF37">bei 54:54 anh&ouml;ren</a></figcaption></figure>
+
+<h2>H&auml;ufige Fragen</h2>
+<h3>Warum korrigierte Gold trotz Krieg um 6,4 Prozent?</h3>
+<p>Im Talk wird erklärt, dass Realzinsen über 5 Prozent die Safe-Haven-Nachfrage überwiegen – Anleihen bieten eine sichere Rendite, die Gold nicht bietet.</p>
+<h3>Was bedeutet Circular Trading im KI-Sektor?</h3>
+<p>Es handelt sich um interne Deals zwischen Big Tech-Firmen wie OpenAI, Nvidia und AMD, bei denen Aufträge untereinander platziert werden – die 730 Milliarden Dollar Capex für 2026 sind fast doppelt so hoch wie 2025.</p>
+<h3>Wie hoch ist die Wahrscheinlichkeit für einen weiteren Fed-Hike im Oktober?</h3>
+<p>Rund 70 Prozent Wahrscheinlichkeit für einen weiteren Hike an der Fed-Sitzung am 27./28.10. sind eingepreist, wie im Talk genannt wird.</p>
+<h3>Warum ist die Straße von Hormuz so wichtig für den Ölpreis?</h3>
+<p>Normalerweise fließen hier rund 20 Prozent des weltweit gehandelten Öls und ein höherer Anteil an LNG durch; aktuell passieren nur noch 12 bis 13 Schiffe pro Tag statt zuvor rund 100.</p>
+
+<!-- Interner CTA: YOC-Rechner -->
+<div class="cta-box" style="border-left:4px solid #d4af37;margin:28px 0;">
+  <h3 style="margin:0 0 8px;color:#d4af37;">Deine persönliche Dividendenrendite berechnen</h3>
+  <p style="margin:0 0 12px;color:#cfd6e6;">Wie stark arbeitet dein eingesetztes Kapital wirklich? Der <strong>Yield-on-Cost-Rechner</strong> zeigt dir deine persönliche Rendite auf den Einstandskurs — kostenlos &amp; sofort.</p>
+  <a href="/tools/yield-on-cost-rechner.html" style="display:inline-block;background:#d4af37;color:#0c0b09;font-weight:700;padding:10px 22px;border-radius:6px;text-decoration:none;">Zum YOC-Rechner &rarr;</a>
+</div>
+
+<!-- Author Box -->
+<div class="author-box" style="max-width:860px;margin:40px auto 0;">
+  <picture><source srcset="/marco.webp" type="image/webp"><img src="/marco.webp" onerror="this.onerror=null;this.src='/marco.webp'" alt="Marco Bozem" class="author-img" width="64" height="64" loading="lazy"></picture>
+  <div class="author-info">
+    <span class="author-label">Autor</span>
+    <strong class="author-name">Marco Bozem</strong>
+    <p class="author-bio">Unabh&auml;ngiger Investor &amp; Finanz-Analyst mit Fokus auf Hard Assets, Rohstoffe und Cashflow-Strategien. Gr&uuml;nder von MB Capital Strategies.</p>
+    <div class="author-links">
+      <a href="/ueber-marco-bozem/">&Uuml;ber Marco</a>
+      <a href="https://www.youtube.com/@mbcapitalstrategies" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://www.linkedin.com/in/marco-bozem-182173295" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<!-- Sources Box -->
+<div class="sources-box" style="max-width:860px;margin:16px auto 0;">
+  <h4>Datenquellen &amp; Referenzen</h4>
+  <ul>
+    <li>Video &bdquo;Monatsrückblick September 2026: EZB, Fed &amp; BoJ erhöhen | Der Finanzfeuertalk&ldquo; auf dem YouTube-Kanal MB Capital Strategies: <a href="https://www.youtube.com/watch?v=eWyylxSw7PA">https://www.youtube.com/watch?v=eWyylxSw7PA</a></li>
+    <li>Co-Host: <a href="https://www.youtube.com/@AlgTopo_5">AlgTopo_5 - The Finance Dragon</a></li>
+    <li>Podcast: <a href="https://open.spotify.com/show/2j9OzcSCsghPvyV7hegLHI">Spotify</a> &middot; <a href="https://podcasts.apple.com/de/podcast/id1866542893">Apple Podcasts</a></li>
+    <li>Faktenstand laut Folge: 2026-10-07; Aussagen und Zahlen vor Veröffentlichung unabhängig faktengeprüft</li>
+  </ul>
+  <p class="sources-disclaimer">Keine Anlageberatung. Alle Angaben ohne Gew&auml;hr. Bitte eigene Due Diligence durchf&uuml;hren.</p>
+</div>
+
+<p style="font-size:0.85rem;color:#9aa6c0;margin:16px 0;"><strong>Verwandte Artikel:</strong> <a href="/blog/">Alle Artikel</a></p>
+
+</section>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>MB Capital Strategies</h4>
+      <a href="/">Startseite</a>
+      <a href="/ueber-marco-bozem/">Über Marco Bozem</a>
+      <a href="/depot-strategie/">Depot-Strategie</a>
+      <a href="/hard-asset-guide/">Hard Asset Guide</a>
+    </div>
+    <div class="footer-col">
+      <h4>Sektoren</h4>
+      <a href="/mining-aktien/">Mining Aktien</a>
+      <a href="/shipping/">Shipping Aktien</a>
+      <a href="/dividendenstrategie/">Dividendenstrategie</a>
+      <a href="/midstream/">Midstream</a>
+      <a href="/rohstoff-superzyklus-master.html">Rohstoff Superzyklus</a>
+      <a href="/geopolitik/">Geopolitik</a>
+    </div>
+    <div class="footer-col">
+      <h4>Content &amp; Tools</h4>
+      <a href="/blog/">Blog</a>
+      <a href="/podcast/">Podcast</a>
+      <a href="/toolbox.html">Toolbox</a>
+      <a href="/rechner/">Finanzrechner</a>
+      <a href="/glossar/">Glossar</a>
+    </div>
+    <div class="footer-col">
+      <h4>Rechtliches</h4>
+      <a href="/impressum.html">Impressum</a>
+      <a href="/datenschutz.html">Datenschutz</a>
+      <a href="/vertrag-widerrufen.html">Vertrag widerrufen</a> · <a href="/vertraege-kuendigen.html">Verträge hier kündigen</a>
+      <a href="/disclaimer.html">Disclaimer</a>
+      <a href="/affiliate-offenlegung.html">Affiliate-Offenlegung</a>
+      <a href="https://mbcapitalstrategiesglobal.com/" target="_blank" rel="noopener noreferrer">English Site</a>
+      <a href="/insider/?src=de-finanzfeuer-talk-monatsrueckblick-september-2026-ezb-fed-boj">Newsletter abonnieren</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 MB Capital Strategies &middot; Marco Bozem</span>
+    <span>Keine Anlageberatung &middot; Alle Angaben ohne Gewähr</span>
+  </div>
+  <p class="footer-bmc" style="margin:14px 0 0;font-size:.85em;opacity:.85;text-align:center">☕ Wenn dir die Analysen helfen, kannst du sie hier unterstützen: <a href="https://buymeacoffee.com/mbcapitalstrategies" target="_blank" rel="noopener" style="color:var(--gold,#D4AF37)">buymeacoffee.com/mbcapitalstrategies</a></p>
+</footer>
+<script src="/assets/js/nav.min.js" defer></script>
+<script src="/assets/js/glossar-linking.js" defer></script>
+</body>
+</html>
