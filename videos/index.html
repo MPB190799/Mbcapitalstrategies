@@ -1322,20 +1322,6 @@
 </footer>
 <script src="/assets/js/nav.min.js" defer></script>
 
-<script>
-  const searchInput = document.getElementById('glossar-search');
-  const terms = document.querySelectorAll('details.term');
-
-  searchInput.addEventListener('input', function () {
-    const q = this.value.toLowerCase().trim();
-
-    terms.forEach(term => {
-      const text = (term.getAttribute('data-term') + ' ' + term.innerText).toLowerCase();
-      term.style.display = q === '' || text.includes(q) ? 'block' : 'none';
-    });
-  });
-</script>
-  
 <script src="/glossar/glossar.js"></script>
 
 </body>
