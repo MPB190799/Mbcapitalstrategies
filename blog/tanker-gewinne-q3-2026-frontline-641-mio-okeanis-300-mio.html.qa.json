@@ -1,0 +1,16 @@
+{
+  "checker": "code-pruefer-agent",
+  "content_sha": "0fd17e46e8ac1ab0358070c8c704f6ae5e8bf504b928ffc5b316acbf92da1fd8",
+  "score": 14,
+  "max_score": 14,
+  "platform": "blog-de",
+  "compliance": "pass",
+  "factcheck": "pass",
+  "facts_verified": 22,
+  "facts_total": 22,
+  "numbers_verified_by": "claude",
+  "source": "Unternehmens-Pressemitteilungen/SEC-Filings Q3 2026 (FRO 20.11., Okeanis SEC 6-K 11.11., DHT 09.11., Teekay 11.11.2026), lokal belegt via Dorian-Earnings-Mails + Video-Fakten-Ledger; 2 Pruefer-Korrekturen: Ticker OKE->ECO, falscher Okeanis-Kurs-Claim entfernt (siehe .facts.json claim fix-kurs)",
+  "numbers_source": "FRO/Okeanis/DHT/Teekay Q3-2026-Ergebnisse aus Unternehmens-Pressemitteilungen und SEC-Filings, nicht aus OpenClaw",
+  "r16_override_reason": "",
+  "date": "2026-12-22T00:00:00Z"
+}

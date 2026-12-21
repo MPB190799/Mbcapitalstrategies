@@ -1,0 +1,228 @@
+{
+ "asset": "/home/mbcap/websites/DE-Seite/blog/tanker-gewinne-q3-2026-frontline-641-mio-okeanis-300-mio.html",
+ "created_at": "2026-12-22T00:00:00Z",
+ "created_by": "code-pruefer-agent",
+ "method": "Faktencheck 22.12.2026 (Auftrag a-20261221T031659Z): jede Zahl gegen >=2 lokale verifizierte Quellen (Dorian-Earnings-Mails output/cockpit-hub/earnings/ + Video-FAKTAEN-LEDGER output/skript-sprint-20112026/out/Shipping_Tanker/Shipping_Tanker_Skript.md.facts.json, alle VERIFIED, Primärquellen FRO-PM 20.11./Okeanis SEC 6-K 11.11./DHT-PM GlobeNewswire 09.11./Teekay SEC 6-K 11.11.2026)",
+ "claims": [
+  {
+   "id": "fro-profit",
+   "claim": "Frontline: GAAP-Gewinn Q3 2026",
+   "value": "641,4 Mio $",
+   "source": "Frontline plc Q3 2026 Results-Pressemitteilung, 20.11.2026 (Board 19.11.2026); Beleg lokal: output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Video-Ledger output/skript-sprint-20112026/out/Shipping_Tanker/Shipping_Tanker_Skript.md.facts.json (fro-profit etc.)",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.frontlineplc.cy/press-releases/",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "fro-eps",
+   "claim": "Frontline: EPS Q3 2026",
+   "value": "2,88 $",
+   "source": "Frontline plc Q3 2026 Results-Pressemitteilung, 20.11.2026 (Board 19.11.2026); Beleg lokal: output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Video-Ledger output/skript-sprint-20112026/out/Shipping_Tanker/Shipping_Tanker_Skript.md.facts.json (fro-profit etc.)",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.frontlineplc.cy/press-releases/",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "fro-div",
+   "claim": "Frontline: reguläre Quartalsdividende",
+   "value": "2,38 $",
+   "source": "Frontline plc Q3 2026 Results-Pressemitteilung, 20.11.2026 (Board 19.11.2026); Beleg lokal: output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Video-Ledger output/skript-sprint-20112026/out/Shipping_Tanker/Shipping_Tanker_Skript.md.facts.json (fro-profit etc.)",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.frontlineplc.cy/press-releases/",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "fro-sdiv",
+   "claim": "Frontline: Sonderdividende aus VLCC-Verkauf (2 VLCCs 270,0 Mio $ verkauft, netto 179,0 Mio $)",
+   "value": "0,80 $",
+   "source": "Frontline plc Q3 2026 Results-Pressemitteilung, 20.11.2026 (Board 19.11.2026); Beleg lokal: output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Video-Ledger output/skript-sprint-20112026/out/Shipping_Tanker/Shipping_Tanker_Skript.md.facts.json (fro-profit etc.)",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.frontlineplc.cy/press-releases/",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "fro-vlcc-tce",
+   "claim": "Frontline: VLCC-Spot-TCE Q3",
+   "value": "148.500 $/Tag",
+   "source": "Frontline plc Q3 2026 Results-Pressemitteilung, 20.11.2026 (Board 19.11.2026); Beleg lokal: output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Video-Ledger output/skript-sprint-20112026/out/Shipping_Tanker/Shipping_Tanker_Skript.md.facts.json (fro-profit etc.)",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.frontlineplc.cy/press-releases/",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "fro-breakeven",
+   "claim": "Frontline: VLCC-Spot-Break-Even",
+   "value": "24.100 $/Tag",
+   "source": "Frontline plc Q3 2026 Results-Pressemitteilung, 20.11.2026 (Board 19.11.2026); Beleg lokal: output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Video-Ledger output/skript-sprint-20112026/out/Shipping_Tanker/Shipping_Tanker_Skript.md.facts.json (fro-profit etc.)",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.frontlineplc.cy/press-releases/",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "fro-q4",
+   "claim": "Frontline: Q4-Abdeckung 68 % der VLCC-Spot-Tage",
+   "value": "562.600 $/Tag",
+   "source": "Frontline plc Q3 2026 Results-Pressemitteilung, 20.11.2026 (Board 19.11.2026); Beleg lokal: output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Video-Ledger output/skript-sprint-20112026/out/Shipping_Tanker/Shipping_Tanker_Skript.md.facts.json (fro-profit etc.)",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.frontlineplc.cy/press-releases/",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/FRO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "okes-profit",
+   "claim": "Okeanis: GAAP-Gewinn Q3 2026",
+   "value": "299,6 Mio $",
+   "source": "Okeanis Eco Tankers Q3 2026 Results (SEC 6-K Exhibit 99.1, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Video-Ledger okes-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964954/000110465926125505/tm2628628d1_ex99-1.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "okes-eps",
+   "claim": "Okeanis: EPS Q3 2026",
+   "value": "7,67 $",
+   "source": "Okeanis Eco Tankers Q3 2026 Results (SEC 6-K Exhibit 99.1, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Video-Ledger okes-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964954/000110465926125505/tm2628628d1_ex99-1.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "okes-div",
+   "claim": "Okeanis: Quartalsdividende (Treppe 0,75 → 1,55 → 2,00 → 5,25 → 7,00 $)",
+   "value": "7,00 $",
+   "source": "Okeanis Eco Tankers Q3 2026 Results (SEC 6-K Exhibit 99.1, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Video-Ledger okes-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964954/000110465926125505/tm2628628d1_ex99-1.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "okes-vlcc-tce",
+   "claim": "Okeanis: VLCC-Spot-TCE Q3",
+   "value": "269.300 $/Tag",
+   "source": "Okeanis Eco Tankers Q3 2026 Results (SEC 6-K Exhibit 99.1, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Video-Ledger okes-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964954/000110465926125505/tm2628628d1_ex99-1.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "okes-5vlcc",
+   "claim": "Okeanis: 5 VLCCs 100–150 Tage fixiert",
+   "value": "449.200 $/Tag",
+   "source": "Okeanis Eco Tankers Q3 2026 Results (SEC 6-K Exhibit 99.1, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Video-Ledger okes-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964954/000110465926125505/tm2628628d1_ex99-1.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "okes-q4",
+   "claim": "Okeanis: 48 % der VLCC-Spot-Tage für Q4 gebucht",
+   "value": "688.800 $/Tag",
+   "source": "Okeanis Eco Tankers Q3 2026 Results (SEC 6-K Exhibit 99.1, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Video-Ledger okes-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964954/000110465926125505/tm2628628d1_ex99-1.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "okes-ticker",
+   "claim": "Okeanis Eco Tankers Ticker",
+   "value": "NYSE: ECO / OSE: OET",
+   "source": "Okeanis Eco Tankers Q3 2026 Results (SEC 6-K Exhibit 99.1, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Video-Ledger okes-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964954/000110465926125505/tm2628628d1_ex99-1.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "dht-profit",
+   "claim": "DHT: Nettoergebnis Q3 2026",
+   "value": "270,9 Mio $",
+   "source": "DHT Holdings Q3 2026 Results (Pressemitteilung GlobeNewswire, 09.11.2026); Beleg lokal: output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Video-Ledger dht-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/63627539-5ea1-48a1-bbc0-cc20daab264e",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "dht-eps",
+   "claim": "DHT: EPS Q3 2026",
+   "value": "1,68 $",
+   "source": "DHT Holdings Q3 2026 Results (Pressemitteilung GlobeNewswire, 09.11.2026); Beleg lokal: output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Video-Ledger dht-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/63627539-5ea1-48a1-bbc0-cc20daab264e",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "dht-div",
+   "claim": "DHT: Quartalsdividende, 67. Quartal in Folge",
+   "value": "1,45 $",
+   "source": "DHT Holdings Q3 2026 Results (Pressemitteilung GlobeNewswire, 09.11.2026); Beleg lokal: output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Video-Ledger dht-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/63627539-5ea1-48a1-bbc0-cc20daab264e",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "dht-tce",
+   "claim": "DHT: TCE Q3 (Flotte 23 VLCCs)",
+   "value": "141.300 $/Tag",
+   "source": "DHT Holdings Q3 2026 Results (Pressemitteilung GlobeNewswire, 09.11.2026); Beleg lokal: output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Video-Ledger dht-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/63627539-5ea1-48a1-bbc0-cc20daab264e",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "dht-q4",
+   "claim": "DHT: Q4 68 % der Spot-Tage fixiert; gesamt 86 %",
+   "value": "579.900 $/Tag Spot; 267.500 $/Tag gesamt (Release-Wortlaut)",
+   "source": "DHT Holdings Q3 2026 Results (Pressemitteilung GlobeNewswire, 09.11.2026); Beleg lokal: output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Video-Ledger dht-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://ml-eu.globenewswire.com/Resource/Download/63627539-5ea1-48a1-bbc0-cc20daab264e",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/DHT_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "tk-gaap",
+   "claim": "Teekay Tankers: GAAP-Net-Income Q3 2026",
+   "value": "195,2 Mio $ (5,60 $/Aktie)",
+   "source": "Teekay Tankers Q3 2026 Results (SEC 6-K, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/TNK_2026Q3_Dorian.mail.html; Video-Ledger tk-gaap",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419945/000141994526000070/tnkq3-26erdocument.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/TNK_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "tk-div",
+   "claim": "Teekay: fixe Quartalsdividende",
+   "value": "0,25 $",
+   "source": "Teekay Tankers Q3 2026 Results (SEC 6-K, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/TNK_2026Q3_Dorian.mail.html; Video-Ledger tk-gaap",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1419945/000141994526000070/tnkq3-26erdocument.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/TNK_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  },
+  {
+   "id": "fix-kurs",
+   "claim": "KORRIGIERT durch Pruefer 22.12.2026: Artikel behauptete 'Kurs ca. 35 $ → ~20 % Quartalsrendite' – widersprochen durch ECO-Mail (Kurs 85,75 $) und Video-Skript (74,70 Euro, 20.11.2026). Ersetzt durch belegte Ausschüttungstreppe (okes-div).",
+   "value": "Kurs-Claim entfernt",
+   "source": "Okeanis Eco Tankers Q3 2026 Results (SEC 6-K Exhibit 99.1, Release 11.11.2026); Beleg lokal: output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Video-Ledger okes-profit",
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-22T00:00:00Z",
+   "url": "https://www.sec.gov/Archives/edgar/data/1964954/000110465926125505/tm2628628d1_ex99-1.htm",
+   "note": "Zweitquelle: file://output/cockpit-hub/earnings/ECO_2026Q3_Dorian.mail.html; Anker: Video-FAKTEN-LEDGER Shipping_Tanker_Skript.md.facts.json (verifiziert 20./21.11.2026)"
+  }
+ ]
+}
