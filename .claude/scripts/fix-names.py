@@ -12,6 +12,7 @@ import sys
 
 # (falsch, richtig) — Reihenfolge zählt: spezifischere Muster zuerst
 FIXES = [
+    ("Dorian Energy", "Diversified Energy"),  # 21.12.2026: DEC = Diversified Energy Company (Hoerfehler)
     ("Flex Energy (Flex LNG)", "FLEX LNG"),
     ("Flex Energy", "FLEX LNG"),
     ("Valenius Wilhelmsen", "Wallenius Wilhelmsen"),
