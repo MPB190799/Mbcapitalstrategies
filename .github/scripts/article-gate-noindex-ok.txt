@@ -1,0 +1,16 @@
+# Bewusst noindex gestellte Seiten, die verlinkt bleiben duerfen (Entscheidung Marco 21.12.2026).
+# Links darauf meldet .github/scripts/article-gate.py nur als Warnung. Ein repo-relativer Pfad pro Zeile.
+blog/flex-lng-q1-2026-analyse-dividende.html
+blog/cmb-tech-ex-dividende-juni-2026.html
+blog/shipping-dividenden-doppelzahltag-juni-2026.html
+blog/bw-lpg-q1-2026-ergebnis-recap.html
+blog/bw-lpg-q1-2026-earnings-preview.html
+blog/bw-lpg-q1-2026-quartalszahlen-dividende.html
+blog/wochenrueckblick-kw23-2026.html
+blog/wochenrueckblick-kw17-2026.html
+blog/wochenrueckblick-kw22-2026.html
+tools/dividenden-reinvest-rechner.html
+newsletter-sample.html
+rohstoffe/kohle-superzyklus.html
+community/index.html
+earnings-archive/HAUTO_2026Q3.html
