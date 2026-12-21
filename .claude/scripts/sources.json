@@ -660,5 +660,47 @@
   "name": "Capital Clean Energy Carriers",
   "rx": "Capital Clean Energy Carriers",
   "url": "https://www.capitalcleanenergycarriers.com/"
+ },
+ "VICI": {
+  "kind": "co",
+  "name": "VICI Properties",
+  "rx": "VICI",
+  "url": "https://investors.viciproperties.com/"
+ },
+ "BTI": {
+  "kind": "co",
+  "name": "British American Tobacco",
+  "rx": "British American Tobacco|\\bBAT\\b",
+  "url": "https://www.bat.com/investors-and-reporting"
+ },
+ "DEC": {
+  "kind": "co",
+  "name": "Diversified Energy",
+  "rx": "Diversified Energy",
+  "url": "https://ir.div.energy/"
+ },
+ "GIS": {
+  "kind": "co",
+  "name": "General Mills",
+  "rx": "General Mills",
+  "url": "https://investors.generalmills.com/"
+ },
+ "KHC": {
+  "kind": "co",
+  "name": "Kraft Heinz",
+  "rx": "Kraft Heinz",
+  "url": "https://thekraftheinzcompany.gcs-web.com/"
+ },
+ "STG": {
+  "kind": "co",
+  "name": "Scandinavian Tobacco Group",
+  "rx": "Scandinavian Tobacco",
+  "url": "https://st-group.com/investors/"
+ },
+ "TBS": {
+  "kind": "co",
+  "name": "Tiger Brands",
+  "rx": "Tiger Brands",
+  "url": "https://www.tigerbrands.com/shareholder-information.php"
  }
 }
