@@ -9,12 +9,15 @@ still — 32 neue Artikel hatten dadurch keinen einzigen internen Link.
 - Datum aus "datePublished" (JSON-LD), Titel aus <title> (ohne " | MB Capital …")
 - Sortiert ihn absteigend nach Datum in den passenden Jahresblock ein
   (legt einen neuen Jahresblock an, z. B. für 2027)
+- Räumt vorhandene Einträge auf: Weiterleitungen, fehlende Seiten und doppelte
+  Einträge derselben Seite fliegen raus, geänderte Titel werden übernommen
 - Aktualisiert die Zähler (pro Jahr, gesamt, "alle N Beiträge" in blog/index.html)
 
 Idempotent. Nutzung im Repo-Root: python3 .claude/scripts/build-archiv.py
 """
 import glob
 import html
+import os
 import re
 
 ARCHIV = "blog/archiv.html"
@@ -51,15 +54,63 @@ def key(li):
     return f"{d[3]}-{d[2]}-{d[1]}" if d else "0000"
 
 
+def aufraeumen(a, art):
+    """Entfernt Einträge auf Weiterleitungen/fehlende Seiten und Dubletten, gleicht Titel an."""
+    weg = 0
+    gesehen = set()
+    # Dubletten: Eintrag mit dem Veröffentlichungsdatum des Artikels gewinnt
+    richtig = {u for u, (dat, _) in art.items()
+               if re.search(re.escape(dat) + r'</span><a href="' + re.escape(u) + '"', a)}
+
+    def pruefe(m):
+        nonlocal weg
+        li = m.group(0)
+        l = re.search(r'<a href="(/blog/[^"#?]+)"([^>]*)>(.*?)</a>', li, re.S)
+        if not l:
+            return li
+        u = l.group(1)
+        if u not in art:
+            f = u.lstrip("/")
+            if os.path.exists(f) and 'http-equiv="refresh"' not in open(f, encoding="utf-8").read():
+                return li  # z. B. Artikel ohne Datum: unverändert lassen
+            weg += 1
+            return ""
+        dat, title = art[u]
+        if u in gesehen or (u in richtig and f">{dat}<" not in li):
+            weg += 1
+            return ""
+        gesehen.add(u)
+        # Bewusst gekürzte Titel behalten (R23: keine Quartalsdetails im Archiv)
+        if title.startswith(html.unescape(l.group(3)).strip()):
+            return li
+        return li.replace(l.group(0), f'<a href="{u}"{l.group(2)}>{html.escape(title, quote=False)}</a>')
+
+    start = YEAR_H2.search(a).start()
+    kopf, rest = a[:start], a[start:]
+    rest = re.sub(r"[ \t]*<li\b.*?</li>\n?", pruefe, rest, flags=re.S)
+    a = kopf + rest
+
+    def zaehle(m):
+        ul_s = a.index("<ul", m.end())
+        n = a.count("<li", ul_s, a.index("</ul>", ul_s))
+        return f"{m.group(1)}{m.group(2)} {m.group(3)}{n_beitraege(n)}{m.group(5)}"
+
+    return YEAR_H2.sub(zaehle, a), weg
+
+
 def main():
-    a = open(ARCHIV, encoding="utf-8").read()
+    vorher = a = open(ARCHIV, encoding="utf-8").read()
+    alle = list(articles())
+    a, weg = aufraeumen(a, {u: (f"{d}.{m}.{y}", t) for u, (y, m, d), t in alle})
+    if weg:
+        print(f"{weg} veraltete oder doppelte Einträge entfernt")
     linked = set(re.findall(r'href="(/blog/[^"#?]+)"', a))
     new = {}
-    for u, (y, m, d), title in articles():
+    for u, (y, m, d), title in alle:
         if u in linked:
             continue
         new.setdefault(y, []).append(LI.format(d=f"{d}.{m}.{y}", u=u, t=html.escape(title, quote=False)))
-    if not new:
+    if not new and a == vorher:
         print("Archiv ist aktuell.")
         return
 
