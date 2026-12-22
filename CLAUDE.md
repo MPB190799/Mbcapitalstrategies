@@ -68,8 +68,13 @@ Spans „größte Position“/„Stand“) aktualisiert `.claude/scripts/update-
 (geplante Claude-Sitzung mit Parqet-Connector) — nie von Hand überschreiben. Eigene Positionen und Offenlegungen
 nur mit Parqet-Daten belegen, nie aus dem Gedächtnis oder aus alten Artikeln.
 
+**12. Keine Widersprüche zwischen Seiten.** Startjahr als Investor (2022, maßgeblich ist `/ueber-marco-bozem/`), Zahl der
+Aktienanalysen und Stand-Daten müssen überall gleich sein. Die automatische „240+“-Zahl zählt alle Blogartikel und heißt
+deshalb „Artikel & Analysen“, nicht „Aktien-Analysen“. „Neueste Beiträge“ im Blog baut `build-neueste.py` — nicht von Hand
+pflegen. Vor dem Push: `python3 .claude/scripts/check-konsistenz.py --strict`.
+
 **Automatisch abgesichert (läuft vor jedem Deploy, `.claude/scripts/post-publish.sh`):**
-`fix-names.py` → `add-sources.py` → `build-archiv.py` (DE). Das ersetzt die Regeln oben NICHT,
+`fix-names.py` → `add-sources.py` → `build-archiv.py` → `build-neueste.py` → `check-konsistenz.py` (nur Warnung) (DE). Das ersetzt die Regeln oben NICHT,
 sondern fängt nur bekannte Fehler ab.
 
 ## Tech Stack
