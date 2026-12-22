@@ -655,16 +655,6 @@
     </video:video>
   </url>
 <url>
-    <loc>https://mbcapitalstrategies.com/blog/newmont-mining-serie-12.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/jelqSa55EDI/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Newmont: 4% Dividende &amp; Rekord-Cashflow | Mining #12</video:title>
-      <video:description>Newmont Mining: 4% Dividende, Rekord-Cashflow und neue CEO-Strategie.</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/jelqSa55EDI</video:player_loc>
-      <video:content_loc>https://www.youtube.com/watch?v=jelqSa55EDI</video:content_loc>
-    </video:video>
-  </url>
-<url>
     <loc>https://mbcapitalstrategies.com/blog/newmont-update-2026.html</loc>
     <video:video>
       <video:thumbnail_loc>https://img.youtube.com/vi/ZK1D9ES31W8/maxresdefault.jpg</video:thumbnail_loc>
@@ -672,6 +662,13 @@
       <video:description>Newmont Update 2026: 174% Kursrally, Rekord-Cashflow, aber 10% weniger Goldproduktion. Ist die Aktie jetzt zu teuer? Analyse &amp; Bewertungs-Check.</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/ZK1D9ES31W8</video:player_loc>
       <video:content_loc>https://www.youtube.com/watch?v=ZK1D9ES31W8</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/jelqSa55EDI/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Newmont in der Mining-Serie, Folge 12</video:title>
+      <video:description>Unternehmensporträt Newmont aus der Mining-Serie. Stand November 2025.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/jelqSa55EDI</video:player_loc>
+      <video:content_loc>https://www.youtube.com/watch?v=jelqSa55EDI</video:content_loc>
     </video:video>
   </url>
 <url>

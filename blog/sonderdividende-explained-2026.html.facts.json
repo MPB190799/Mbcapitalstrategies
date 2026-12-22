@@ -2,79 +2,42 @@
  "asset": "/home/mbcap/websites/DE-Seite/blog/sonderdividende-explained-2026.html",
  "created_at": "2026-11-20T14:01:39Z",
  "created_by": "blog-generator-subagent",
- "method": "WebSearch-Faktencheck am 20.11.2026, jede Zahl >=2 Quellen (R14); eigene Rechnungen im Artikel als 'eigene Rechnung' gekennzeichnet",
+ "method": "Primärquellen am 22.12.2026 einzeln abgerufen; die frühere Fassung vom 20.11.2026 enthielt nicht belegbare Zahlen und wurde ersetzt",
  "claims": [
   {
-   "id": "thu-special-h1-25",
-   "claim": "Thungela: Brutto-Sonderdividende ZAR 35,00 je Aktie mit H1-2025-Zahlen (Aug 2025), ~6,4 Mrd. ZAR gesamt",
-   "value": "ZAR 35,00 (~6,4 Mrd. ZAR)",
-   "source": "Quelle 1: Thungela H1-2025-Ergebnisse (thungela.com / Sens-Announcement); Quelle 2: Medienberichte zur H1-2025-Ausschüttung (Mining Weekly/Reuters-Kontext)",
-   "url": "https://www.thungela.com/investors/results-reports.aspx",
+   "id": "zim-q3-24",
+   "claim": "ZIM Q3 2024: reguläre Dividende 2,81 $ + Sonderdividende 0,84 $ = 3,65 $ je Aktie, gezahlt 09.12.2024",
+   "url": "https://investors.zim.com/news/news-details/2024/ZIM-Reports-Financial-Results-for-the-Third-Quarter-of-2024-Raises-Full-Year-2024-Guidance/default.aspx",
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
-  },
-  {
-   "id": "thu-interim-5",
-   "claim": "Thungela: reguläre Interim-Dividende H1 2025 ZAR 5,00 je Aktie; Gesamt-2025-Ausschüttung ZAR 56,7",
-   "value": "ZAR 5,00 / 56,7",
-   "source": "Quelle 1: Thungela H1-2025-Ergebnisse; Quelle 2: FY-2025-Ausschüttungsberichterstattung (Mining Weekly)",
-   "url": "https://www.thungela.com/investors/results-reports.aspx",
-   "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
-  },
-  {
-   "id": "thu-pause",
-   "claim": "Thungela-CFO Deon Smith signalisierte mögliche Dividenden-Pause vor Rebuild-Zyklus",
-   "value": "Pause-Signal",
-   "source": "Quelle 1: CFO-Kommentar zu H1-2025 (Thungela-Konferenz/Presse); Quelle 2: Medienberichte Aug 2025",
-   "url": "https://www.thungela.com/investors/results-reports.aspx",
-   "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
-  },
-  {
-   "id": "thu-selloff",
-   "claim": "Thungela-Aktie verlor 2025 zuvor ~40 % nach Guidelines-Schnitt (Produktion 23–24 Mt statt 26 Mt, Transnet-Engpässe)",
-   "value": "~40 % / 23–24 Mt",
-   "source": "Quelle 1: Thungela Guidance-Update 2025; Quelle 2: Medienberichte zum Kursrutsch (Mining Weekly/Reuters-Kontext)",
-   "url": "https://www.thungela.com/investors/results-reports.aspx",
-   "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-22T00:00:00Z"
   },
   {
    "id": "zim-q2-25",
-   "claim": "ZIM Q2 2025: Umsatz 2,014 Mrd. $ (+8 % YoY), bereinigtes EBITDA 727 Mio. $, Nettoverlust 51 Mio. $",
-   "value": "$2.014 Mrd / $727 Mio / -$51 Mio",
-   "source": "Quelle 1: ZIM Q2-2025-Ergebnismitteilung (ir.zim.com); Quelle 2: Medienberichte 25.08.2025 (Hellenic Shipping News/Splash247-Kontext)",
-   "url": "https://ir.zim.com/financial-information/quarterly-results/",
+   "claim": "ZIM Q2 2025: nur reguläre Dividende 0,06 $ je Aktie",
+   "url": "https://investors.zim.com/news/news-details/2025/ZIM-Reports-Financial-Results-for-the-Second-Quarter-of-2025/default.aspx",
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-22T00:00:00Z"
   },
   {
-   "id": "zim-extra-151",
-   "claim": "ZIM: Extra-Dividende ~181 Mio. $ ($1,51 je Aktie) aus Verkauf von 4 Neo-Panamax-Schiffen (~580 Mio. $ Brutto), zahlbar bis 25.09.2025; reguläre Q2-Dividende $0,504 (~60 Mio. $)",
-   "value": "$1,51 + $0,504",
-   "source": "Quelle 1: ZIM Q2-2025-Dividenden-Pressemitteilung (ir.zim.com); Quelle 2: Medienberichte zur Extra-Dividende Aug 2025",
-   "url": "https://ir.zim.com/financial-information/quarterly-results/",
+   "id": "dorian-05-26",
+   "claim": "Dorian LPG: 1,00 $ unregelmäßige Dividende, Mai 2026",
+   "url": "https://www.businesswire.com/news/home/20260507685819/en/",
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-22T00:00:00Z"
   },
   {
-   "id": "zim-mar-25",
-   "claim": "ZIM: Extra-Dividende ~171 Mio. $ im März 2025, ebenfalls aus Schiffsverkäufen",
-   "value": "~171 Mio. $",
-   "source": "Quelle 1: ZIM Q4-2024/Dividenden-PM (ir.zim.com); Quelle 2: Medienberichte März 2025",
-   "url": "https://ir.zim.com/financial-information/quarterly-results/",
+   "id": "dorian-11-26",
+   "claim": "Dorian LPG: 1,25 $ unregelmäßige Dividende, November 2026, rund 53,7 Mio. $",
+   "url": "https://finviz.com/news/412397/dorian-lpg-ltd-declares-irregular-cash-dividend-of-125-per-share-and-announces-second-quarter-2027-earnings-conference-call-date",
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-22T00:00:00Z"
   },
   {
-   "id": "torm-variable",
-   "claim": "TORM: variable Dividendenpolitik — Ausschüttung als fester Prozentsatz des bereinigten Nettogewinns (~70–75 %, recycelt aus QA-geprüftem TORM-Artikel)",
-   "value": "~70–75 % variabel",
-   "source": "Quelle 1: TORM Dividend Policy (ir.torm.com); Quelle 2: veröffentlichter Artikel /blog/torm-dividende-analyse-2026.html (QA-Beleg im DE-Repo)",
-   "url": "https://ir.torm.com/",
+   "id": "thungela-25",
+   "claim": "Thungela: 13 Rand (2024), 4 Rand (2025), 5,50 Rand (H1 2026), keine Sonderdividende",
+   "url": "https://www.thungela.com/sites/default/files/2026-03/Thungela%20Annual%20Results%20Announcement%20December%202025.pdf",
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-22T00:00:00Z"
   }
  ]
 }
