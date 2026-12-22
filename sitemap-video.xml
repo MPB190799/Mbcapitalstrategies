@@ -216,16 +216,6 @@
     </video:video>
   </url>
 <url>
-    <loc>https://mbcapitalstrategies.com/blog/coterra-energy-analyse-2026.html</loc>
-    <video:video>
-      <video:thumbnail_loc>https://img.youtube.com/vi/e1V90facEC0/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Coterra Energy Aktie 2026: US-Gas mit LNG-Hebel</video:title>
-      <video:description>Coterra Energy (CTRA) 2026: Solider US-Upstream mit Cashflow, Buybacks &amp; LNG-Exportwachstum. Lohnt sich der Einstieg? Analyse lesen!</video:description>
-      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/e1V90facEC0</video:player_loc>
-      <video:content_loc>https://www.youtube.com/watch?v=e1V90facEC0</video:content_loc>
-    </video:video>
-  </url>
-<url>
     <loc>https://mbcapitalstrategies.com/blog/depot-update-februar-2026.html</loc>
     <video:video>
       <video:thumbnail_loc>https://img.youtube.com/vi/g9XLYRq4I4k/maxresdefault.jpg</video:thumbnail_loc>
@@ -368,10 +358,17 @@
     <loc>https://mbcapitalstrategies.com/blog/devon-energy-analyse-2026.html</loc>
     <video:video>
       <video:thumbnail_loc>https://img.youtube.com/vi/B0OBunSulG8/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Devon Energy 2026: 10% FCF-Yield + variable Dividende</video:title>
-      <video:description>Devon Energy 2026: 10% Free Cashflow Yield, $5 Mrd Buybacks &amp; variable Dividende -- kaufen oder warten? Marcos vollstaendige Analyse mit Bewertung &amp; Fazit.</video:description>
+      <video:title>Devon Energy, Upstream-Serie Folge 10</video:title>
+      <video:description>Devon Energy vor der Fusion mit Coterra. Stand Februar 2026.</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/B0OBunSulG8</video:player_loc>
       <video:content_loc>https://www.youtube.com/watch?v=B0OBunSulG8</video:content_loc>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://img.youtube.com/vi/e1V90facEC0/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Coterra Energy vor der Fusion mit Devon</video:title>
+      <video:description>Coterra Energy als eigenständiges Unternehmen, Stand Februar 2026. Seit Mai 2026 Teil von Devon Energy.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/e1V90facEC0</video:player_loc>
+      <video:content_loc>https://www.youtube.com/watch?v=e1V90facEC0</video:content_loc>
     </video:video>
   </url>
 <url>
@@ -408,8 +405,8 @@
     <loc>https://mbcapitalstrategies.com/blog/ecopetrol-analyse-2026.html</loc>
     <video:video>
       <video:thumbnail_loc>https://img.youtube.com/vi/1dRPltRgmnQ/maxresdefault.jpg</video:thumbnail_loc>
-      <video:title>Ecopetrol Aktie 2026: 16 % Dividende &amp; Kolumbiens Oelriese</video:title>
-      <video:description>Ecopetrol 2026: 16 % Dividende, KGV 8,3 &amp; Kolumbiens Oel-Monopolist. Riesiges Potenzial mit Risiken. Jetzt Analyse lesen!</video:description>
+      <video:title>Ecopetrol, Upstream-Serie Folge 12</video:title>
+      <video:description>Ecopetrol: Geschäft, Staatsanteil und Risiken. Stand März 2026, die im Video genannte Rendite ist überholt.</video:description>
       <video:player_loc allow_embed="yes">https://www.youtube.com/embed/1dRPltRgmnQ</video:player_loc>
       <video:content_loc>https://www.youtube.com/watch?v=1dRPltRgmnQ</video:content_loc>
     </video:video>
