@@ -5,6 +5,8 @@
 #   1. Quellen-Box mit verifizierten Primärquellen ergänzen
 #   2. Glass-Designsystem + Navigation + Impressum-Footer einbinden (add_glass_css.py)
 #   3. Blog-Archiv um fehlende Artikel ergänzen (nur, wenn blog/archiv.html existiert)
+#   4. „Neueste Beiträge" im Blog aus den Artikeldaten bauen (build-neueste.py)
+#   5. Widersprüche zwischen Seiten und veraltete Angaben melden (check-konsistenz.py, blockiert nie)
 # Alle Schritte sind idempotent. Ein Fehler in einem Schritt bricht nichts ab,
 # sondern erzeugt nur eine Warnung — die Seite wird trotzdem veröffentlicht.
 cd "$(dirname "$0")/../.." || exit 0
@@ -27,4 +29,6 @@ step "Designsystem einbinden"   python3 add_glass_css.py
 if [ -f blog/archiv.html ] && [ -f "$D/build-archiv.py" ]; then
   step "Blog-Archiv aktualisieren" python3 "$D/build-archiv.py"
 fi
+step "Neueste Beiträge im Blog"  python3 "$D/build-neueste.py"
+step "Widersprüche zwischen Seiten" python3 "$D/check-konsistenz.py"
 exit 0
