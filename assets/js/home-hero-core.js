@@ -74,7 +74,7 @@
   }, { threshold: 0.4 });
   document.querySelectorAll('[data-count]').forEach(c => cio.observe(c));
 
-  // Scroll-linked compass: fades AND rotates as user scrolls past hero (feels alive)
+  // Scroll-linked compass: fades as user scrolls past hero (Drehung uebernimmt das 3D-Modell)
   const compassBackdrop = document.getElementById('compass-backdrop');
   if (compassBackdrop && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     compassBackdrop.setAttribute('data-scroll','1');
@@ -86,8 +86,6 @@
       const t = Math.min(1, sc / heroH);
       const fade = 1 - t * 0.85;
       compassBackdrop.style.setProperty('--scroll-fade', fade.toFixed(3));
-      // Kompass dreht beim Scrollen aktiv mit (bis 90°) — komponiert mit der Dauerrotation des Bildes
-      compassBackdrop.style.setProperty('--scroll-rot', (t * 90).toFixed(2) + 'deg');
       scrollRaf = 0;
     };
     window.addEventListener('scroll', () => {

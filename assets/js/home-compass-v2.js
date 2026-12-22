@@ -1,4 +1,5 @@
-/* Compass v2.0 — web-design-agent 2026-07-18 */
+/* Compass v2.0 — web-design-agent 2026-07-18 · 2026-12-22: nur noch Mini-Kompass, das zweite
+   Zifferblatt ueber dem Hero-Kompass ist entfernt (doppelte Nadel, O/E-Widerspruch) */
 /* try/catch gehaertet 2026-07-19 web-design-agent: siehe Kommentar bei MB Interactive v1.0 oben --
    gleiche ScriptErrorCount-Korrelation, gleiche defensive Massnahme. */
 (()=>{
@@ -18,77 +19,6 @@ try{
   function pt(cx, cy, deg, r) {
     const rad = deg * Math.PI / 180;
     return { x: cx + r * Math.sin(rad), y: cy - r * Math.cos(rad) };
-  }
-
-  /* ── HERO SVG OVERLAY ── */
-  function buildHeroSVG() {
-    const svg = el('svg', {viewBox:'0 0 100 100', class:'compass-svg-overlay', 'aria-hidden':'true'});
-    const cx=50, cy=50;
-
-    // Defs — cap gradient
-    const defs = el('defs',{});
-    const rg = el('radialGradient',{id:'capGH',cx:'40%',cy:'35%'});
-    rg.appendChild(el('stop',{'offset':'0%','stop-color':'#f5e070'}));
-    rg.appendChild(el('stop',{'offset':'100%','stop-color':'#6a4008'}));
-    defs.appendChild(rg); svg.appendChild(defs);
-
-    // 1. GRAD RING (CW 45s)
-    const gGrad = el('g',{class:'cmp-gradring'});
-    gGrad.appendChild(el('circle',{cx,cy,r:'46',fill:'none',stroke:ga(.15),'stroke-width':'.35'}));
-    for(let i=0;i<360;i+=5){
-      const isCard=i%90===0, isMaj30=i%30===0, isMin=i%10!==0;
-      const rOut=46, rIn=isCard?37:isMaj30?41:isMin?44.5:42.5;
-      const p1=pt(cx,cy,i,rOut), p2=pt(cx,cy,i,rIn);
-      gGrad.appendChild(el('line',{
-        x1:p1.x.toFixed(2),y1:p1.y.toFixed(2),
-        x2:p2.x.toFixed(2),y2:p2.y.toFixed(2),
-        stroke:isCard?gold:ga(isMin?.18:.32),
-        'stroke-width':isCard?'1.1':isMaj30?'.5':'.22'
-      }));
-    }
-    // Cardinal letters inside ring
-    [['N',0],['O',90],['S',180],['W',270]].forEach(([lbl,deg])=>{
-      const p=pt(cx,cy,deg,32);
-      gGrad.appendChild(el('text',{
-        x:p.x.toFixed(1),y:(p.y+2.2).toFixed(1),
-        'text-anchor':'middle','font-size':'5.5',
-        fill:ga(.75),'font-family':'monospace','font-weight':'bold','letter-spacing':'.5'
-      },lbl));
-    });
-    svg.appendChild(gGrad);
-
-    // 2. COMPASS ROSE (CCW 65s)
-    const gRose = el('g',{class:'cmp-rose'});
-    for(let i=0;i<8;i++){
-      const deg=i*45, isCard=i%2===0;
-      const rTip=isCard?29:19, rSide=isCard?4.2:2.8, rBase=isCard?5.5:3.5;
-      const tip=pt(cx,cy,deg,rTip);
-      const L=pt(cx,cy,deg-90,rSide), R=pt(cx,cy,deg+90,rSide);
-      const base=pt(cx,cy,deg+180,rBase);
-      gRose.appendChild(el('path',{
-        d:`M${tip.x.toFixed(2)} ${tip.y.toFixed(2)} L${L.x.toFixed(2)} ${L.y.toFixed(2)} L${base.x.toFixed(2)} ${base.y.toFixed(2)} L${R.x.toFixed(2)} ${R.y.toFixed(2)}Z`,
-        fill:isCard?ga(.48):ga(.15), stroke:ga(.6),'stroke-width':'.28'
-      }));
-    }
-    svg.appendChild(gRose);
-
-    // 3. NEEDLE (JS-controlled)
-    const gNeedle = el('g',{class:'cmp-needle'});
-    gNeedle.appendChild(el('path',{
-      d:`M${cx} ${cy-27} L${cx-2.6} ${cy} L${cx} ${cy+3} L${cx+2.6} ${cy}Z`,
-      fill:gold, stroke:ga(.7),'stroke-width':'.3'
-    }));
-    gNeedle.appendChild(el('path',{
-      d:`M${cx} ${cy+27} L${cx+2.6} ${cy} L${cx} ${cy-3} L${cx-2.6} ${cy}Z`,
-      fill:'#241807', stroke:ga(.28),'stroke-width':'.3'
-    }));
-    svg.appendChild(gNeedle);
-
-    // 4. CENTER CAP
-    svg.appendChild(el('circle',{cx,cy,r:'4.8',fill:'url(#capGH)',stroke:gold,'stroke-width':'.6'}));
-    svg.appendChild(el('circle',{cx,cy,r:'1.8',fill:ga(.9)}));
-
-    return {svg, needle:gNeedle};
   }
 
   /* ── MINI COMPASS ── */
@@ -176,17 +106,8 @@ try{
   }
 
   /* ── MAIN ── */
-  const compassEl = document.getElementById('compass-backdrop');
   const heroEl = document.getElementById('hero');
-  if(!compassEl||!heroEl) return;
-
-  // Hero overlay
-  const {svg:hSvg, needle:hNeedle} = buildHeroSVG();
-  compassEl.appendChild(hSvg);
-  trackNeedle(hNeedle, ()=>{
-    const r=compassEl.getBoundingClientRect();
-    return {x:r.left+r.width/2, y:r.top+r.height/2};
-  }, 0.09);
+  if(!heroEl) return;
 
   // Mini compass
   const {el:miniEl, needle:mNeedle, sectors:mSectors} = buildMini();
