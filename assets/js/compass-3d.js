@@ -9,7 +9,7 @@
      2) Gehaeuse / Zifferblatt / Rose / Nadel / Lager / Glas fahren auseinander
      3) Kompass setzt sich wieder zusammen, bevor der Hero aus dem Bild laeuft
 
-   Haerte-Gates (Fallback = vorhandenes statisches compass-vintage.webp):
+   Haerte-Gates (Fallback = Standbild assets/compass-hero*.webp = exakt Bild 0 dieses Modells):
      - prefers-reduced-motion: reduce  → kein 3D, statisches Bild bleibt
      - Save-Data / sehr kleine Viewports → kein 3D
      - kein WebGL / Import-Fehler       → kein 3D (still, kein Konsolen-Fehler)
@@ -29,7 +29,7 @@
   try { if (navigator.connection && navigator.connection.saveData) return; } catch (e) {}
   /* 2026-11-24 Handy-Gate: Googles Messung (PageSpeed, Handy-Profil) ergab fuer die EN-Startseite Note 14/100 -
      dieses Skript kostete dort 5,7 s Rechenzeit, die Seite war 7,6 s blockiert und sprang beim Laden.
-     Auf Handys und kleinen Tablets bleibt deshalb das statische Kompass-Bild (compass-vintage.webp);
+     Auf Handys und kleinen Tablets bleibt deshalb das statische Kompass-Bild (compass-hero.webp);
      die 3D-Fassung laeuft weiter auf grossen Bildschirmen. */
   try {
     if (window.matchMedia('(max-width: 900px)').matches ||
@@ -43,7 +43,12 @@
   let glOK = false;
   try {
     const probe = document.createElement('canvas');
-    glOK = !!(probe.getContext('webgl2') || probe.getContext('webgl'));
+    /* Ohne echte Grafikkarte rechnet der Prozessor das Modell und die Seite ruckelt -> Standbild */
+    const o = { failIfMajorPerformanceCaveat: true };
+    const gl = probe.getContext('webgl2', o) || probe.getContext('webgl', o);
+    const info = gl && gl.getExtension('WEBGL_debug_renderer_info');
+    const chip = info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)) : '';
+    glOK = !!gl && (window.__kompassErzwingen || !/swiftshader|llvmpipe|software|basic render/i.test(chip));
   } catch (e) { glOK = false; }
   if (!glOK) return;
 
@@ -81,8 +86,8 @@
     parchmentHi: '#d9c793',
     parchmentLo: '#a5905c',
     engrave:     '#332917',
-    needleN:     0xd4af37,    /* MB-Gold */
-    needleS:     0x3a3f45,
+    needleN:     0xa8261b,    /* rote Nordspitze - klar lesbar auf dem goldenen Blatt */
+    needleS:     0x2b2620,
     keyColor: 0xffe3b3, keyInt: 2.8,
     rimColor: 0xd4af37, rimInt: 24.0,
     ambColor: 0x2a2216, ambInt: 1.1,
@@ -294,6 +299,8 @@
       })
     );
     dialFace.position.y = 0.027;
+    /* 2026-12-22: Norden zeigt nach oben (stand vorher kopf: S oben, N unten) */
+    dialFace.rotation.y = Math.PI;
     dial.add(dialFace);
     addPart(dial, 0.045, -0.10 * CFG.explodeDir, 0, 0, [0.17, 0.43, 0.71, 0.84]);
 
@@ -386,7 +393,7 @@
     const glint = new THREE.Mesh(
       new THREE.TorusGeometry(0.62, 0.018, 8, 64, 1.15).rotateX(-Math.PI / 2),
       new THREE.MeshBasicMaterial({
-        color: 0xffffff, transparent: true, opacity: 0.16,
+        color: 0xffffff, transparent: true, opacity: 0.05,
         blending: THREE.AdditiveBlending, depthWrite: false
       })
     );
@@ -426,7 +433,7 @@
          ~45–56 %   vollstaendig zerlegt, schwebende Anordnung
          ~56–87 %   gestaffeltes Zusammensetzen (Glas dockt zuerst an)
          ~90–98 %   sanftes Ausblenden am Seitenende, danach Render-Stopp
-       Perf: Bei Scroll-Stillstand wird auf ~12 fps gedrosselt (Idle-Rotation
+       Perf: Bei Scroll-Stillstand wird auf 25 fps gedrosselt (Idle-Rotation
        bleibt sichtbar, Akku/CPU werden geschont).                              */
     const doc = document.documentElement;
     let rangePx = Math.max(1, doc.scrollHeight - (hero.offsetHeight || window.innerHeight));
@@ -442,7 +449,7 @@
     };
 
     let live = false;
-    let lastScroll = -1, frameNo = 0;
+    let lastScroll = -1, startT = 0, cost = 0, calm = false;
     const mobScale = () => (window.innerWidth < 768 ? 0.62 : 1);
 
     const frame = (now) => {
@@ -450,12 +457,11 @@
       const heroH = hero.offsetHeight || window.innerHeight;
       const p = clamp01((window.scrollY || 0) / rangePx);
 
-      /* Perf-Drossel: ohne Scroll-Aktivitaet nur jede 5. Frame rendern (~12 fps) */
+      /* Perf-Drossel: ohne Scroll-Aktivitaet hoechstens 25 Bilder/s (unabhaengig vom Monitor) */
       const sc = window.scrollY || 0;
       const idle = sc === lastScroll;
       lastScroll = sc;
-      frameNo++;
-      if (idle && frameNo % 5 !== 0) { last = now; return; }
+      if (live && idle && (calm || now - last < 40)) { if (calm) last = now; return; }
 
       /* Ganz unten angekommen: vollstaendig ausblenden + Render pausieren */
       if (p >= 1) {
@@ -475,7 +481,10 @@
       const eAll = smooth(0.03, 0.46, p) * (1 - smooth(0.56, 0.87, p));
 
       /* deutlich sichtbare Scroll-Drehung (~400°) + ruhige Idle-Rotation */
-      idleSpin += dt * 0.06 * (1 - eAll);
+      /* Start exakt in der Pose des Standbilds, dann weich anlaufen -> kein sichtbarer Wechsel */
+      if (!startT) startT = now;
+      const ease = smooth(0, 2500, now - startT);
+      idleSpin += dt * 0.06 * ease * (1 - eAll);
       spin.rotation.y = p * Math.PI * 2.2 + idleSpin;
 
       for (const pt of parts) {
@@ -485,7 +494,7 @@
         pt.mesh.position.z = pt.dz * e * m;
       }
       /* Nadel dreht sich im Explodieren dramatisch mit */
-      needle.rotation.y = env(needle.__w) * Math.PI * 2.4 + Math.sin(now / 640) * 0.03;
+      needle.rotation.y = env(needle.__w) * Math.PI * 2.4 + Math.sin((now - startT) / 640) * 0.03 * ease;
       rose.rotation.y = -env(rose.__w) * Math.PI * 0.7;
       glass.rotation.y = env(glass.__w) * Math.PI * 0.4;
       glint.rotation.y = (isEN ? -0.7 : -0.5) + env(glass.__w) * 1.2;
@@ -499,11 +508,18 @@
       const fade = (1 - smooth(0.88, 0.98, p)) * maxOp * dim;
       backdrop.style.opacity = fade.toFixed(3);
 
+      const t0 = performance.now();
       renderer.render(scene, camera);
+      /* Schwacher Rechner: dauert das Zeichnen zu lange, nur noch beim Scrollen bewegen */
+      if (live && idle) {
+        cost = cost * 0.8 + (performance.now() - t0) * 0.2;
+        if (cost > 24) calm = true;
+      }
 
       if (!live) {
         live = true;
-        /* Erst NACH dem ersten echten Frame umschalten: Bild ausblenden */
+        /* Erst NACH dem ersten echten Frame umschalten: Standbild und Modell sind deckungsgleich.
+           Modell geaendert? Dann Standbilder neu erzeugen: .claude/scripts/render-kompass.js */
         backdrop.classList.add('is-3d');
         document.body.classList.add('compass-3d-live');
       }
