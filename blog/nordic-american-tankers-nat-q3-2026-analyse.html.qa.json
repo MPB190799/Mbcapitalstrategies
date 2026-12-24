@@ -1,0 +1,30 @@
+{
+  "verdict": "PASS",
+  "compliance": "PASS",
+  "score": 13,
+  "max": 14,
+  "lang": "de",
+  "platform": "blog",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-23T20:45:00Z",
+  "content_sha": "76f89f37f8a9a2e6",
+  "content_sha_full": "76f89f37f8a9a2e6b5de93dd2f6658eff320fcf4241541f9ea9bef0c180fef26",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "basis": "output/skript-auftraege/out/Nordic_American_Tankers/NAT_Skript.md.facts.json (61 Claims: 60 VERIFIED + r33 MarketCap-Drift +1,03% fachlich getragen) — sha256 432c58088233e9f9b226a20be34c1f65f4fb475e0d8148f62a0a584854721376",
+    "nachrechnung": "output/pruefungen/2026-12-17-nat-facts-nachrechnung.md (61 geprueft, 1 Drift-Flag r33)",
+    "note": "Unabhaengige Stichprobe content-qa-agent: Kernzahlen des Blog-HTML gegen facts.json abgeglichen — Q3-26 NI 24,8 Mio $ (r12=24.805M) + Vorjahr -2,8 Mio $ (r13=-2.781M), EPS 0,12 $ (r14), Umsatz 86 Mio $ (r10), Dividende 0,32 $/Q (TTM r38=0,79 $ konsistent mit steigender Dividende 0,10->0,27->0,32), Flotte 24 Suezmax (r41). Alle VERIFIED. Kurs 6,50 $ im Blog vs r32=6,78 $ = unterschiedliche Datenstand-Daten (Blog: 'Finanzdaten 30.06.', facts: 'Stand 02.12.') — keine Widerspruch, beide mit Datum gelabelt."
+  },
+  "disclosure": {
+    "disclaimer": true,
+    "datenstand_gelabelt": true,
+    "eigenmodell_kennzeichnet": true,
+    "offene_zahlen_offen_gehalten": true
+  },
+  "vermerke": [
+    "TCE/Booking-Zahlen (51.400 $/Tag Q3, 102.600 $/Tag Q4-gebookt, 85% Flotte) sind operative Kennzahlen aus der Q3-Pressemitteilung (StockTitan-Spiegel, Abruf 30.11.2026), nicht im FMP-facts.json — als Primärquellen-Zahlen gekennzeichnet, kein Widerspruch zur Basis.",
+    "r33 MarketCap-Drift +1,03% (1435671780 -> 1450494350) ist reine Kursdrift bei identischer Aktienzahl; claim 'rund 1,44 Mrd' war bei Publikation wahr — fachlich getragen, kein Fehler."
+  ],
+  "note": "R16-Doppel-Gate: factcheck:pass. Unabhaengige Pruefung durch content-qa-agent (Pruefer != Ersteller). Basis: facts.json 60/61 VERIFIED + 1 fachlich getragene Drift. Keine unbelegte Zahl, Disclaimer vorhanden, Datenstaende gelabelt."
+}
