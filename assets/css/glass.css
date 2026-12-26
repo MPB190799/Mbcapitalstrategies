@@ -439,7 +439,8 @@ html body .mb-sources {
 }
 html body .mb-sources h2 {
   font-family: var(--font-mono) !important;
-  font-size: .74rem !important;
+  /* UX-Fix a-20261223T102629Z (26.12.): .74rem=11,84px < 12px-Minimum -> .75rem=exakt 12px */
+  font-size: .75rem !important;
   font-weight: 500 !important;
   letter-spacing: .16em;
   text-transform: uppercase;
