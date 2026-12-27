@@ -1,12 +1,12 @@
 {
  "asset": "kgv-zykliker-niedrig-teuer.html",
- "created_at": "2026-12-27T12:35:40Z",
+ "created_at": "2026-12-27T16:37:49Z",
  "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
  "claims": [
   {
    "id": "z001",
-   "claim": "Zyklus-Boden\n\nZyklus-Spitze (2025, illustratives Beispiel)\n\nZyklus-Boden (2026, illustratives Beispiel)\n\nAktienkurs\n\n$25,00\n\n$15,00\n\nEPS (TTM)\n\n$3,50\n\n$0,80\n\nKGV\n\n7,1 (wirkt günstig)\n\n18,8 (wirkt teuer)\n\nTatsächliche Bewertung\n\nTeuer — Gewinn fällt\n\nGünstig — Gewinn steigt\n\nDas ist der Klassiker: Am",
-   "value": "$25",
+   "claim": "Zyklus-Boden\n\nZyklus-Spitze (2025, illustratives Beispiel)\n\nZyklus-Boden (2026, illustratives Beispiel)\n\nAktienkurs\n\n$25,00\n\n$15,00\n\nEPS (TTM, illustrativ)\n\n[illustrativ]\n\nrein illustrativer Platzhalter-Wert\n\nKGV\n\nniedrig* (wirkt günstig)\n\nhoch* (wirkt teuer)\n\nTatsächliche Bewertung\n\nTeuer — Gewinn ",
+   "value": "$25,00",
    "source": "frauenaerzte-im-netz.de, helloclue.com, aok.de",
    "url": "https://www.frauenaerzte-im-netz.de/familienplanung-verhuetung/natuerliche-familienplanung/weiblicher-zyklus-wann-sind-die-fruchtbaren-tage",
    "urls": [
@@ -15,86 +15,20 @@
     "https://www.aok.de/pk/magazin/koerper-psyche/organe/der-zyklus-der-frau-die-vier-phasen"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-27T12:35:40Z",
+   "checked_at": "2026-12-27T16:37:49Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
    "id": "z002",
-   "claim": "Zyklus-Boden\n\nZyklus-Spitze (2025, illustratives Beispiel)\n\nZyklus-Boden (2026, illustratives Beispiel)\n\nAktienkurs\n\n$25,00\n\n$15,00\n\nEPS (TTM)\n\n$3,50\n\n$0,80\n\nKGV\n\n7,1 (wirkt günstig)\n\n18,8 (wirkt teuer)\n\nTatsächliche Bewertung\n\nTeuer — Gewinn fällt\n\nGünstig — Gewinn steigt\n\nDas ist der Klassiker: Am",
-   "value": "$15",
+   "claim": "Zyklus-Boden\n\nZyklus-Spitze (2025, illustratives Beispiel)\n\nZyklus-Boden (2026, illustratives Beispiel)\n\nAktienkurs\n\n$25,00\n\n$15,00\n\nEPS (TTM, illustrativ)\n\n[illustrativ]\n\nrein illustrativer Platzhalter-Wert\n\nKGV\n\nniedrig* (wirkt günstig)\n\nhoch* (wirkt teuer)\n\nTatsächliche Bewertung\n\nTeuer — Gewinn ",
+   "value": "$15,00",
    "source": "de.wikipedia.org",
    "url": "https://de.wikipedia.org/wiki/Kurs-Gewinn-Verh%C3%A4ltnis",
    "urls": [
     "https://de.wikipedia.org/wiki/Kurs-Gewinn-Verh%C3%A4ltnis"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-27T12:35:40Z",
-   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
-  },
-  {
-   "id": "z003",
-   "claim": "Zyklus-Boden\n\nZyklus-Spitze (2025, illustratives Beispiel)\n\nZyklus-Boden (2026, illustratives Beispiel)\n\nAktienkurs\n\n$25,00\n\n$15,00\n\nEPS (TTM)\n\n$3,50\n\n$0,80\n\nKGV\n\n7,1 (wirkt günstig)\n\n18,8 (wirkt teuer)\n\nTatsächliche Bewertung\n\nTeuer — Gewinn fällt\n\nGünstig — Gewinn steigt\n\nDas ist der Klassiker: Am",
-   "value": "$3",
-   "source": "global.morningstar.com",
-   "url": "https://global.morningstar.com/en-eu/stocks/mercedes-benz-stock-what-we-thought-earnings",
-   "urls": [
-    "https://global.morningstar.com/en-eu/stocks/mercedes-benz-stock-what-we-thought-earnings"
-   ],
-   "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-27T12:35:40Z",
-   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
-  },
-  {
-   "id": "z004",
-   "claim": "Zyklus-Boden\n\nZyklus-Spitze (2025, illustratives Beispiel)\n\nZyklus-Boden (2026, illustratives Beispiel)\n\nAktienkurs\n\n$25,00\n\n$15,00\n\nEPS (TTM)\n\n$3,50\n\n$0,80\n\nKGV\n\n7,1 (wirkt günstig)\n\n18,8 (wirkt teuer)\n\nTatsächliche Bewertung\n\nTeuer — Gewinn fällt\n\nGünstig — Gewinn steigt\n\nDas ist der Klassiker: Am",
-   "value": "50",
-   "source": "de.wikipedia.org",
-   "url": "https://de.wikipedia.org/wiki/Kurs-Gewinn-Verh%C3%A4ltnis",
-   "urls": [
-    "https://de.wikipedia.org/wiki/Kurs-Gewinn-Verh%C3%A4ltnis"
-   ],
-   "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-27T12:35:40Z",
-   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
-  },
-  {
-   "id": "z005",
-   "claim": "Zyklus-Boden\n\nZyklus-Spitze (2025, illustratives Beispiel)\n\nZyklus-Boden (2026, illustratives Beispiel)\n\nAktienkurs\n\n$25,00\n\n$15,00\n\nEPS (TTM)\n\n$3,50\n\n$0,80\n\nKGV\n\n7,1 (wirkt günstig)\n\n18,8 (wirkt teuer)\n\nTatsächliche Bewertung\n\nTeuer — Gewinn fällt\n\nGünstig — Gewinn steigt\n\nDas ist der Klassiker: Am",
-   "value": "$0",
-   "source": "bilanz.ch",
-   "url": "https://www.bilanz.ch/partner-insights/ki-boom-verlaengert-den-globalen-wirtschaftszyklus/mxj0rgl",
-   "urls": [
-    "https://www.bilanz.ch/partner-insights/ki-boom-verlaengert-den-globalen-wirtschaftszyklus/mxj0rgl"
-   ],
-   "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-27T12:35:40Z",
-   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
-  },
-  {
-   "id": "z006",
-   "claim": "Zyklus-Boden\n\nZyklus-Spitze (2025, illustratives Beispiel)\n\nZyklus-Boden (2026, illustratives Beispiel)\n\nAktienkurs\n\n$25,00\n\n$15,00\n\nEPS (TTM)\n\n$3,50\n\n$0,80\n\nKGV\n\n7,1 (wirkt günstig)\n\n18,8 (wirkt teuer)\n\nTatsächliche Bewertung\n\nTeuer — Gewinn fällt\n\nGünstig — Gewinn steigt\n\nDas ist der Klassiker: Am",
-   "value": "80",
-   "source": "frauenaerzte-im-netz.de, aok.de",
-   "url": "https://www.frauenaerzte-im-netz.de/familienplanung-verhuetung/natuerliche-familienplanung/weiblicher-zyklus-wann-sind-die-fruchtbaren-tage",
-   "urls": [
-    "https://www.frauenaerzte-im-netz.de/familienplanung-verhuetung/natuerliche-familienplanung/weiblicher-zyklus-wann-sind-die-fruchtbaren-tage",
-    "https://www.aok.de/pk/magazin/koerper-psyche/organe/der-zyklus-der-frau-die-vier-phasen"
-   ],
-   "verdict": "VERIFIED",
-   "checked_at": "2026-12-27T12:35:40Z",
-   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
-  },
-  {
-   "id": "z007",
-   "claim": "Zyklus-Boden\n\nZyklus-Spitze (2025, illustratives Beispiel)\n\nZyklus-Boden (2026, illustratives Beispiel)\n\nAktienkurs\n\n$25,00\n\n$15,00\n\nEPS (TTM)\n\n$3,50\n\n$0,80\n\nKGV\n\n7,1 (wirkt günstig)\n\n18,8 (wirkt teuer)\n\nTatsächliche Bewertung\n\nTeuer — Gewinn fällt\n\nGünstig — Gewinn steigt\n\nDas ist der Klassiker: Am",
-   "value": "18",
-   "source": "de.finance.yahoo.com",
-   "url": "https://de.finance.yahoo.com/nachrichten/erwartet-bitcoin-2026-alte-wirtschaftsmodelle-233000613.html",
-   "urls": [
-    "https://de.finance.yahoo.com/nachrichten/erwartet-bitcoin-2026-alte-wirtschaftsmodelle-233000613.html"
-   ],
-   "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-27T12:35:40Z",
+   "checked_at": "2026-12-27T16:37:49Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   }
  ]
