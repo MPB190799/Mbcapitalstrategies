@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0c0b09">
+
+  <title>Nettoverschuldung/EBITDA: wann Schulden gefährlich werden</title>
+  <meta name="description" content="Das Multiple Nettoverschuldung/EBITDA zeigt, wie viele Jahre EBITDA es bräuchte, um die Nettoschulden zu tilgen. Unter 2 = Puffer, über 4 = Risiko.">
+  <meta name="author" content="Marco Bozem">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="canonical" href="https://mbcapitalstrategies.com/blog/nettoverschuldung-ebitda-schulden-puffer.html">
+  <link rel="alternate" hreflang="de" href="https://mbcapitalstrategies.com/blog/nettoverschuldung-ebitda-schulden-puffer.html">
+  <link rel="alternate" hreflang="x-default" href="https://mbcapitalstrategies.com/blog/nettoverschuldung-ebitda-schulden-puffer.html">
+  <meta property="og:title" content="Nettoverschuldung/EBITDA: wann Schulden gefährlich werden">
+  <meta property="og:description" content="Das Multiple Nettoverschuldung/EBITDA zeigt, wie viele Jahre EBITDA es bräuchte, um die Nettoschulden zu tilgen.">
+  <meta property="og:image" content="https://mbcapitalstrategies.com/assets/og-dividenden.jpg">
+  <meta property="og:url" content="https://mbcapitalstrategies.com/blog/nettoverschuldung-ebitda-schulden-puffer.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="MB Capital Strategies">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nettoverschuldung/EBITDA: wann Schulden gefährlich werden">
+  <meta name="twitter:description" content="Das Multiple Nettoverschuldung/EBITDA zeigt, wie viele Jahre EBITDA es bräuchte, um die Nettoschulden zu tilgen.">
+
+  <style>
+    :root{--gold:#d4af37;--bg:#0c0b09;--bg-soft:#151310;--text:#f0f1f5;--text-muted:#9aa0b8;--radius:16px}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Outfit',system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+    h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin:0 0 18px;line-height:1.1;letter-spacing:-0.02em}
+    h2{font-size:1.4rem;font-weight:700;color:var(--gold);margin:36px 0 14px}
+    p{margin:0 0 16px}
+    a{color:var(--gold);text-decoration:none}
+    .news-box{background:#151310;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;padding:20px 24px;margin:24px 0}
+    .news-box h3{margin:0 0 12px;font-size:.95rem;text-transform:uppercase;letter-spacing:.04em;color:var(--gold)}
+    .factbox{background:#12181f;border:1px solid rgba(212,175,55,.3);border-radius:10px;padding:18px 22px;margin:28px 0}
+    .factbox h4{color:var(--gold);margin:0 0 12px;font-size:.95rem;text-transform:uppercase;letter-spacing:.04em}
+    .factbox table{width:100%;border-collapse:collapse;font-size:.9rem}
+    .factbox td{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.06);color:#ccc}
+    .factbox td:first-child{font-weight:600;color:#fff;width:40%}
+    .cta-box{background:#151310;padding:22px;border-radius:12px;border:1px solid rgba(212,175,55,.35);margin:40px 0}
+    .cta-btn{display:inline-block;padding:12px 18px;background:#d4af37;color:#000;font-weight:700;border-radius:8px;text-decoration:none}
+    .breadcrumbs{max-width:900px;margin:0 auto;padding:16px 24px 0;font-size:.85rem;color:var(--text-muted)}
+    .breadcrumbs a{color:var(--text-muted)}
+    .disclaimer{max-width:900px;margin:32px auto;padding:20px 24px;background:#12181f;border-radius:10px;font-size:.85rem;color:var(--text-muted)}
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Nettoverschuldung/EBITDA: wann Schulden gefährlich werden",
+    "description": "Das Multiple Nettoverschuldung/EBITDA zeigt, wie viele Jahre EBITDA es bräuchte, um die Nettoschulden zu tilgen.",
+    "author": {"@type": "Person", "name": "Marco Bozem"},
+    "publisher": {"@type": "Organization", "name": "MB Capital Strategies", "url": "https://mbcapitalstrategies.com"},
+    "datePublished": "2026-12-27",
+    "mainEntityOfPage": "https://mbcapitalstrategies.com/blog/nettoverschuldung-ebitda-schulden-puffer.html"
+  }
+  </script>
+</head>
+<body style="background:#0c0b09;color:#f0f1f5;font-family:'Outfit',system-ui,sans-serif;line-height:1.7;margin:0">
+
+  <nav style="position:sticky;top:0;z-index:100;background:rgba(12,11,9,.94);backdrop-filter:blur(20px);border-bottom:1px solid rgba(212,175,55,.1)">
+    <div style="max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:60px">
+      <a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none"><span style="color:#d4af37;font-weight:700;font-size:.9rem;letter-spacing:.02em">MB CAPITAL STRATEGIES</span></a>
+    </div>
+  </nav>
+
+  <div class="breadcrumbs">
+    <a href="/">Startseite</a> › <a href="/blog/">Blog</a> › Nettoverschuldung/EBITDA
+  </div>
+
+  <header style="max-width:900px;margin:0 auto;padding:40px 24px 0">
+    <h1>Nettoverschuldung/EBITDA: wann Schulden gefährlich werden</h1>
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px">
+      <img src="/marco.webp" alt="Marco Bozem" width="48" height="48" style="border-radius:50%;border:2px solid #d4af37" loading="lazy">
+      <div>
+        <p style="margin:0;font-weight:600;color:#fff">Marco Bozem</p>
+        <p style="margin:0;font-size:.85rem;color:#9aa0b8">27. Dezember 2026 · 4 Min. Lesezeit</p>
+      </div>
+    </div>
+    <div class="news-box">
+      <h3>Das Wichtigste in 3 Sätzen</h3>
+      <p><strong>Formel:</strong> Nettoverschuldung/EBITDA = (Gesamtschulden − Liquidität) ÷ EBITDA. Das Ergebnis sagt, wie viele Jahre es bräuchte, um die Schulden aus dem operativen Gewinn zu tilgen.</p>
+      <p><strong>Benchmarks:</strong> Unter 2,0 = komfortabler Puffer. 2,0–4,0 = abhängig vom Sektor. Über 4,0 = hohes Risiko, besonders in der Abwärtsphase.</p>
+      <p><strong>Mein Take:</strong> Bei zyklischen Unternehmen wie Shipping und Mining ist ein Wert von 3,0 im Zyklus-Hoch kein Problem — aber im Zyklus-Boden kann derselbe Wert existenzbedrohend sein. Immer den Kontext prüfen.</p>
+    </div>
+  </header>
+
+  <div style="max-width:900px;margin:0 auto;padding:24px">
+
+    <!-- Video Embed -->
+    <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:16px 0 28px"><iframe src="https://www.youtube-nocookie.com/embed/Y-MiWtD6yHI" title="Nettoverschuldung/EBITDA erklärt: wann Schulden gefährlich werden" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+    <h2>Was das Multiple dir sagt</h2>
+    <p>Die Nettoverschuldung/EBITDA ist der schnellste Check, um herauszufinden, wie verschuldet ein Unternehmen im Verhältnis zu seinem operativen Gewinn ist. Ein Wert von 3,0 bedeutet: Es bräuchte 3 Jahre EBITDA, um die Nettoschulden vollständig zu tilgen.</p>
+    <p>Das ist kein exakter Tilgungsplan — in der Praxis tilgt niemand seine Schulden aus dem operativen Gewinn. Aber es gibt dir ein Gefühl dafür, wie viel Puffer das Unternehmen hat, wenn der Cashflow einbricht.</p>
+
+    <h2>Rechenbeispiel</h2>
+    <div class="factbox">
+      <h4>Bilanz-Check</h4>
+      <table>
+        <tr><td>Gesamtschulden (langfr.)</td><td>300 Mio. €</td></tr>
+        <tr><td>Liquidität (Kasse + kurzfr. Anlagen)</td><td>50 Mio. €</td></tr>
+        <tr><td>Nettoverschuldung</td><td>300 − 50 = <strong>250 Mio. €</strong></td></tr>
+        <tr><td>EBITDA (Jahr)</td><td>100 Mio. €</td></tr>
+        <tr><td>Nettoverschuldung/EBITDA</td><td>250 ÷ 100 = <strong>2,5</strong></td></tr>
+        <tr><td>Bedeutung</td><td>Mittlere Verschuldung — Puffer vorhanden, aber kein Luxus</td></tr>
+      </table>
+    </div>
+
+    <h2>Sektor-Benchmarks</h2>
+    <p><strong>Shipping &amp; Energie:</strong> 1,0–3,5 ist normal. Diese Unternehmen haben hohe Kapitalkosten und nutzen Fremdkapital bewusst. In der Aufwärtsphase verdient das Unternehmen genug, um die Schulden zu bedienen.</p>
+    <p><strong>Mining:</strong> 0,5–2,5. Abhängig davon, ob das Unternehmen in der Expansions- oder Erhaltungsphase ist. Ein Mining-Unternehmen mit 4,0 Multiple im Zyklus-Boden ist gefährdet.</p>
+    <p><strong>REITs &amp; MLPs:</strong> 3,0–6,0 ist üblich. Diese Geschäftsmodelle sind auf Hebel angewiesen — die Mieteinnahmen decken die Zinsen, der Rest ist Eigenkapital-Rendite.</p>
+
+    <h2>Wann ein hohes Multiple kein Problem ist</h2>
+    <p><strong>1. Der Cashflow deckt die Zinsen locker:</strong> Wenn das EBITDA die Zinslast 3-fach oder mehr übersteigt (Interest Coverage > 3x), ist die Verschuldung tragbar — auch bei einem hohen Multiple.</p>
+    <p><strong>2. Die Fälligkeiten sind gestaffelt:</strong> Kein großer Schuldenberg, der in einem Jahr fällig wird. Gute Unternehmen refinanzieren früh und halten eine lange Duration.</p>
+    <p><strong>3. Der Sektor ist zyklisch:</strong> In der Aufwärtsphase verdient das Unternehmen so viel, dass die Schulden schnell abgebaut werden können. Ein hohes Multiple im Zyklus-Hoch ist kein Warnsignal — es ist ein Kaufsignal.</p>
+
+    <h2>Mein Take</h2>
+    <p>Ich schaue mir das Multiple nie isoliert an. Immer zusammen mit dem EBITDA-Trend und der Interest Coverage. Ein Unternehmen mit 3,0 Multiple aber steigendem EBITDA und 5x Coverage ist sicherer als eines mit 2,0 Multiple aber fallendem EBITDA und nur 1,5x Coverage.</p>
+    <p>Die Frage ist nicht „Wie hoch ist das Multiple?", sondern „Kann das Unternehmen die Schulden aus dem laufenden Geschäft bedienen — auch in der Abwärtsphase?"</p>
+
+    <div class="cta-box">
+      <h3 style="margin:0 0 12px;color:#d4af37">Mehr zu Bilanz-Analysen</h3>
+      <p style="margin:0 0 16px;color:#ccc">Im MB Earnings Insider prüfe ich jede Woche die Bilanzen der relevanten Dividenden-Titel — mit konkreten Zahlen und meiner Einschätzung.</p>
+      <a href="/insider/?src=de-nettoverschuldung-ebitda" class="cta-btn">Zum MB Earnings Insider →</a>
+    </div>
+
+    <div class="disclaimer">
+      <p style="margin:0 0 8px"><strong style="color:#d4af37">Hinweis:</strong> Dieser Artikel dient ausschließlich Informationszwecken und stellt keine Anlageberatung dar. Alle Angaben ohne Gewähr. Investieren Sie nur Geld, dessen Verlust Sie sich leisten können.</p>
+      <p style="margin:0"><strong style="color:#d4af37">Quellen:</strong> Formel und Benchmarks basieren auf standardisierten Finanzkennzahlen. Die Interpretation ist meine eigene Analyse.</p>
+    </div>
+
+  </div>
+  <p class="footer-bmc" style="margin:14px 0 0;font-size:.85em;opacity:.85;text-align:center">☕ Wenn dir die Analysen helfen, kannst du sie hier unterstützen: <a href="https://buymeacoffee.com/mbcapitalstrategies" target="_blank" rel="noopener" style="color:#d4af37">buymeacoffee.com/mbcapitalstrategies</a></p>
+
+</body>
+</html>
