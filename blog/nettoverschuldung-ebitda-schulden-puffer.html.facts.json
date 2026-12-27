@@ -1,0 +1,195 @@
+{
+ "asset": "nettoverschuldung-ebitda-schulden-puffer.html",
+ "created_at": "2026-12-27T16:40:59Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "Ein Wert von 3,0 bedeutet: Es bräuchte 3 Jahre EBITDA, um die Nettoschulden vollständig zu tilgen.",
+   "value": "3,0",
+   "source": "pl.tradingview.com",
+   "url": "https://pl.tradingview.com/support/solutions/43000597032",
+   "urls": [
+    "https://pl.tradingview.com/support/solutions/43000597032"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "Rechenbeispiel\n\nBilanz-Check\n\nGesamtschulden (langfr.)\n\n300 Mio.",
+   "value": "300 Mio",
+   "source": "pl.tradingview.com",
+   "url": "https://pl.tradingview.com/support/solutions/43000597032",
+   "urls": [
+    "https://pl.tradingview.com/support/solutions/43000597032"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "Anlagen)\n\n50 Mio.",
+   "value": "50 Mio",
+   "source": "stock3.com",
+   "url": "https://stock3.com/news/trading-mit-zyklen-was-sagen-sie-uns-voraus-2799516",
+   "urls": [
+    "https://stock3.com/news/trading-mit-zyklen-was-sagen-sie-uns-voraus-2799516"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "€\n\nNettoverschuldung\n\n300 − 50 = 250 Mio.",
+   "value": "300",
+   "source": "pl.tradingview.com",
+   "url": "https://pl.tradingview.com/support/solutions/43000597032",
+   "urls": [
+    "https://pl.tradingview.com/support/solutions/43000597032"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "€\n\nNettoverschuldung\n\n300 − 50 = 250 Mio.",
+   "value": "50",
+   "source": "stock3.com",
+   "url": "https://stock3.com/news/trading-mit-zyklen-was-sagen-sie-uns-voraus-2799516",
+   "urls": [
+    "https://stock3.com/news/trading-mit-zyklen-was-sagen-sie-uns-voraus-2799516"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "€\n\nNettoverschuldung\n\n300 − 50 = 250 Mio.",
+   "value": "250 Mio",
+   "source": "pl.tradingview.com",
+   "url": "https://pl.tradingview.com/support/solutions/43000597032",
+   "urls": [
+    "https://pl.tradingview.com/support/solutions/43000597032"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "nachgerechnet: 300 − 50 = 250 (Quelle belegt eine Eingangszahl)"
+  },
+  {
+   "id": "z007",
+   "claim": "€\n\nEBITDA (Jahr)\n\n100 Mio.",
+   "value": "100 Mio",
+   "source": "youtube.com, stock3.com",
+   "url": "https://www.youtube.com/shorts/Y-MiWtD6yHI",
+   "urls": [
+    "https://www.youtube.com/shorts/Y-MiWtD6yHI",
+    "https://stock3.com/news/trading-mit-zyklen-was-sagen-sie-uns-voraus-2799516"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "€\n\nNettoverschuldung/EBITDA\n\n250 ÷ 100 = 2,5\n\nBedeutung\n\nMittlere Verschuldung — Puffer vorhanden, aber kein Luxus\n\nSektor-Benchmarks\n\nShipping & Energie: Hier gelten Branchen-Zyklen als normal, und die Bewertung sollte stets sektorbezogen erfolgen.",
+   "value": "250",
+   "source": "pl.tradingview.com",
+   "url": "https://pl.tradingview.com/support/solutions/43000597032",
+   "urls": [
+    "https://pl.tradingview.com/support/solutions/43000597032"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "nachgerechnet: 300 − 50 = 250 (Quelle belegt eine Eingangszahl)"
+  },
+  {
+   "id": "z009",
+   "claim": "€\n\nNettoverschuldung/EBITDA\n\n250 ÷ 100 = 2,5\n\nBedeutung\n\nMittlere Verschuldung — Puffer vorhanden, aber kein Luxus\n\nSektor-Benchmarks\n\nShipping & Energie: Hier gelten Branchen-Zyklen als normal, und die Bewertung sollte stets sektorbezogen erfolgen.",
+   "value": "100",
+   "source": "youtube.com, stock3.com",
+   "url": "https://www.youtube.com/shorts/Y-MiWtD6yHI",
+   "urls": [
+    "https://www.youtube.com/shorts/Y-MiWtD6yHI",
+    "https://stock3.com/news/trading-mit-zyklen-was-sagen-sie-uns-voraus-2799516"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "€\n\nNettoverschuldung/EBITDA\n\n250 ÷ 100 = 2,5\n\nBedeutung\n\nMittlere Verschuldung — Puffer vorhanden, aber kein Luxus\n\nSektor-Benchmarks\n\nShipping & Energie: Hier gelten Branchen-Zyklen als normal, und die Bewertung sollte stets sektorbezogen erfolgen.",
+   "value": "2,5",
+   "source": "aktiencheck.de",
+   "url": "https://aktiencheck.de/artikel/verschuldungsgrad-steigende-zinsen-kritisch",
+   "urls": [
+    "https://aktiencheck.de/artikel/verschuldungsgrad-steigende-zinsen-kritisch"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "Ein Mining-Unternehmen mit 4,0 Multiple im Zyklus-Boden ist gefährdet.",
+   "value": "4,0",
+   "source": "founderpath.com",
+   "url": "https://founderpath.com/glossary/interest-coverage-ratio",
+   "urls": [
+    "https://founderpath.com/glossary/interest-coverage-ratio"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "Der Cashflow deckt die Zinsen locker: Wenn das EBITDA die Zinslast 3-fach oder mehr übersteigt (Interest Coverage > 3x), ist die Verschuldung tragbar — auch bei einem hohen Multiple.",
+   "value": "3x",
+   "source": "investopedia.com, corporatefinanceinstitute.com, investing.com",
+   "url": "https://www.investopedia.com/terms/n/net-debt-to-ebitda-ratio.asp",
+   "urls": [
+    "https://www.investopedia.com/terms/n/net-debt-to-ebitda-ratio.asp",
+    "https://corporatefinanceinstitute.com/resources/valuation/net-debt-ebitda-ratio",
+    "https://www.investing.com/academy/analysis/net-debt-to-ebitda-ratio-definition",
+    "https://www.energy-transitions.org/sector/transport/shipping",
+    "https://www.anwalt.de/rechtstipps/schuldenfrei-trotz-luxus-3-praxis-faelle-zeigen-wann-der-verwalter-zugreift-und-wie-sie-clever-vorbeugen-244413.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z013",
+   "claim": "Ein Unternehmen mit 3,0 Multiple aber steigendem EBITDA und hoher Coverage ist sicherer als eines mit 2,0 Multiple aber fallendem EBITDA und nur knapper Coverage.",
+   "value": "3,0",
+   "source": "pl.tradingview.com",
+   "url": "https://pl.tradingview.com/support/solutions/43000597032",
+   "urls": [
+    "https://pl.tradingview.com/support/solutions/43000597032"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z014",
+   "claim": "Ein Unternehmen mit 3,0 Multiple aber steigendem EBITDA und hoher Coverage ist sicherer als eines mit 2,0 Multiple aber fallendem EBITDA und nur knapper Coverage.",
+   "value": "2,0",
+   "source": "business-metrics.net",
+   "url": "https://business-metrics.net/kennzahl/net-debt-ebitda",
+   "urls": [
+    "https://business-metrics.net/kennzahl/net-debt-ebitda"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:40:59Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
