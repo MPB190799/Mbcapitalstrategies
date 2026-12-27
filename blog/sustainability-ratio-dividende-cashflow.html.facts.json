@@ -1,0 +1,112 @@
+{
+ "asset": "sustainability-ratio-dividende-cashflow.html",
+ "created_at": "2026-12-27T16:49:57Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "Rechenbeispiel\n\nBeispielrechnung\n\nFree Cashflow (Jahr)\n\n80 Mio.",
+   "value": "80 Mio",
+   "source": "de.investing.com",
+   "url": "https://de.investing.com/academy/stocks/alles-ueber-dividenden",
+   "urls": [
+    "https://de.investing.com/academy/stocks/alles-ueber-dividenden"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:49:57Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "€\n\nDividendenzahlung (Jahr)\n\n60 Mio.",
+   "value": "60 Mio",
+   "source": "de.investing.com",
+   "url": "https://de.investing.com/academy/stocks/alles-ueber-dividenden",
+   "urls": [
+    "https://de.investing.com/academy/stocks/alles-ueber-dividenden"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:49:57Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "€\n\nSustainability Ratio\n\n80 ÷ 60 = 1,33\n\nBedeutung\n\nFCF übersteigt die Dividende — Dividende vollständig gedeckt, Puffer vorhanden\n\nNimm jetzt dasselbe Unternehmen, aber im Zyklus-Boden: Free Cashflow fällt auf 40 Mio.",
+   "value": "80",
+   "source": "de.investing.com",
+   "url": "https://de.investing.com/academy/stocks/alles-ueber-dividenden",
+   "urls": [
+    "https://de.investing.com/academy/stocks/alles-ueber-dividenden"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:49:57Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "€\n\nSustainability Ratio\n\n80 ÷ 60 = 1,33\n\nBedeutung\n\nFCF übersteigt die Dividende — Dividende vollständig gedeckt, Puffer vorhanden\n\nNimm jetzt dasselbe Unternehmen, aber im Zyklus-Boden: Free Cashflow fällt auf 40 Mio.",
+   "value": "60",
+   "source": "de.investing.com",
+   "url": "https://de.investing.com/academy/stocks/alles-ueber-dividenden",
+   "urls": [
+    "https://de.investing.com/academy/stocks/alles-ueber-dividenden"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:49:57Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "€\n\nSustainability Ratio\n\n80 ÷ 60 = 1,33\n\nBedeutung\n\nFCF übersteigt die Dividende — Dividende vollständig gedeckt, Puffer vorhanden\n\nNimm jetzt dasselbe Unternehmen, aber im Zyklus-Boden: Free Cashflow fällt auf 40 Mio.",
+   "value": "1,33",
+   "source": "de.investing.com",
+   "url": "https://de.investing.com/academy/stocks/alles-ueber-dividenden",
+   "urls": [
+    "https://de.investing.com/academy/stocks/alles-ueber-dividenden"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:49:57Z",
+   "note": "nachgerechnet: 80 ÷ 60 = 1,33 (Quelle belegt eine Eingangszahl)"
+  },
+  {
+   "id": "z006",
+   "claim": "€\n\nSustainability Ratio\n\n80 ÷ 60 = 1,33\n\nBedeutung\n\nFCF übersteigt die Dividende — Dividende vollständig gedeckt, Puffer vorhanden\n\nNimm jetzt dasselbe Unternehmen, aber im Zyklus-Boden: Free Cashflow fällt auf 40 Mio.",
+   "value": "40 Mio",
+   "source": "kpluss.com",
+   "url": "https://www.kpluss.com/.downloads/ir/2023/kpluss-kompendium-oktober-2023.pdf",
+   "urls": [
+    "https://www.kpluss.com/.downloads/ir/2023/kpluss-kompendium-oktober-2023.pdf"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:49:57Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "Die Dividende bleibt bei 60 Mio.",
+   "value": "60 Mio",
+   "source": "de.investing.com",
+   "url": "https://de.investing.com/academy/stocks/alles-ueber-dividenden",
+   "urls": [
+    "https://de.investing.com/academy/stocks/alles-ueber-dividenden"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-27T16:49:57Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "Warum die Rendite allein nicht reicht\n\nEine Dividendenrendite von 8 % klingt attraktiv.",
+   "value": "8 %",
+   "source": "boersennews.de, instagram.com",
+   "url": "https://www.boersennews.de/nachrichten/partner/aktienwelt360/8-dividendenrendite-warum-hohe-ausschuettungen-ein-warnsignal-sind/5206853",
+   "urls": [
+    "https://www.boersennews.de/nachrichten/partner/aktienwelt360/8-dividendenrendite-warum-hohe-ausschuettungen-ein-warnsignal-sind/5206853",
+    "https://www.instagram.com/p/DeSXEyVDKDC"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-27T16:49:57Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
