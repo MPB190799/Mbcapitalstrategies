@@ -1,1 +1,32 @@
-{"stand": "2026-01-01", "quelle": "noch leer", "werte": {}}
+{
+ "stand": "2026-12-28",
+ "quelle": "Yahoo Finance, EUR je Aktie, letzte 12 Monate",
+ "werte": {
+  "0358.HK": 0.08236,
+  "AAL.L": 0.34452,
+  "AU": 4.04305,
+  "B": 0.88442,
+  "BHP.AX": 1.47147,
+  "BTG": 0.07487,
+  "BWLPG.OL": 3.19668,
+  "CAML.L": 0.18536,
+  "CIA.TO": 0.01304,
+  "CMBT": 2.00281,
+  "EXX.JO": 0.89025,
+  "FLNG": 2.80767,
+  "FMG.AX": 0.65713,
+  "FRES.L": 1.33663,
+  "GLEN.L": 0.15026,
+  "HAUTO.OL": 1.4456,
+  "KIO.JO": 1.22174,
+  "LPG": 3.69677,
+  "NEM": 0.97333,
+  "RIO.L": 4.16685,
+  "S32.AX": 0.07947,
+  "SXC": 0.44923,
+  "TGA.JO": 0.39276,
+  "TRMD": 4.81984,
+  "VAL.JO": 5.23678,
+  "VALE": 0.37436
+ }
+}
