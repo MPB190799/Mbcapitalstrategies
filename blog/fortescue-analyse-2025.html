@@ -143,13 +143,13 @@
   </div>
   <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;">Marcos wöchentlicher Marktüberblick: Shipping, Mining, Energie, REITs. Jeden Sonntag, kein Spam, abmeldbar.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap;">
-    <input type="email" autocomplete="email" id="mb-mid-de2-email" placeholder="deine@email.de" required
+    <input type="email" aria-label="E-Mail-Adresse" autocomplete="email" id="mb-mid-de2-email" placeholder="deine@email.de" required
       style="padding:11px 14px;border:1px solid #1e1e35;background:#080810;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
     <button onclick="mbMidDe2Subscribe()" data-cta="newsletter-de2-mid"
       style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
   </div>
-  <p id="mb-mid-de2-msg" style="color:#6b7a99;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
-  <p style="color:#6b7a99;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
+  <p id="mb-mid-de2-msg" style="color:#8b98b5;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
+  <p style="color:#8b98b5;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
 </div>
 <script>(function(){if(window._mbMidDe2Def)return;window._mbMidDe2Def=true;window.mbMidDe2Subscribe=function(){var e=document.getElementById("mb-mid-de2-email"),m=document.getElementById("mb-mid-de2-msg");var email=e?e.value.trim():"";if(!email||!email.includes("@")){if(m){m.style.display="block";m.style.color="#ef4444";m.textContent="Bitte eine gueltige E-Mail eingeben.";}return;}if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"newsletter-de2-mid"});}// Worker entfernt 2026-10-04 — Brevo Form auf /insider/
   try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */};})();</script>

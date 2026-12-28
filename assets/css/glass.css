@@ -454,3 +454,17 @@ html body .mb-sources li { font-size: .95rem !important; line-height: 1.5 !impor
 html body .mb-sources li::before { content: "↗"; color: var(--gold); margin-right: 8px; font-size: .85em; }
 html body .mb-sources a { color: var(--text-soft) !important; text-decoration: underline; text-decoration-color: var(--glass-border-gold); text-underline-offset: 3px; }
 html body .mb-sources a:hover { color: var(--gold-strong) !important; }
+
+/* Links nicht nur an der Farbe erkennbar machen (WCAG 1.4.1), auch ausserhalb von <main>/<article>.
+   Knoepfe (eigene Klasse oder Hintergrund) bleiben unberuehrt. */
+html body [role="main"] p a:not([class]):not([style*="background"]),
+html body .author-box p a:not([class]),
+html body [class*="mb-newsletter"] p a:not([class]):not([style*="background"]),
+html body .picker-consent a {
+  text-decoration: underline;
+  text-decoration-color: rgba(212,175,55,0.45);
+  text-underline-offset: 3px;
+}
+
+/* Platz der Kopfzeile reservieren, bis nav.js sie fuellt: sonst rutscht der Inhalt um 60 px */
+html body nav.nav:empty, html body header.nav:empty { min-height: 61px; }

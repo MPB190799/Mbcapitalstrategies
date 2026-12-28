@@ -260,8 +260,7 @@
     .ad-slot.ad-multiplex ins.adsbygoogle { min-height: 250px; }
   </style>
   <style>body{margin:0;background:#0c0b09;color:#E8E6E1}h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.25;margin:0 0 .5em}section.container,main.container,.container{max-width:1080px;margin:0 auto;padding:20px 16px}</style>
-<link rel="preload" as="style" href="/blog/styles.css?v=3" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/blog/styles.css?v=3"></noscript>
+<link rel="stylesheet" href="/blog/styles.css?v=3">
 <!-- GA4 -->
 <script>window.mbLoadGA=window.mbLoadGA||function(){if(document.querySelector('script[src*="googletagmanager.com/gtag/js"]'))return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-J1NWEPPKNE";document.head.appendChild(s);};/* DSGVO 03.12.2026: Google Analytics erst nach Einwilligung laden */try{if(localStorage.getItem("mbcs_consent_v1")==="granted")window.mbLoadGA();}catch(e){}</script>
 <script>
@@ -277,8 +276,8 @@
   });
   gtag('config', 'G-J1NWEPPKNE');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;if(!a)return;try{gtag('event','affiliate_click',{link_host:a.hostname,link_url:a.href.slice(0,200),page_path:location.pathname});}catch(_){}},true);
 </script>
-<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12.3/dist/d3-sankey.min.js" defer></script>
+<script src="/assets/vendor/d3-7.9.0.min.js" defer></script>
+<script src="/assets/vendor/d3-sankey-0.12.3.min.js" defer></script>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/gf-QGYvz_MVcBeNP4NJtEtq.woff2" crossorigin>
   <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
@@ -310,7 +309,7 @@
 }
 </script>
 <!-- Batch-QW-20260803b: BreadcrumbList ergaenzt (Marco-Direktive 03.08.2026) -->
-<link rel="stylesheet" href="/assets/css/glass.css?v=3">
+<link rel="stylesheet" href="/assets/css/glass.css?v=4">
 </head>
 <body>
 
@@ -585,7 +584,7 @@
     <p style="color:#9aa6c0;font-size:0.87rem;margin:0 0 20px;font-family:Outfit,sans-serif;">Jeden Sonntag: Wochenrückblick &amp; Markt-Einschätzung — Shipping, Mining, Energie &amp; Pipelines. Direkt aus dem Depot.</p>
     <form method="POST" action="https://cf86455c.sibforms.com/serve/MUIFAIb7f1lflE6kIGEoW0CiaYhm0zlsprpmM3MqGWH_2nB3baUSs94gRBMRJtSDWa2f5R7FWeWWGtjW73wi79soTyWbW6shpsnUEspoIRZhpOpvJloSA_tAm6_i29D4OWhZZxZMaJo3iTmz9GS64hxZDTGXUWp9QF3qgNdjCQDL3Y83JYdFsiB1gEUjMOA8bRE6IIa9I8vwGCpYAw==" data-type="subscription" style="margin:0;">
       <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:12px;">
-        <input type="email" autocomplete="email" name="EMAIL" placeholder="deine@email.de" required
+        <input type="email" aria-label="E-Mail-Adresse" autocomplete="email" name="EMAIL" placeholder="deine@email.de" required
           style="flex:1;min-width:200px;max-width:270px;padding:11px 15px;border-radius:6px;
                  border:1px solid rgba(212,175,55,0.35);background:#151310;color:#f5f6fa;
                  font-size:0.88rem;font-family:Outfit,sans-serif;outline:none;">
@@ -740,8 +739,8 @@ function toggleFaq(el) {
       host.innerHTML='';
       arr.forEach((r,i)=>{
         const div=document.createElement('div');div.className='row';
-        div.innerHTML=`<input type="text" placeholder="Bezeichnung" value="${(r.name||'').replace(/"/g,'&quot;')}">
-          <input class="amt" type="number" inputmode="decimal" min="0" placeholder="0" value="${r.amt}">
+        div.innerHTML=`<input type="text" aria-label="Bezeichnung" placeholder="Bezeichnung" value="${(r.name||'').replace(/"/g,'&quot;')}">
+          <input class="amt" type="number" aria-label="Betrag" inputmode="decimal" min="0" placeholder="0" value="${r.amt}">
           <button class="del" title="löschen">×</button>`;
         const [n,a]=div.querySelectorAll('input');
         n.oninput=e=>{arr[i].name=e.target.value;draw();save();};

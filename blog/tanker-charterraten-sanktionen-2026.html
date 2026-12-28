@@ -38,8 +38,7 @@
 
   <!-- Critical inline CSS for LCP text render (Batch 137) -->
 <style>body{margin:0;background:#0c0b09;color:#f0f4ff;font-family:system-ui,-apple-system,sans-serif}h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.25;color:#f0f4ff;margin:0 0 .5em}section.container{max-width:900px;margin:0 auto;padding:20px 16px}</style>
-<link rel="preload" as="style" href="/blog/styles.min.css?v=5" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/blog/styles.min.css?v=5"></noscript>
+<link rel="stylesheet" href="/blog/styles.min.css?v=5">
   
   
   <!-- LCP-Fix 2026-06-12: pagead2 preconnect removed (was triggering CMP early, blocking FCP). dns-prefetch below is sufficient. -->
@@ -129,7 +128,7 @@
   "dateModified": "2026-12-06"
 }
 </script>
-<link rel="stylesheet" href="/assets/css/glass.css?v=3">
+<link rel="stylesheet" href="/assets/css/glass.css?v=4">
 </head>
 
 <body>
@@ -274,13 +273,13 @@
   </div>
   <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;">Marcos wöchentlicher Marktüberblick: Shipping, Mining, Energie, REITs. Jeden Sonntag, kein Spam, abmeldbar.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap;">
-    <input type="email" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
+    <input type="email" aria-label="E-Mail-Adresse" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
       style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
     <button onclick="mbMidSubscribe()" data-cta="newsletter-de-mid"
       style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
   </div>
-  <p id="mb-mid-msg" style="color:#6b7a99;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
-  <p style="color:#6b7a99;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
+  <p id="mb-mid-msg" style="color:#8b98b5;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
+  <p style="color:#8b98b5;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
 </div>
 <script>
 (function(){if(window._mbMidSubDefined)return;window._mbMidSubDefined=true;
@@ -771,7 +770,7 @@ window.mbMidSubscribe=function(){
   </div>
   <p style="color:#c8cfe0;margin:0 0 16px;font-size:0.9rem;line-height:1.6;">Marcos wöchentlicher Marktüberblick: Shipping, Mining, Energie, REITs. Jeden Sonntag, kein Spam, abmeldbar.</p>
   <a href="https://mbcapitalstrategies.com/?src=de-tanker-charterraten-sanktionen-2026#newsletter" style="display:inline-block;padding:12px 24px;background:#D4AF37;color:#000;text-decoration:none;border-radius:4px;font-weight:700;font-size:0.9rem;">Jetzt anmelden &rarr;</a>
-  <p style="color:#6b7a99;font-size:0.72rem;margin:10px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO. Double-Opt-In.</p>
+  <p style="color:#8b98b5;font-size:0.72rem;margin:10px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO. Double-Opt-In.</p>
 </div>
 <p>Siehe auch unsere <a href="/bestenlisten/beste-tanker-aktien-2026.html">Tanker-Aktien im Überblick</a> für die aktuelle Bestenliste.</p>
 

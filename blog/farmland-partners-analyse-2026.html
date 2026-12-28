@@ -120,8 +120,7 @@
 }
 </script>
 
-<link rel="preload" as="style" href="/blog/styles.min.css?v=5" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/blog/styles.min.css?v=5"></noscript>
+<link rel="stylesheet" href="/blog/styles.min.css?v=5">
 
 <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}[id^="google_anchor"],.gad-anchor-container{display:none!important}ins.adsbygoogle[data-anchor-shown="true"]{display:none!important}
 :root{--gold:#d4af37;--bg:#0c0b09;--bg-soft:#151310;--text:#f0f1f5;--text-muted:#9aa0b8;--radius:16px}
@@ -172,7 +171,7 @@ td{padding:10px 14px;border-bottom:1px solid rgba(212,175,55,.08);color:#d0d3e2}
   <link rel="preload" as="font" type="font/woff2" href="/fonts/gf-QGYvz_MVcBeNP4NJtEtq.woff2" crossorigin>
   <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
-<link rel="stylesheet" href="/assets/css/glass.css?v=3">
+<link rel="stylesheet" href="/assets/css/glass.css?v=4">
 </head>
 
 <body>
@@ -466,13 +465,13 @@ td{padding:10px 14px;border-bottom:1px solid rgba(212,175,55,.08);color:#d0d3e2}
   </div>
   <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;">Marcos w&ouml;chentlicher Marktüberblick: Shipping, Mining, Energie, REITs. Jeden Sonntag, kein Spam, abmeldbar.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap;">
-    <input type="email" autocomplete="email" id="mb-mid-farmp-email" placeholder="deine@email.de" required
+    <input type="email" aria-label="E-Mail-Adresse" autocomplete="email" id="mb-mid-farmp-email" placeholder="deine@email.de" required
       style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
     <button onclick="mbMidFarmpSubscribe()" data-cta="newsletter-farmp-mid"
       style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
   </div>
-  <p id="mb-mid-farmp-msg" style="color:#6b7a99;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
-  <p style="color:#6b7a99;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
+  <p id="mb-mid-farmp-msg" style="color:#8b98b5;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
+  <p style="color:#8b98b5;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
 </div>
 <script>(function(){if(window._mbMidFarmpDef)return;window._mbMidFarmpDef=true;window.mbMidFarmpSubscribe=function(){var e=document.getElementById("mb-mid-farmp-email"),m=document.getElementById("mb-mid-farmp-msg");var email=e?e.value.trim():"";if(!email||!email.includes("@")){if(m){m.style.display="block";m.style.color="#ef4444";m.textContent="Bitte eine gueltige E-Mail eingeben.";}return;}if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}// Worker entfernt 2026-10-04 — Brevo Form auf /insider/
   try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */};})();</script>

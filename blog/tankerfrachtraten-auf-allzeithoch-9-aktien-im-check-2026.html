@@ -53,8 +53,7 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
 
   <!-- Critical inline CSS -->
 <style>body{margin:0;background:#0c0b09;color:#f0f4ff;font-family:system-ui,-apple-system,sans-serif}h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.25;color:#f0f4ff;margin:0 0 .5em}section.container{max-width:900px;margin:0 auto;padding:20px 16px}</style>
-<link rel="preload" as="style" href="/blog/styles.min.css?v=5" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/blog/styles.min.css?v=5"></noscript>
+<link rel="stylesheet" href="/blog/styles.min.css?v=5">
 
   <style>
     .info-box{background:#1d1a15;padding:14px;border-left:4px solid #d4af37;border-radius:8px;margin:22px 0}
@@ -138,7 +137,7 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
 <!-- CLS-Ad-Reservation-Sweep 2026-07-10 web-design-agent: inline min-height fallback -- nav.js injects the same rule but only after defer-script execution, which reflows already-laid-out ins.adsbygoogle elements (late shift). Inline <style> in <head> guarantees the reserved space exists at first paint, zero visual change for filled slots. -->
 <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}[id^="google_anchor"],.gad-anchor-container{display:none!important}ins.adsbygoogle[data-anchor-shown="true"]{display:none!important}</style>
-<link rel="stylesheet" href="/assets/css/glass.css?v=3">
+<link rel="stylesheet" href="/assets/css/glass.css?v=4">
 </head>
 
 <body>
@@ -229,7 +228,7 @@ h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin
   <span>Tankerfrachtraten auf Allzeithoch: 9 Aktien im Check</span>
 </nav>
 
-<section class="container">
+<section role="main" class="container">
 <!-- AEO Answer-First Block -->
 <div style="background:rgba(212,175,55,0.07);border-left:4px solid #D4AF37;border-radius:8px;padding:16px 20px;margin:0 0 24px;">
   <p style="margin:0;color:#e8eaf0;font-size:0.97rem;line-height:1.6;">Tankerfrachtraten stehen auf Allzeithoch – ist das Ende der Story oder mittendrin? Ich analysiere 9 Tankeraktien von TORM bis Frontline mit aktuellen Quartalszahlen. Der VLCC-Spot steht bei rund 150.000 Dollar pro Tag, die Frontline-Break-Even-Linie liegt bei 24.100</p>
@@ -272,13 +271,13 @@ Hinweis: Dieser Beitrag stellt <strong>keine Anlageberatung</strong> dar, sonder
   </div>
   <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;">Marcos wöchentlicher Marktüberblick: Shipping, Mining, Energie, REITs. Jeden Sonntag, kein Spam, abmeldbar.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap;">
-    <input type="email" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
+    <input type="email" aria-label="E-Mail-Adresse" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
       style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
     <button onclick="mbMidSubscribe()" data-cta="newsletter-de-mid"
       style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
   </div>
-  <p id="mb-mid-msg" style="color:#6b7a99;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
-  <p style="color:#6b7a99;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
+  <p id="mb-mid-msg" style="color:#8b98b5;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
+  <p style="color:#8b98b5;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
 </div>
 <script>
 (function(){if(window._mbMidSubDefined)return;window._mbMidSubDefined=true;

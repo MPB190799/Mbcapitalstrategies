@@ -35,7 +35,7 @@
   </script>
 
   <style>body{margin:0;background:#0c0b09;color:#f0f4ff;font-family:system-ui,-apple-system,sans-serif}h1{font-size:clamp(1.4rem,4vw,2.1rem);line-height:1.25;color:#f0f4ff;margin:0 0 .5em}.container{max-width:960px;margin:0 auto;padding:20px 16px}</style>
-  <link rel="preload" as="style" href="/blog/styles.css?v=3" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="/blog/styles.css?v=3"></noscript>
+  <link rel="stylesheet" href="/blog/styles.css?v=3">
   <style>
     :root{ --gold:#d4af37; --gold-soft:#e0bd55; --bg-card:#1d1a15; --text:#f5f6fa; --text-2:#9aa6c0; }
     *{ box-sizing:border-box; } body{ margin:0; font-family:'Outfit',sans-serif; background:#0c0b09; color:var(--text); }
@@ -64,7 +64,7 @@
   <link rel="preload" as="font" type="font/woff2" href="/fonts/gf-QGYvz_MVcBeNP4NJtEtq.woff2" crossorigin>
   <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
-<link rel="stylesheet" href="/assets/css/glass.css?v=3">
+<link rel="stylesheet" href="/assets/css/glass.css?v=4">
 </head>
 <body>
 <header class="nav"><div class="nav-inner">
@@ -89,7 +89,7 @@
   </section>
 </div>
 
-<div class="page">
+<div role="main" class="page">
   <!-- WINNER-BOX (monetization-agent spec 2026-07-09, Tier-A Ad-Density-Gap-Fix) -->
   <div class="winner-box" style="background:linear-gradient(135deg,#171b24,#1d1a15);border:1px solid rgba(212,175,55,.45);border-radius:16px;padding:20px 22px;margin:20px 0 24px;">
     <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:8px;">
@@ -98,7 +98,7 @@
     </div>
     <p style="color:#cfd6e6;margin:0 0 14px;font-size:.95rem;line-height:1.6;">0&nbsp;€ Sparpläne auf Aktien und ETFs, 1&nbsp;€ pro Einzelorder, 3,25&nbsp;% Zinsen auf nicht investiertes Guthaben — für ETF-Sparpläne wie die REIT-ETFs oben mein Broker der Wahl. <a href="/broker-vergleich/" class="inline">Voller Broker-Vergleich →</a></p>
     <a href="https://refnocode.trade.re/792763g7" target="_blank" rel="nofollow sponsored noopener" style="display:inline-block;min-height:44px;line-height:20px;padding:12px 22px;background:#d4af37;color:#0c0b09;border-radius:8px;font-weight:700;text-decoration:none;">Kostenloses Depot bei Trade Republic eröffnen →</a>
-    <p style="color:#6b7a99;font-size:.78rem;margin:10px 0 0;">*Affiliate-Link – Provision ohne Mehrkosten für dich.</p>
+    <p style="color:#8b98b5;font-size:.78rem;margin:10px 0 0;">*Affiliate-Link – Provision ohne Mehrkosten für dich.</p>
   </div>
 <!-- MOBILE-STICKY-CTA (monetization-agent spec 2026-07-10, Playbook §2.2, +20-35% Mobile-CTR) -->
 <div class="mobile-sticky-cta" style="display:none;position:fixed;left:0;right:0;bottom:0;z-index:999;background:#0c0b09;border-top:1px solid rgba(212,175,55,.35);padding:10px 14px;box-shadow:0 -4px 16px rgba(0,0,0,.4);">
@@ -142,7 +142,7 @@
   <div class="cta" style="background:linear-gradient(135deg,#171b24,#1d1a15);border:1px solid rgba(212,175,55,.45);">
     <p style="margin:0 0 12px;">Fazit: Für den ETF-Sparplan auf REIT-ETFs oben nutze ich Trade Republic — 0 € Sparplan-Gebühr.</p>
     <a href="https://refnocode.trade.re/792763g7" target="_blank" rel="nofollow sponsored noopener" style="display:inline-block;min-height:44px;line-height:20px;padding:12px 22px;background:#d4af37;color:#0c0b09;border-radius:8px;font-weight:700;text-decoration:none;">Kostenloses Depot bei Trade Republic eröffnen →</a>
-    <p style="color:#6b7a99;font-size:.78rem;margin:10px 0 0;">*Affiliate-Link – Provision ohne Mehrkosten für dich.</p>
+    <p style="color:#8b98b5;font-size:.78rem;margin:10px 0 0;">*Affiliate-Link – Provision ohne Mehrkosten für dich.</p>
   </div>
 
   <div class="disclaimer">Keine Anlageberatung. Genannte ETFs sind Beispiele, keine Kauf-/Verkaufsempfehlung. Kursrisiken bis Totalverlust. TER/Tranchen ohne Gewähr, Stand Juni 2026 — im aktuellen KID prüfen.</div>
@@ -156,13 +156,13 @@
   </div>
   <p style="color:#c8cfe0;margin:0 0 16px;font-size:0.9rem;line-height:1.6;">Marcos w&ouml;chentlicher Markt&uuml;berblick: Shipping, Mining, Energie, REITs. Jeden Sonntag, kein Spam, abmeldbar.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;" id="mb-mid-form-etfvergleich">
-    <input type="email" autocomplete="email" id="mb-mid-email-etfvergleich" placeholder="deine@email.de" required
+    <input type="email" aria-label="E-Mail-Adresse" autocomplete="email" id="mb-mid-email-etfvergleich" placeholder="deine@email.de" required
       style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.88rem;">
     <button onclick="mbBlogSubscribe('mb-mid-email-etfvergleich','mb-mid-msg-etfvergleich')" data-cta="newsletter-de-etfvergleich"
       style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.88rem;white-space:nowrap;">Anmelden &rarr;</button>
   </div>
-  <p id="mb-mid-msg-etfvergleich" style="color:#6b7a99;font-size:0.75rem;margin:4px 0 0;display:none;"></p>
-  <p style="color:#6b7a99;font-size:0.72rem;margin:8px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO. Double-Opt-In.</p>
+  <p id="mb-mid-msg-etfvergleich" style="color:#8b98b5;font-size:0.75rem;margin:4px 0 0;display:none;"></p>
+  <p style="color:#8b98b5;font-size:0.72rem;margin:8px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO. Double-Opt-In.</p>
 </div>
 <script>
 (function(){

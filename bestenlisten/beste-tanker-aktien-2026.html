@@ -31,8 +31,7 @@
 
   <!-- Critical inline CSS for LCP text render (Batch 137) -->
 <style>body{margin:0;background:#0c0b09;color:#f0f4ff;font-family:system-ui,-apple-system,sans-serif}h1{font-size:clamp(1.5rem,4vw,2.2rem);line-height:1.25;color:#f0f4ff;margin:0 0 .5em}section.container,main.container,.container{max-width:960px;margin:0 auto;padding:20px 16px}</style>
-<link rel="preload" as="style" href="/blog/styles.css?v=3" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="/blog/styles.css?v=3"></noscript>
+<link rel="stylesheet" href="/blog/styles.css?v=3">
 
   <!-- AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7097302643579933" crossorigin="anonymous"></script>
@@ -228,7 +227,7 @@
   <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
 <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}</style>
-<style data-inline-von="/assets/css/glass.css?v=3">/* ============================================================
+<style data-inline-von="/assets/css/glass.css?v=4">/* ============================================================
    MB CAPITAL STRATEGIES — GLASS DESIGN SYSTEM v2 (Dezember 2026)
    Palette + Typografie der Startseite (warmes Schwarz, Elfenbein, Cormorant),
    übernommen aus der früheren Glow-Artikel-Schicht — damit Startseite, Artikel
@@ -747,7 +746,7 @@ html body .mb-sources a:hover { color: var(--gold-strong) !important; }</style>
 </header>
 
 <!-- ================= CONTENT ================= -->
-<section class="container">
+<section role="main" class="container">
 
   <h1>Tankeraktien 2026: Die Top 5 Dividendenzahler im Vergleich</h1>
 <p class="article-date" style="color:#7a8499;font-size:0.82rem;margin:4px 0 16px;">📅 Text aktualisiert: 22. Dezember 2026 &middot; Kurse: Datum unter der Tabelle &middot; Von Marco Bozem &middot; Keine Anlageberatung</p>
@@ -983,13 +982,13 @@ html body .mb-sources a:hover { color: var(--gold-strong) !important; }</style>
   </div>
   <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;"><strong>5 Minuten Lektüre, die dir die Börsenwoche erklärt</strong> — Marktüberblick, Sektor-Rotation und Marcos drei Thesen für die kommende Woche. Jeden Sonntagmorgen, kostenlos, abmeldbar.</p>
   <div style="display:flex;gap:8px;flex-wrap:wrap;">
-    <input type="email" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
+    <input type="email" aria-label="E-Mail-Adresse" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
       style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
     <button onclick="mbMidSubscribe()" data-cta="newsletter-de-mid"
       style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
   </div>
-  <p id="mb-mid-msg" style="color:#6b7a99;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
-  <p style="color:#6b7a99;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
+  <p id="mb-mid-msg" style="color:#8b98b5;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
+  <p style="color:#8b98b5;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
 </div>
 <script>
 (function(){if(window._mbMidSubDefined)return;window._mbMidSubDefined=true;
@@ -1032,7 +1031,7 @@ window.mbMidSubscribe=function(){
   <div class="card">
     <h2>🎬 Komplette Shipping-Playlist</h2>
     <div class="video-wrapper">
-      <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLb7T0VuyV9dfbHOGcaDz_5SIMqq4XWFRY" allowfullscreen></iframe>
+      <iframe title="YouTube-Playlist: Komplette Shipping-Playlist" loading="lazy" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLb7T0VuyV9dfbHOGcaDz_5SIMqq4XWFRY" allowfullscreen></iframe>
     </div>
   </div>
 
@@ -1186,7 +1185,7 @@ window.mbMidSubscribe=function(){
     <p style="color:#9aa6c0;font-size:0.87rem;margin:0 0 20px;font-family:Outfit,sans-serif;">Jeden Sonntag: Wochenrückblick &amp; Markt-Einschätzung — Shipping, Mining, Energie &amp; Pipelines. Direkt aus dem Depot.</p>
     <form method="POST" action="https://cf86455c.sibforms.com/serve/MUIFAIb7f1lflE6kIGEoW0CiaYhm0zlsprpmM3MqGWH_2nB3baUSs94gRBMRJtSDWa2f5R7FWeWWGtjW73wi79soTyWbW6shpsnUEspoIRZhpOpvJloSA_tAm6_i29D4OWhZZxZMaJo3iTmz9GS64hxZDTGXUWp9QF3qgNdjCQDL3Y83JYdFsiB1gEUjMOA8bRE6IIa9I8vwGCpYAw==" data-type="subscription" style="margin:0;">
       <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:12px;">
-        <input type="email" autocomplete="email" name="EMAIL" placeholder="deine@email.de" required
+        <input type="email" aria-label="E-Mail-Adresse" autocomplete="email" name="EMAIL" placeholder="deine@email.de" required
           style="flex:1;min-width:200px;max-width:270px;padding:11px 15px;border-radius:6px;
                  border:1px solid rgba(212,175,55,0.35);background:#151310;color:#f5f6fa;
                  font-size:0.88rem;font-family:Outfit,sans-serif;outline:none;">
