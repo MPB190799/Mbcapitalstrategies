@@ -25,7 +25,6 @@
   ],
   "compliance": {
     "r23_earnings_gating": "pass - kein Q-Report-Detail, nur Dividenden-Headline",
-    "captrader_blackout": "pass - kein CapTrader erwaehnt",
     "disclaimer_present": "pass",
     "kwg32_disclaimer": "pass"
   },

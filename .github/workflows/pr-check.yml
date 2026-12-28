@@ -37,7 +37,7 @@ jobs:
         id: changed
         run: |
           git fetch -q origin "${{ github.base_ref }}"
-          files=$(git diff --name-only --diff-filter=ACMR \
+          files=$(git -c core.quotepath=off diff --name-only --diff-filter=ACMR \
                   "origin/${{ github.base_ref }}...HEAD" -- '*.html' '*.htm' | tr '\n' ' ')
           echo "files=$files" >> "$GITHUB_OUTPUT"
           echo "Geändert: ${files:-（keine HTML-Änderung)}"

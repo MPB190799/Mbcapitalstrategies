@@ -1,4 +1,4 @@
-{"checker":"distribution-agent-selfcheck","score":13,"max_score":14,"factcheck":"pass","voice_check":"pass","compliance":"pass","r19_no_external_links_in_post_text":"n/a_blog_ok","r5_portfolio_taboo":"n_a_public_depot_allowed","r13_captrader_blackout":"clean","sources_verified":[
+{"checker":"distribution-agent-selfcheck","score":13,"max_score":14,"factcheck":"pass","voice_check":"pass","compliance":"pass","r19_no_external_links_in_post_text":"n/a_blog_ok","r5_portfolio_taboo":"n_a_public_depot_allowed","sources_verified":[
 {"claim":"Fed-Zinserhöhung auf 3,75-4,00%, einstimmig (12:0)","source_1":"federalreserve.gov FOMC Statement Sep 16, 2026","source_2":"Bloomberg Fed Rate Decision Sep 16"},
 {"claim":"August CPI 3,4% YoY, Kern 2,4%","source_1":"BLS Consumer Price Index Release Sep 11, 2026","source_2":"Reuters CPI Coverage Sep 11"},
 {"claim":"Benzin +3,9% monatlich, +27% jährlich","source_1":"BLS CPI Detail Table Sep 11, 2026","source_2":"FRED Gasoline Price Index"},

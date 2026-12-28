@@ -27,7 +27,6 @@
   ],
   "compliance": {
     "r23_earnings_gating": "pass - keine Q1-Report-Zahlen (EPS/Netto/EBITDA/Fair-Value-Range) uebernommen, nur Flottendaten + qualitative Trailing-Yield-Prozentzahl + Praemie-These",
-    "captrader_blackout": "pass - kein CapTrader erwaehnt, nur TR+Scalable",
     "depot_membership_verified": "pass - HAUTO und Diana Shipping gegen held-positions.json SSOT geprueft (42 St./570EUR bzw. 267 St./484EUR)",
     "no_speculation_dsx_gnk_outcome": "pass - nur 'Ausgang steht noch aus' kommuniziert, kein Ergebnis behauptet",
     "disclaimer_present": "pass",
