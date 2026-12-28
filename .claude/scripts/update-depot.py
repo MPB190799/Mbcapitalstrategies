@@ -3,7 +3,7 @@
 
 Wird wöchentlich von einer geplanten Claude-Sitzung ausgeführt, die über den
 Parqet-Connector die Bestände abruft (parqet_query_portfolio, view="holdings",
-alle drei MB-Depots, OHNE assetType-Filter, limit 500) und das JSON speichert.
+nur MB Scalable und MB TR, OHNE assetType-Filter, limit 500) und das JSON speichert.
 
 Gepflegt werden nur markierte Stellen:
     <tr data-depot="ISIN[,ISIN]" data-yahoo="TICKER"> …
@@ -21,7 +21,7 @@ Sicherungen: Position nicht mehr im Depot, Yahoo-Fehler, YOC > 60 % oder
 Gewinn > 1000 % → Zelle bleibt unverändert, Warnung im Log.
 
 Nutzung im DE-Repo-Root:
-    python3 .claude/scripts/update-depot.py parqet.json --en ../mbcapitalstrategiesgloabal.com- [--dry-run]
+    python3 .claude/scripts/update-depot.py parqet.json [--dry-run]
 """
 import argparse
 import collections
@@ -37,7 +37,6 @@ DE_PAGES = {
     "bestenlisten/mining-aktien.html": "de",
     "bestenlisten/beste-tanker-aktien-2026.html": "de",
 }
-EN_PAGES = {"pages/mining-stocks.html": "en"}
 UA = {"User-Agent": "Mozilla/5.0 (compatible; mbcs-depot/1.0)"}
 SUB = {"GBp": ("GBP", 100), "ZAc": ("ZAR", 100), "ILA": ("ILS", 100)}
 EN_MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
@@ -98,6 +97,9 @@ def load_holdings(path):
     data = json.load(open(path, encoding="utf-8"))
     if data.get("truncated"):
         sys.exit("Parqet-Export ist abgeschnitten (truncated) – mit höherem limit erneut abrufen.")
+    # Öffentlich gezeigt werden nur zwei Depots (Trade Republic + Scalable, Marco 28.12.2026)
+    if len(data.get("portfolioIds", [])) != 2:
+        sys.exit("Bitte nur MB Scalable und MB TR abrufen (genau zwei Depots).")
     agg = collections.defaultdict(lambda: {"shares": 0.0, "value": 0.0, "cost": 0.0, "name": ""})
     total = 0.0
     for h in data["holdings"]:
@@ -194,7 +196,6 @@ def update_page(path, lang, agg, total, largest, today, dry):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("parqet_json")
-    ap.add_argument("--en", help="Pfad zum EN-Repo (mbcapitalstrategiesgloabal.com-)")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
     agg, total = load_holdings(a.parqet_json)
@@ -207,9 +208,6 @@ def main():
     today = dt.date.today()
     for p, lang in DE_PAGES.items():
         update_page(p, lang, agg, total, largest, today, a.dry_run)
-    if a.en:
-        for p, lang in EN_PAGES.items():
-            update_page(f"{a.en.rstrip('/')}/{p}", lang, agg, total, largest, today, a.dry_run)
     if warnings:
         print(f"\n{len(warnings)} Warnung(en):\n- " + "\n- ".join(warnings))
 
