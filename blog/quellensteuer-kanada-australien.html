@@ -1,555 +1,159 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <!-- LCP-Fix: Kritische Fonts preloaden -->
-<meta charset="UTF-8">
-  
-<!-- LCP-Fix 2026-06-12: pagead2 preconnect removed (was triggering CMP early, blocking FCP). dns-prefetch below is sufficient. -->
-
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quellensteuer Kanada &amp; Australien: Was bleibt übrig?</title>
+  <meta name="description" content="Kanada zieht 25 % ab, mit Nachweis 15 %. Australien nimmt auf voll versteuerte Dividenden nichts. Mit Rechenbeispiel und Weg zur Erstattung.">
+  <meta name="author" content="Marco Bozem">
+  <link rel="canonical" href="https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html">
+  <link rel="alternate" hreflang="de" href="https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html">
+  <link rel="alternate" hreflang="en" href="https://mbcapitalstrategiesglobal.com/blog/withholding-tax-canada-australia.html">
+  <link rel="alternate" hreflang="x-default" href="https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html">
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0c0b09">
-  <link rel="canonical" href="https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html">
-    <link rel="alternate" hreflang="de" href="https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html">
-    <link rel="alternate" hreflang="en" href="https://mbcapitalstrategiesglobal.com/blog/withholding-tax-canada-australia.html">
-    <link rel="alternate" hreflang="x-default" href="https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html">
-
-  <!-- AB-Test Batch285: Champion(prior)="Quellensteuer Kanada 15% + Australien 30%: Geld zurueckholen" | Challenger below | Start: 2026-07-05 -->
-  <!-- A/B Title Variant B (seo-agent 29.08.2026): "Australien Quellensteuer Dividenden: 30% zurueckholen + Franking Credits Guide" — GSC: 'quellensteuer australien dividenden' hat 1 Klick, Position 9.8; 'australische aktien quellensteuer' pos 13.5 -->
-  <!-- seo-agent 2026-09-14: Title/Meta CTR-Fix | Hypothese: 'Quellensteuer zurückholen' als Hauptkeyword vorne → bessere Absprungrate bei Pos 10.3; Baseline CTR=1,71% (761 Impr/28d); Messfenster 14d bis 2026-09-28 -->
-  <!-- SEO-Edit 2026-10-03: Hypothesis=CTR von 0.33%→≥2.4% fuer 'quellensteuer kanada/australien' (Pos 10.3, 599 Impr/28d). Title mit Frage-Format + konkretes Geld-Promise → höhere Klickneigung bei Finanzthemen. Meta mit % und Dollar-Betrag als Hook. Baseline: CTR=0.33%, 599 Impr/28d, Pos 10.3. Messfenster 14d bis 2026-10-17 -->
-<!-- SEO-Edit 2026-10-27: Hypothesis=CTR von 0.70%→≥2.5% fuer 'quellensteuer australien' (96 Impr, Pos 11.3) + 'quellensteuer kanada' (62 Impr, Pos 19.6). Title mit Prozentzahlen als Hook → höhere Klickneigung bei Finanz-Themen. Meta mit konkreten Schritten + Dollar-Betrag. Baseline: CTR=0.70%, 854 Impr/28d, Pos 8.8. Messfenster 14d bis 2026-11-10 -->
-<!-- SEO-Edit 2026-11-11: Hypothesis=CTR von 0.59%→≥1.8% fuer 'quellensteuer kanada/australien' (Pos 8.7, 844 Impr/28d). Title kürzer + direkter: 'Quellensteuer zurückholen' als Hauptaktion ohne Füllwort 'Schritt-für-Schritt'. Meta mit konkretem Euro-Ersparnis-Betrag pro Jahr als Hook. Baseline: CTR=0.59%, 844 Impr/28d, Pos 8.7. Messfenster 14d bis 2026-11-25 -->
-<!-- SEO-Edit 2026-10-29: Hypothesis=CTR von 0.59%→≥2.0% fuer 'quellensteuer australien' (95 Impr, Pos 11.2) + 'quellensteuer kanada' (53 Impr, Pos 20.2). Title mit direktem Nutzen-Promise + Länder-Nennung → höhere Klickneigung bei Steuer-Themen. Meta mit konkreten % und Schritt-für-Schritt-Hook. Baseline: CTR=0.59%, 844 Impr/28d, Pos 8.7. Messfenster 14d bis 2026-11-12 -->
-<title>Quellensteuer Kanada &amp; Australien: zurückholen (2026)</title>
-  <meta name="description" content="Kanada behält mit Abkommen 15 % ein, Australien auf voll versteuerte (franked) Dividenden 0 %. Was deutschen Anlegern bleibt und wann sich Formulare lohnen." />
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="Quellensteuer auf Dividenden — Kanada &amp; Australien zurückholen">
-  <meta property="og:description" content="Quellensteuer auf Dividenden zurückholen: Kanada DBA-Formular, Australien Franking Credits. Konkrete Schritte + Beispiele für deutsche Anleger." />
+  <meta property="og:title" content="Quellensteuer Kanada &amp; Australien: Was bleibt übrig?">
+  <meta property="og:description" content="Kanada zieht 25 % ab, mit Nachweis 15 %. Australien nimmt auf voll versteuerte Dividenden nichts. Mit Rechenbeispiel und Weg zur Erstattung.">
   <meta property="og:image" content="https://mbcapitalstrategies.com/assets/og-dividenden.jpg">
-  <meta property="og:image:alt" content="Quellensteuer Kanada & Australien: Leitfaden 2026">
+  <meta property="og:url" content="https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html">
   <meta property="og:type" content="article">
   <meta property="og:locale" content="de_DE">
   <meta property="og:site_name" content="MB Capital Strategies">
-  <meta property="og:url" content="https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Quellensteuer 2026: Geld aus Kanada & Australien zurückholen">
-  <meta name="twitter:description" content="Quellensteuer 2026 zurückfordern: Kanada-DBA Formular, Australien Franking Credits — konkreter Guide mit Beispielen für deutsche Dividenden-Anleger.">
+  <meta name="twitter:title" content="Quellensteuer Kanada &amp; Australien: Was bleibt übrig?">
+  <meta name="twitter:description" content="Kanada zieht 25 % ab, mit Nachweis 15 %. Australien nimmt auf voll versteuerte Dividenden nichts. Mit Rechenbeispiel und Weg zur Erstattung.">
   <meta name="twitter:image" content="https://mbcapitalstrategies.com/assets/og-dividenden.jpg">
-  <meta name="twitter:creator" content="@MBCapitalStrat">
-  <meta name="twitter:image:alt" content="Quellensteuer Kanada & Australien: Praxisleitfaden für Dividendeninvestoren">
-  <meta name="author" content="Marco Bozem">
-
-  <!-- Article Schema -->
-  <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Quellensteuer 2026: Kanada 15% & Australien 30%", "description": "Quellensteuer Kanada 15% & Australien 30% zur\u00fcckfordern: DBA-Formulare, Franking Credits & Schritt-f\u00fcr-Schritt-Anleitung f\u00fcr DE-Anleger.", "image": "https://mbcapitalstrategies.com/assets/og-dividenden.jpg", "author": {"@type": "Person", "@id": "https://mbcapitalstrategies.com/ueber-marco-bozem/#person", "name": "Marco Bozem", "url": "https://mbcapitalstrategies.com/ueber-marco-bozem/", "sameAs": ["https://www.wikidata.org/wiki/Q138571853", "https://www.youtube.com/@MBCapitalStrategies", "https://www.linkedin.com/in/marco-bozem-182173295", "https://www.linkedin.com/company/mb-capital-strategies/", "https://medium.com/@mbcapitalstrategies", "https://www.reddit.com/r/MBCapitalStrategies/", "https://open.spotify.com/show/2j9OzcSCsghPvyV7hegLHI", "https://www.xing.com/profile/Marco_Bozem", "https://de.investing.com/members/contributors/268748043/opinion", "https://odysee.com/@mbcapitalstrategies:5", "https://podcasts.apple.com/de/podcast/der-finanzfeuer-talk/id1866542893", "https://www.youtube.com/@MBCapitalStrategiesGlobal", "https://www.youtube.com/@mbcapitalstrategies"]}, "publisher": {"@type": "Organization", "@id": "https://mbcapitalstrategies.com/#organization", "name": "MB Capital Strategies", "logo": {"@type": "ImageObject", "url": "https://mbcapitalstrategies.com/Logo.webp"}, "sameAs": ["https://www.wikidata.org/wiki/Q138571853", "https://www.youtube.com/@MBCapitalStrategies", "https://www.linkedin.com/in/marco-bozem-182173295", "https://www.linkedin.com/company/mb-capital-strategies/", "https://medium.com/@mbcapitalstrategies", "https://www.reddit.com/r/MBCapitalStrategies/", "https://open.spotify.com/show/2j9OzcSCsghPvyV7hegLHI", "https://www.xing.com/profile/Marco_Bozem", "https://de.investing.com/members/contributors/268748043/opinion", "https://odysee.com/@mbcapitalstrategies:5", "https://podcasts.apple.com/de/podcast/der-finanzfeuer-talk/id1866542893", "https://www.youtube.com/@MBCapitalStrategiesGlobal", "https://www.youtube.com/@mbcapitalstrategies", "https://mbcapitalstrategiesglobal.com/"]}, "datePublished": "2026-01-15", "dateModified": "2026-06-20", "url": "https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html", "inLanguage": "de", "articleSection": "Steuer & Dividenden", "mainEntityOfPage": "https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html"}
+<style>
+:root{--gold:#d4af37;--bg:#0c0b09;--bg-soft:#151310;--text:#f0f1f5;--text-muted:#9aa0b8;--radius:16px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Outfit',system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin:0 0 18px;line-height:1.1;letter-spacing:-0.02em}
+.nav,header.header{position:sticky;top:0;z-index:100;background:rgba(12,11,9,0.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(212,175,55,0.1)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:60px}
+.nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.nav-brand span{color:var(--gold);font-weight:700;font-size:.9rem;letter-spacing:.02em;white-space:nowrap}
+.nav-hamburger{display:none;flex-direction:column;gap:4px;background:none;border:none;cursor:pointer;padding:4px}
+.nav-hamburger span{display:block;width:20px;height:2px;background:var(--gold);border-radius:2px}
+.container,.page-wrapper{max-width:1000px;margin:0 auto;padding:0 24px 80px}
+.breadcrumbs{max-width:940px;margin:16px auto 0;padding:0 20px;font-size:.82em;color:var(--text-muted)}
+.breadcrumbs a{color:var(--text-muted);text-decoration:none}
+.nav-mobile{display:none}@media(max-width:768px){.nav-links{display:none}.nav-hamburger{display:flex}h1{font-size:1.6rem}.nav-mobile.open{display:flex;flex-direction:column;background:rgba(12,11,9,.97);padding:16px 20px;gap:10px}.nav-mobile a{color:#cfd6e6;text-decoration:none;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.05);display:block}.nav-mobile .mob-label{color:#d4af37;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:10px 0 4px}}
+</style>
+<link rel="stylesheet" href="/blog/styles.min.css?v=5">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "Quellensteuer in Kanada und Australien: So viel bleibt übrig",
+ "description": "Kanada zieht 25 % ab, mit Nachweis 15 %. Australien nimmt auf voll versteuerte Dividenden nichts. Mit Rechenbeispiel und Weg zur Erstattung.",
+ "url": "https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html",
+ "mainEntityOfPage": "https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html",
+ "inLanguage": "de",
+ "author": {
+  "@type": "Person",
+  "@id": "https://mbcapitalstrategies.com/ueber-marco-bozem/#person",
+  "name": "Marco Bozem",
+  "url": "https://mbcapitalstrategies.com/ueber-marco-bozem/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "@id": "https://mbcapitalstrategies.com/#organization",
+  "name": "MB Capital Strategies",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://mbcapitalstrategies.com/Logo.webp"
+  }
+ },
+ "datePublished": "2026-01-15",
+ "dateModified": "2026-12-28",
+ "image": "https://mbcapitalstrategies.com/assets/og-dividenden.jpg"
+}
 </script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Startseite",
-      "item": "https://mbcapitalstrategies.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Blog",
-      "item": "https://mbcapitalstrategies.com/blog/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Quellensteuer Kanada & Australien 2026",
-      "item": "https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html"
-    }
-  ]
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Startseite",
+   "item": "https://mbcapitalstrategies.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Dividendenstrategie",
+   "item": "https://mbcapitalstrategies.com/dividendenstrategie/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Kanada und Australien",
+   "item": "https://mbcapitalstrategies.com/blog/quellensteuer-kanada-australien.html"
+  }
+ ]
 }
 </script>
-
-<!-- Google tag (gtag.js) -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Wie hoch ist die Quellensteuer in Kanada?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "25 %, mit dem Steuerabkommen 15 % für deutsche Privatanleger. Diese 15 % rechnet Deutschland an."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Behält Australien Steuer auf Dividenden ein?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Auf voll versteuerte („fully franked“) Dividenden nicht. Auf unversteuerte Teile sind es 30 %, mit dem Abkommen 15 %."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Kann ich Franking Credits nutzen?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Nein. Die Gutschrift gilt nur für Steuerpflichtige in Australien."
+   }
+  }
+ ]
+}
+</script>
 <script>window.mbLoadGA=window.mbLoadGA||function(){if(document.querySelector('script[src*="googletagmanager.com/gtag/js"]'))return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-J1NWEPPKNE";document.head.appendChild(s);};/* DSGVO 03.12.2026: Google Analytics erst nach Einwilligung laden */try{if(localStorage.getItem("mbcs_consent_v1")==="granted")window.mbLoadGA();}catch(e){}</script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   var mbcsExistingConsent = (function(){ try { return localStorage.getItem('mbcs_consent_v1'); } catch(e) { return null; } })();
-  gtag('consent', 'default', {'ad_storage': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'), 'analytics_storage': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'), 'ad_user_data': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'), 'ad_personalization': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'), 'wait_for_update': 500});
+    gtag('consent', 'default', {
+    'ad_storage': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'),
+    'analytics_storage': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'),
+    'ad_user_data': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied'),
+    'ad_personalization': (mbcsExistingConsent === 'granted' ? 'granted' : 'denied')
+  });
   gtag('config', 'G-J1NWEPPKNE');document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[rel~="sponsored"]'):null;if(!a)return;try{gtag('event','affiliate_click',{link_host:a.hostname,link_url:a.href.slice(0,200),page_path:location.pathname});}catch(_){}},true);
 </script>
   <link rel="preload" as="font" type="font/woff2" href="/fonts/gf-QGYvz_MVcBeNP4NJtEtq.woff2" crossorigin>
   <link rel="preload" href="/fonts/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="/fonts/fonts.css"></noscript>
-  <link rel="stylesheet" href="/blog/styles.min.css?v=5">
 <!-- CLS-Ad-Reservation-Sweep 2026-07-10 web-design-agent: inline min-height fallback -- nav.js injects the same rule but only after defer-script execution, which reflows already-laid-out ins.adsbygoogle elements (late shift). Inline <style> in <head> guarantees the reserved space exists at first paint, zero visual change for filled slots. -->
 <style>ins.adsbygoogle:empty{min-height:250px;display:block}@media(max-width:480px){ins.adsbygoogle:empty{min-height:280px}}[id^="google_anchor"],.gad-anchor-container{display:none!important}ins.adsbygoogle[data-anchor-shown="true"]{display:none!important}</style>
-<style data-inline-von="/assets/css/glass.css?v=4">/* ============================================================
-   MB CAPITAL STRATEGIES — GLASS DESIGN SYSTEM v2 (Dezember 2026)
-   Palette + Typografie der Startseite (warmes Schwarz, Elfenbein, Cormorant),
-   übernommen aus der früheren Glow-Artikel-Schicht — damit Startseite, Artikel
-   und alle übrigen Seiten eine Familie bilden.
-   ------------------------------------------------------------
-   Einheitliche Design-Schicht für ALLE Unterseiten (nicht index.html).
-   Wird als LETZTES Stylesheet vor </head> geladen und vereinheitlicht:
-     1. Design-Tokens (überschreibt abweichende Seiten-Tokens)
-     2. Typografie (Outfit + DM Serif Display für H1)
-     3. Glas-Oberflächen (Karten, Boxen, Tabellen, Formulare, Nav, Footer)
-     4. Responsive Schutz (Handy / Tablet / Desktop)
-     5. Barrierefreiheit (reduzierte Transparenz/Bewegung, Fokus, Fallbacks)
-   Selektoren beginnen mit "html body", damit sie lokale Ein-Klassen-Regeln
-   aus Inline-<style>-Blöcken schlagen, ohne überall !important zu brauchen.
-   ============================================================ */
-
-/* ---------- 1. TOKENS ---------- */
-html:root {
-  --gold: #d4af37;
-  --gold-strong: #e6c35c;
-  --gold-light: #e6c35c;
-  --gold-soft: rgba(212,175,55,0.16);
-  --gold-dim: rgba(212,175,55,0.12);
-  --gold-border: rgba(212,175,55,0.24);
-
-  --bg: #0c0b09;
-  --bg-soft: #151310;
-  --bg-card: rgba(29,26,21,0.62);
-  --dark: #0c0b09;
-  --dark-2: #151310;
-  --dark-3: #1d1a15;
-  --dark-4: #26221b;
-
-  --text: #f1ecdf;
-  --text-2: #d9d3c5;
-  --text-soft: #d9d3c5;
-  --text-muted: #a39885;
-  --text-dim: #8f8574;
-  --muted: #a39885;
-  --border: rgba(212,175,55,0.14);
-
-  --green: #3fb87a;
-  --red: #ff6b6b;
-
-  /* Glas */
-  --glass-bg: rgba(29,26,21,0.58);
-  --glass-bg-strong: rgba(21,19,16,0.84);
-  --glass-sheen: linear-gradient(145deg, rgba(255,240,210,0.055) 0%, rgba(255,240,210,0.012) 45%, rgba(212,175,55,0.04) 100%);
-  --glass-border: rgba(212,175,55,0.16);
-  --glass-border-gold: rgba(212,175,55,0.26);
-  --glass-blur: 14px;
-  --glass-shadow: inset 0 1px 0 rgba(255,255,255,0.06), 0 10px 32px rgba(0,0,0,0.38);
-  --glass-shadow-hover: inset 0 1px 0 rgba(255,255,255,0.08), 0 16px 44px rgba(0,0,0,0.5), 0 0 0 1px rgba(212,175,55,0.22);
-
-  --radius: 16px;
-  --radius-sm: 10px;
-  --transition: 0.28s cubic-bezier(0.4,0,0.2,1);
-  --shadow-card: var(--glass-shadow);
-  --shadow-hover: var(--glass-shadow-hover);
-  --shadow-gold: 0 0 30px rgba(212,175,55,0.15);
-
-  --font-sans: 'Outfit', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display: 'Cormorant Garamond', 'Iowan Old Style', Georgia, serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
-
-  color-scheme: dark;
-}
-
-/* ---------- 2. BASIS & HINTERGRUND ---------- */
-html body {
-  background-color: var(--bg);
-  background-image:
-    radial-gradient(ellipse 70% 45% at 50% -8%, rgba(212,175,55,0.10) 0%, transparent 65%),
-    radial-gradient(ellipse 50% 40% at 100% 35%, rgba(150,110,50,0.07) 0%, transparent 70%),
-    radial-gradient(ellipse 45% 35% at 0% 80%, rgba(212,175,55,0.05) 0%, transparent 70%);
-  background-attachment: fixed;
-  color: var(--text);
-  font-family: var(--font-sans);
-  line-height: 1.7;
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  overflow-wrap: break-word;
-}
-html body ::selection { background: rgba(212,175,55,0.35); color: #fff; }
-
-/* ---------- 3. TYPOGRAFIE ---------- */
-/* H1 + H2: Elfenbein-Serif wie auf der Startseite, Gold nur als Akzent.
-   text-fill-color zurücksetzen: alte Vorlagen nutzen Gold-Verlaufstext, der Emojis unsichtbar macht. */
-html body h1, html body h2 {
-  font-family: var(--font-display) !important;
-  font-weight: 600 !important;
-  color: var(--text) !important;
-  -webkit-text-fill-color: currentColor !important;
-  background-image: none;
-  text-wrap: balance;
-}
-html body h1 { letter-spacing: -0.012em; line-height: 1.08; }
-html body h2 { letter-spacing: -0.005em; line-height: 1.18; }
-html body h3, html body h4 {
-  font-family: var(--font-sans);
-  text-wrap: balance;
-}
-html body h3 { font-weight: 600; line-height: 1.3; color: var(--gold-strong); }
-html body p, html body li { text-wrap: pretty; }
-html body code, html body pre, html body kbd { font-family: var(--font-mono); }
-html body strong, html body b { color: var(--text); }
-
-/* Links im Fließtext: dezent unterstrichen, gut erkennbar */
-html body .article-body p a,
-html body .article-body li a,
-html body article p a,
-html body main p a {
-  text-decoration: underline;
-  text-decoration-color: rgba(212,175,55,0.45);
-  text-underline-offset: 3px;
-}
-html body .article-body p a:hover,
-html body article p a:hover,
-html body main p a:hover { text-decoration-color: var(--gold); opacity: 1; }
-
-/* ---------- 4. GLAS-OBERFLÄCHEN ---------- */
-html body :is(
-  .card, .post, .metric-card, .faq-item, .author-box, .related-articles,
-  .cta-box, .calc-card, .invest-card, .partner-card, .rechner-guide,
-  .sources-box, .news-box, .aeo-block, .tool-link, .hub-link, .term,
-  .avd-card, .disclaimer, .mb-newsletter-cta, .legal-callout, .result-card,
-  .stat-card, .kpi-card, .feature-card, .tool-card, .glass, .panel
-) {
-  background-color: var(--glass-bg);
-  background-image: var(--glass-sheen);
-  border: 1px solid var(--glass-border);
-  border-radius: var(--radius);
-  box-shadow: var(--glass-shadow);
-  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
-}
-
-/* Interaktive Karten: sanftes Anheben */
-@media (hover: hover) {
-  html body :is(.card, .post, .tool-link, .hub-link, .invest-card, .tool-card, .feature-card):hover {
-    transform: translateY(-4px);
-    border-color: var(--glass-border-gold);
-    box-shadow: var(--glass-shadow-hover);
-  }
-}
-
-/* Gold-Akzent oben für Call-to-Action */
-html body .cta-box { border-top: 2px solid var(--gold); }
-
-/* Callouts: Glas + farbige Kante (Bedeutung bleibt erhalten) */
-html body :is(.info-box, .risk-box, .success-box, .key-takeaway, .highlight-box, .warning-box, .tip-box) {
-  background-color: var(--glass-bg);
-  background-image: var(--glass-sheen);
-  border: 1px solid var(--glass-border);
-  border-left: 4px solid var(--gold);
-  border-radius: var(--radius-sm);
-  box-shadow: var(--glass-shadow);
-}
-html body .risk-box, html body .warning-box { border-left-color: var(--red); }
-/* Werbe-/Affiliate-Hinweise: einheitlich dunkel (überschreibt helle Inline-Farben) */
-html body :is(.affiliate-disclosure, .ad-disclosure) {
-  background: rgba(212,175,55,0.08) !important;
-  border: 1px solid var(--glass-border-gold) !important;
-  border-left: 4px solid var(--gold) !important;
-  border-radius: var(--radius-sm);
-  color: var(--text-soft) !important;
-}
-/* Ältere Artikel ohne .article-body: lesbare Zeilenlänge */
-html body article.blog-post { max-width: 900px; margin-left: auto; margin-right: auto; padding-left: 20px; padding-right: 20px; }
-html body .success-box { border-left-color: var(--green); }
-
-/* Echte Unschärfe nur ab Tablet (Handy-Performance) */
-@media (min-width: 700px) {
-  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-    html body :is(.cta-box, .calc-card, .avd-card, .author-box, .rechner-guide, .info-box, .risk-box, .key-takeaway, .metric-card, .card, .post) {
-      -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(140%);
-      backdrop-filter: blur(var(--glass-blur)) saturate(140%);
-    }
-  }
-}
-
-/* Kennzahlen */
-html body .metric-value { color: var(--gold-strong); font-variant-numeric: tabular-nums; }
-html body .metric-label { color: var(--text-muted); }
-
-/* ---------- 5. TABELLEN ---------- */
-html body .table-wrapper, html body .table-wrap, html body .table-scroll {
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  border-radius: var(--radius-sm);
-  border: 1px solid var(--glass-border);
-  background: var(--glass-bg);
-  max-width: 100%;
-}
-html body table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
-html body :is(.article-body, article, main, .container, .page-wrapper) table th {
-  background: rgba(212,175,55,0.10);
-  color: var(--gold);
-  font-weight: 700;
-}
-html body :is(.article-body, article, main, .container, .page-wrapper) table td,
-html body :is(.article-body, article, main, .container, .page-wrapper) table th {
-  border-color: rgba(255,255,255,0.07);
-}
-html body :is(.article-body, article, main, .container, .page-wrapper) table tbody tr:nth-child(even) td {
-  background: rgba(255,255,255,0.018);
-}
-
-/* ---------- 6. BUTTONS ---------- */
-html body :is(.btn, .button, .cta-btn, a.cta, .btn-primary) {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 11px 24px;
-  border-radius: 999px;
-  background: linear-gradient(135deg, #e6c35c 0%, #d4af37 55%, #b8932a 100%);
-  color: #0b0b0d !important;
-  font-weight: 700;
-  text-decoration: none !important;
-  border: 1px solid rgba(255,255,255,0.18);
-  box-shadow: 0 6px 20px rgba(212,175,55,0.22), inset 0 1px 0 rgba(255,255,255,0.35);
-  transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
-}
-html body :is(.btn, .button, .cta-btn, a.cta, .btn-primary):hover {
-  transform: translateY(-2px);
-  filter: brightness(1.06);
-  box-shadow: 0 10px 28px rgba(212,175,55,0.32), inset 0 1px 0 rgba(255,255,255,0.4);
-  opacity: 1;
-}
-html body :is(.btn-secondary, .btn-outline) {
-  background: rgba(255,255,255,0.03);
-  color: var(--gold) !important;
-  border: 1px solid var(--glass-border-gold);
-  box-shadow: none;
-}
-
-/* ---------- 7. FORMULARE ---------- */
-html body :is(input[type=text], input[type=number], input[type=email], input[type=search], input[type=tel], input[type=url], input:not([type]), select, textarea) {
-  background-color: rgba(12,11,9,0.72);
-  color: var(--text);
-  border: 1px solid var(--glass-border-gold);
-  border-radius: var(--radius-sm);
-  font-family: inherit;
-  font-size: max(16px, 1em); /* verhindert iOS-Zoom beim Fokus */
-  min-height: 44px;
-}
-html body :is(input, select, textarea):focus-visible {
-  outline: 2px solid var(--gold);
-  outline-offset: 1px;
-  border-color: var(--gold);
-}
-html body input[type=range] { accent-color: var(--gold); }
-html body input[type=checkbox], html body input[type=radio] { accent-color: var(--gold); }
-
-/* ---------- 8. NAVIGATION & FOOTER ---------- */
-html body .nav, html body header.nav, html body header.header {
-  background: rgba(12,11,9,0.72);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
-  backdrop-filter: blur(20px) saturate(160%);
-  border-bottom: 1px solid rgba(212,175,55,0.14);
-  box-shadow: 0 1px 0 rgba(255,255,255,0.03), 0 8px 24px rgba(0,0,0,0.25);
-}
-/* Desktop-Nav darf nicht umbrechen */
-@media (min-width: 1200px) {
-  html body .nav .nav-inner { flex-wrap: nowrap; }
-  html body .nav .nav-links { flex-wrap: nowrap; min-width: 0; }
-}
-/* Die volle Link-Leiste braucht ~1200 px. Darunter (Tablet, kleine Laptops)
-   übernimmt das Hamburger-Menü, statt Links abzuschneiden. */
-@media (max-width: 1199px) {
-  html body .nav .nav-links { display: none; }
-  html body .nav .nav-hamburger { display: flex; }
-}
-@media (min-width: 1200px) {
-  html body .nav .nav-mobile, html body .nav .nav-mobile.open { display: none; }
-}
-@media (min-width: 700px) and (max-width: 1199px) {
-  /* Tablet-Menü zweispaltig, damit es nicht endlos lang wird */
-  html body .nav-mobile.open { columns: 2; column-gap: 32px; }
-  html body .nav-mobile .mob-label { break-after: avoid; }
-  html body .nav-mobile a { break-inside: avoid; }
-}
-html body .nav-hamburger { min-width: 44px; min-height: 44px; }
-html body .nav-mobile { background: rgba(16,14,11,0.97); }
-html body .nav-mobile a { min-height: 44px; display: flex; align-items: center; }
-
-html body .site-footer, html body footer.footer {
-  background: linear-gradient(180deg, rgba(21,19,16,0.55) 0%, rgba(12,11,9,0.92) 100%);
-  border-top: 1px solid rgba(212,175,55,0.14);
-}
-html body .site-footer a { color: var(--text-muted); }
-html body .site-footer a:hover { color: var(--gold); }
-
-/* Breadcrumbs */
-html body .breadcrumbs, html body .breadcrumb { color: var(--text-muted); font-size: 0.86rem; }
-html body .breadcrumbs a, html body .breadcrumb a { color: var(--gold); }
-/* Brotkrumen als <ol>: horizontal mit "›" statt nummerierter Liste (Fix 02.12.2026) */
-html body .breadcrumbs ol, html body .breadcrumb ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
-html body .breadcrumbs ol li, html body .breadcrumb ol li { margin: 0; padding: 0; }
-html body .breadcrumbs ol li:not(:last-child)::after, html body .breadcrumb ol li:not(:last-child)::after { content: "›"; margin-left: 6px; color: var(--text-muted); }
-html body .breadcrumbs ol li:last-child::after, html body .breadcrumb ol li:last-child::after { content: none; }
-html body .breadcrumbs:has(> ol) { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
-
-/* Section-Label (Pill) */
-html body .section-label {
-  background: rgba(212,175,55,0.1);
-  border: 1px solid var(--glass-border-gold);
-  color: var(--gold);
-  border-radius: 999px;
-}
-
-/* ---------- 9. RESPONSIVE SCHUTZ ---------- */
-html body :is(img, video, iframe, canvas, svg, embed, object) { max-width: 100%; }
-html body img, html body video { height: auto; }
-html body pre { overflow-x: auto; max-width: 100%; }
-
-/* Handy */
-@media (max-width: 699px) {
-  html body { background-attachment: scroll; }
-  /* Breite Tabellen werden horizontal scrollbar statt die Seite zu sprengen */
-  html body :is(.article-body, article, main, .container, .page-wrapper, section) table:not(.no-scroll) {
-    display: block;
-    max-width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-  html body :is(.card, .post, .cta-box, .calc-card, .avd-card, .author-box, .rechner-guide, .faq-item, .related-articles, .disclaimer) {
-    border-radius: 14px;
-  }
-  html body h1 { font-size: clamp(1.75rem, 7.6vw, 2.3rem); }
-  html body h2 { font-size: clamp(1.4rem, 6vw, 1.75rem); }
-  html body .btn { width: auto; max-width: 100%; white-space: normal; text-align: center; }
-  /* Lange URLs/Zahlenketten brechen um */
-  html body :is(p, li, td, th, dd, figcaption, .disclaimer) { overflow-wrap: anywhere; }
-}
-
-/* Tablet: Inhalte nicht zu breit, angenehme Ränder */
-@media (min-width: 700px) and (max-width: 1024px) {
-  html body :is(.container, .page-wrapper, .article-body, main) { padding-left: max(20px, env(safe-area-inset-left)); padding-right: max(20px, env(safe-area-inset-right)); }
-}
-
-/* ---------- 10. BARRIEREFREIHEIT & FALLBACKS ---------- */
-html body :is(a, button, summary, [tabindex]):focus-visible {
-  outline: 2px solid var(--gold);
-  outline-offset: 2px;
-  border-radius: 6px;
-}
-
-/* Ohne backdrop-filter: deckendere Flächen für Lesbarkeit */
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  html body .nav, html body header.nav { background: rgba(12,11,9,0.97); }
-  html:root { --glass-bg: rgba(18,21,31,0.92); }
-}
-/* Nutzer, die weniger Transparenz wünschen: feste Flächen */
-@media (prefers-reduced-transparency: reduce) {
-  html:root { --glass-bg: #1d1a15; --glass-sheen: none; }
-  html body * { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
-  html body .nav, html body header.nav { background: #0c0b09; }
-}
-/* Weniger Bewegung */
-@media (prefers-reduced-motion: reduce) {
-  html body .bg-lines span, html body .bg-wave svg { animation: none !important; }
-  html body * { transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
-  html body :is(.card, .post, .btn):hover { transform: none !important; }
-}
-/* Hoher Kontrast */
-@media (prefers-contrast: more) {
-  html:root { --glass-bg: #151310; --glass-border: rgba(255,255,255,0.3); --text-muted: #c3c9db; }
-}
-
-/* Druck: hell und lesbar */
-@media print {
-  html body { background: #fff !important; color: #000 !important; }
-  html body :is(.nav, .site-footer, .bg-lines, .bg-wave, .adsbygoogle) { display: none !important; }
-  html body * { box-shadow: none !important; backdrop-filter: none !important; }
-}
-
-/* ---------- 11. KONTRAST-KORREKTUREN (aus seitenweitem Kontrast-Audit) ---------- */
-/* Zu dunkle Inline-Grautöne für Kleingedrucktes auf dunklem Grund → lesbares Grau (≥ 4.5:1) */
-html body [style*="color:#555" i], html body [style*="color:#666" i], html body [style*="color:#444" i],
-html body [style*="color:#333"], html body [style*="color: #555"], html body [style*="color: #666"] {
-  color: var(--text-dim) !important;
-}
-/* Ältere CTA-Boxen färben alle Links gelb hinterlegt; Textlinks mit Gold-Inline-Farbe bleiben Textlinks */
-html body .cta-box a[style*="color:#d4af37" i], html body .cta-box a[style*="color: #d4af37" i], html body .cta-box a[style*="color:var(--gold" i] {
-  background: transparent !important;
-  box-shadow: none !important;
-  padding-left: 4px !important;
-  padding-right: 4px !important;
-}
-/* Automatisch verlinkte Glossar-Begriffe sind Textlinks, keine Buttons */
-html body .cta-box a.glossar-link {
-  background: transparent !important;
-  color: var(--gold) !important;
-  padding: 0 !important;
-  margin: 0 !important;
-  display: inline !important;
-  box-shadow: none !important;
-}
-
-/* ---------- 12. LAYOUT-SICHERUNG (aus Geräte-Audit) ---------- */
-/* Ältere Seiten geben der Nav eigenes Padding → einheitliche Höhe */
-html body nav.nav, html body header.nav { padding-top: 0; padding-bottom: 0; min-height: 0; }
-/* Dekorative Elemente (Kompass, Glows) dürfen die Seite nie seitlich scrollbar machen.
-   clip statt hidden: position:sticky der Navigation funktioniert weiter. */
-html { overflow-x: clip; }
-html body { overflow-x: clip; }
-@media (max-width: 699px) {
-  /* Alle Tabellen auf dem Handy horizontal scrollbar statt seitensprengend */
-  html body table:not(.no-scroll) {
-    display: block;
-    max-width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-}
-/* Geöffnetes Menü ist höher als der Bildschirm und hängt an der Sticky-Nav:
-   eigener Scrollbereich, damit auch die unteren Links erreichbar sind */
-html body .nav-mobile.open {
-  max-height: calc(100vh - 64px);
-  max-height: calc(100dvh - 64px);
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  -webkit-overflow-scrolling: touch;
-}
-
-/* ---------- QUELLEN-BOX (.mb-sources, erzeugt von .claude/scripts/add-sources.py) ----------
-   Übernommen aus der stillgelegten glow.css, auf die Tokens dieses Designsystems umgestellt. */
-html body .mb-sources {
-  margin: 40px 0 24px;
-  padding: clamp(18px, 3vw, 26px);
-  border: 1px solid var(--glass-border);
-  border-left: 3px solid var(--gold);
-  border-radius: 14px;
-  background-color: var(--glass-bg);
-  background-image: var(--glass-sheen);
-}
-html body .mb-sources h2 {
-  font-family: var(--font-mono) !important;
-  font-size: .74rem !important;
-  font-weight: 500 !important;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  color: var(--gold) !important;
-  margin: 0 0 8px !important;
-}
-html body .mb-sources h2::before { display: none !important; }
-html body .mb-sources p { margin: 0 0 12px; font-size: .92rem !important; color: var(--text-muted) !important; }
-html body .mb-sources ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
-html body .mb-sources li { font-size: .95rem !important; line-height: 1.5 !important; }
-html body .mb-sources li::before { content: "↗"; color: var(--gold); margin-right: 8px; font-size: .85em; }
-html body .mb-sources a { color: var(--text-soft) !important; text-decoration: underline; text-decoration-color: var(--glass-border-gold); text-underline-offset: 3px; }
-html body .mb-sources a:hover { color: var(--gold-strong) !important; }</style>
-<!-- glass.css inline (07.12.2026, LCP/CLS a-20261205T131926Z: war das letzte render-blocking CSS im <head>). Bei Aenderung an assets/css/glass.css hier neu einsetzen. -->
+<link rel="stylesheet" href="/assets/css/glass.css?v=4">
 </head>
 <body>
-
 <header class="nav">
   <div class="nav-inner">
     <a href="/" class="nav-brand">
@@ -573,9 +177,29 @@ html body .mb-sources a:hover { color: var(--gold-strong) !important; }</style>
           <hr>
           <a href="/kategorien/high-yield-aktien.html">💰 High-Yield Aktien</a>
           <a href="/rohstoff-superzyklus-master.html">🌋 Rohstoff Superzyklus</a>
+          <hr>
+          <a href="/bestenlisten/beste-lng-aktien-2026.html">🔥 Beste LNG-Aktien 2026</a>
+          <a href="/bestenlisten/beste-tanker-aktien-2026.html">🚢 Beste Tanker-Aktien 2026</a>
+          <a href="/bestenlisten/top-5-high-yield-aktien-2026.html">💸 Top 5 High-Yield 2026</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <button class="dropdown-btn" aria-haspopup="true" aria-label="Podcast-Menü öffnen">Podcast ▾</button>
+        <div class="dropdown-content">
+          <a href="/podcast/">🎧 Alle Podcasts</a>
+          <hr>
+          <a href="/podcast/der-finanzfeuer-talk.html">🔥 Finanzfeuer Talk</a>
+          <a href="/podcast/mein-weg-zur-dividendenstrategie-2025.html">💰 Dividenden-Journey</a>
+          <a href="/podcast/timing-ist-alles-dividendenstrategie-podcast-2025.html">⏱️ Timing & Zyklen</a>
+          <hr>
+          <a href="/podcast/maritime-investments-schifffahrtsaktien-2025.html">🚢 Maritime / Shipping</a>
+          <a href="/podcast/bdc-aktien-erklaert-2025.html">🏦 BDC Aktien</a>
+          <a href="/podcast/mining-serie-high-dividend-ressourcen-2025-2028.html">⛏️ Mining Serie</a>
         </div>
       </div>
       <a href="/blog/">Blog</a>
+      <a href="/investing-analysen.html">Investing.com</a>
+
       <a href="/toolbox.html">Toolbox</a>
       <a href="/glossar/">Glossar</a>
       <a href="/finanzbildung.html">Finanzbildung</a>
@@ -587,51 +211,51 @@ html body .mb-sources a:hover { color: var(--gold-strong) !important; }</style>
     <a href="/depot-strategie/">Depot-Strategie</a>
     <a href="/hard-asset-guide/">Hard Asset Guide</a>
     <div class="mob-label">Themen</div>
+    <a href="/shipping/">🚢 Shipping</a>
+    <a href="/midstream/">🛢️ Midstream / Pipelines</a>
     <a href="/mining-aktien/">⛏️ Mining Aktien</a>
     <a href="/upstream-aktien/">🛢️ Upstream Aktien</a>
-    <a href="/dividendenstrategie/">💰 Dividendenstrategie</a>
+    <a href="/kategorien/high-yield-aktien.html">💰 High-Yield Aktien</a>
+    <a href="/rohstoff-superzyklus-master.html">🌋 Rohstoff Superzyklus</a>
     <div class="mob-label">Content</div>
     <a href="/blog/">📰 Blog</a>
+    <a href="/podcast/">🎙️ Podcast</a>
+    <a href="/investing-analysen.html">🔗 Investing.com</a>
+
     <a href="/toolbox.html">🧰 Toolbox</a>
     <a href="/glossar/">📗 Glossar</a>
     <a href="/werbung.html">🤝 Werbung &amp; Partner</a>
   </nav>
 </header>
 
-<div role="main" class="container">
+<nav class="breadcrumbs" aria-label="Brotkrumen">
+  <a href="/">Startseite</a> › <a href="/dividendenstrategie/">Dividendenstrategie</a> › <span>Kanada und Australien</span>
+</nav>
 
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="/">Startseite</a> › <a href="/blog/">Blog</a> › Quellensteuer Kanada & Australien
-  </nav>
+<main class="container">
+<article class="article-body" style="padding-left:0;padding-right:0">
+<h1>Quellensteuer in Kanada und Australien: So viel bleibt übrig</h1>
+<p class="article-meta">Marco Bozem · aktualisiert am 28.12.2026</p>
 
-  <h1>Quellensteuer Kanada & Australien – Der Guide für Dividendeninvestoren</h1>
-<!-- AEO Answer-First Block — Batch 214 -->
-<div class="aeo-block" style="background:#14120f;border:1px solid rgba(212,175,55,0.35);border-radius:10px;padding:20px 24px;margin:16px 0 20px;font-size:0.95rem;line-height:1.65;color:#cfd6e6">
-  <p style="margin:0 0 10px"><strong style="color:#D4AF37">Wie funktioniert die Quellensteuer auf Dividenden aus Kanada und Australien für deutsche Investoren?</strong><br>
-  Quellensteuer DE-Investoren 2026: Kanada 25% (DBA-Limit 15%) – Differenz rückforderbar; Australien 0 % auf voll versteuerte („franked“) Dividenden, sonst 30 % (DBA-Limit 15 %). Praktisch: Broker (wie Trade Republic, Scalable) führen Quellensteuer ein, bis 15% wird auf die 25% KAG-KESt angerechnet (keine Doppelbesteuerung). Wichtig: Anrechnung nur bei Ausschöpfung Freistellungsauftrag + KAP-Anlage. Für Thungela (ZA 20%), Equinor (NO 15/25%), TotalEnergies (FR 12,8%): jeweils unterschiedliche Sätze. Fazit: Quellensteuer reduziert Netto-Dividendenrendite um 5–15% je nach Land – vor jedem Kauf einkalkulieren.</p>
-</div>
+<div class="info-box"><strong>Kurz gesagt:</strong> Kanada behält 25 % ein, mit dem Steuerabkommen sind es 15 %, und die rechnet Deutschland an. Australien behält auf voll versteuerte („franked“) Dividenden nichts ein. In beiden Fällen bleiben dir rund 74 % der Dividende.</div>
 
-<aside aria-label="Cross-language link" style="margin:18px 0 22px;padding:14px 20px;border:1px solid rgba(212,175,55,0.32);border-radius:10px;background:rgba(212,175,55,0.06);font-size:0.92rem;color:#cfd6e6"><strong style="color:#f5f6fa">English version:</strong> <a href="https://mbcapitalstrategiesglobal.com/blog/withholding-tax-canada-australia.html" style="color:#d4af37;text-decoration:none;border-bottom:1px solid rgba(212,175,55,.4)">Read this analysis in English</a> &nbsp;·&nbsp; <a href="https://mbcapitalstrategiesglobal.com/" style="color:#d4af37">MB Capital Strategies Global</a></aside>
-<p class="article-date" style="color:#7a8499;font-size:0.82rem;margin:4px 0 16px;">📅 27. Februar 2026</p>
+<style>html body .mb-breit th,html body .mb-breit td{overflow-wrap:normal;word-break:normal;white-space:nowrap}html body .mb-breit td:first-child,html body .mb-breit td:nth-child(2),html body .mb-breit td:nth-child(3){white-space:normal}html body .mb-breit td:nth-child(2){min-width:110px}@media(max-width:699px){html body table.mb-breit th,html body table.mb-breit td{padding:12px 10px}}</style>
+<div class="table-wrapper"><table class="data-table mb-breit"><thead><tr><th scope="col">Von 1.000 € Dividende</th><th scope="col">Kanada (15 %)</th><th scope="col">Kanada (25 %)</th><th scope="col">Australien („franked“)</th></tr></thead><tbody>
+<tr><td><strong>Abzug im Ausland</strong></td><td>150 €</td><td>250 €</td><td>0 €</td></tr>
+<tr><td><strong>Deutsche Steuer</strong></td><td>105,50 €</td><td>105,50 €</td><td>263,75 €</td></tr>
+<tr><td><strong>Es bleiben</strong></td><td>744,50 €</td><td>644,50 €</td><td>736,25 €</td></tr>
+</tbody></table></div>
+<p style="font-size:.82rem;color:#9aa6c0">Eigene Rechnung: Freibetrag aufgebraucht, ohne Kirchensteuer, 15 % werden angerechnet. Stand: Dezember 2026.</p>
 
+<h2>Kanada: Auf den Nachweis kommt es an</h2>
+<p>Ohne Nachweis zieht Kanada 25 % ab. Dass du in Deutschland wohnst und nur 15 % zahlen musst, meldet normalerweise deine Bank oder ihre Lagerstelle weiter. Manche verlangen dafür das Formular NR301.</p>
+<p>Schau auf deine nächste Abrechnung, zum Beispiel von <a href="/blog/pipeline-serie-teil3-enbridge-analyse-2025.html">Enbridge</a> oder <a href="/blog/pipeline-serie-teil1-pembina-pipeline-analyse-2025.html">Pembina</a>:</p>
+<ul>
+<li><strong>15 % abgezogen:</strong> alles in Ordnung</li>
+<li><strong>25 % abgezogen:</strong> frag deine Bank, ob sie den niedrigeren Satz einrichten kann</li>
+</ul>
+<p>Zu viel gezahlte Steuer erstattet die kanadische Steuerbehörde mit dem Formular NR7-R. Es muss spätestens zwei Jahre nach Ende des Jahres dort sein, in dem die Steuer abgeführt wurde.</p>
 
-  <!-- AEO Answer-First Block (batch204 — pos 8.5, 40 impr, 0 CTR) -->
-  <div style="background:rgba(212,175,55,0.08);border-left:4px solid #D4AF37;border-radius:6px;padding:16px 20px;margin:0 0 22px;font-size:0.96rem;line-height:1.65;">
-    <p style="margin:0 0 6px;font-weight:700;color:#D4AF37;font-size:0.82rem;letter-spacing:.08em;text-transform:uppercase;">Kurzantwort</p>
-    <p style="margin:0 0 8px;color:#f0f4ff;">Auf <strong>Kanada-Dividenden</strong> zahlen deutsche Anleger dank DBA nur 15 % Quellensteuer (statt 25 %), die vollständig auf die Abgeltungssteuer angerechnet wird – effektiv keine Doppelbesteuerung. Auf <strong>Australien-Dividenden</strong> fällt keine Quellensteuer an, wenn sie voll versteuert („fully franked“) sind. Auf den unversteuerten Teil gelten mit DBA 15 %. Die Franking Credits selbst sind für Deutsche nicht anrechenbar. Netto bleiben ca. 73–75 % der Brutto-Dividende.</p>
-    <p style="margin:0;color:#9aa6c0;font-size:0.87rem;">Betroffene Aktien: BHP, Rio Tinto, Enbridge, Canadian Natural Resources, Fortescue. Die meisten deutschen Broker (DKB, ING, Trade Republic) rechnen Kanada automatisch an. Australien: Abrechnung manuell prüfen.</p>
-  </div>
-  <p>Kanada und Australien gehören zu den beliebtesten Märkten für Dividendeninvestoren – starke Rohstoffunternehmen, Banken und Pipelines mit attraktiven Ausschüttungen. Aber wie viel kommt nach Steuern wirklich an? Dieser Artikel erklärt die Quellensteuerregeln beider Länder für <strong>deutsche Anleger</strong>.</p>
-
-  <div class="highlight">
-    <strong>Das Wichtigste vorab:</strong><br>
-    🇨🇦 Kanada: <strong>15 % Quellensteuer</strong> (via DBA) – vollständig anrechenbar<br>
-    🇦🇺 Australien: <strong>0 % auf „franked“ Dividenden</strong>, 15 % (via DBA) auf den unversteuerten Teil<br>
-    ✔️ Beide werden bei deutschen Brokern meist automatisch verrechnet
-  </div>
-
-
-<!-- ===================== TOP AD ===================== -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7097302643579933" crossorigin="anonymous"></script>
 <ins class="adsbygoogle" style="display:block;text-align:center;margin:24px auto"
      data-ad-client="ca-pub-7097302643579933"
@@ -640,343 +264,55 @@ html body .mb-sources a:hover { color: var(--gold-strong) !important; }</style>
      data-full-width-responsive="true"></ins>
 <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 
-  <!-- KANADA -->
-  <div class="country-section">
-    <div style="background:#1d1a15;border-left:4px solid #D4AF37;border-radius:6px;padding:20px 24px;margin:24px 0;" aria-label="Kurze Antwort">
-  <div style="font-size:0.85rem;text-transform:uppercase;letter-spacing:1px;color:#D4AF37;margin-bottom:8px;font-weight:600;">Kurze Antwort — Quellensteuer Kanada &amp; Australien</div>
-  <p style="margin:0 0 10px;font-size:1.02rem;line-height:1.6;color:#f0f2f8;font-weight:500;"><strong>FAKT:</strong> Kanada erhebt 25% Quellensteuer, dank DBA werden 15% angerechnet — 10% gehen verloren. Australien: 0 % auf voll versteuerte („franked“) Dividenden, auf den unversteuerten Teil 30 %, mit DBA 15 %. <strong>THESE:</strong> Kanadische Aktien (Enbridge, Pembina) besser im thesaurierenden Depot halten oder die verlorene Steuer via höhere Yield-Anforderung einpreisen. Keine Anlageberatung.</p>
-</div>
+<h2>Australien: „franked“ oder „unfranked“?</h2>
+<p>In Australien zählt, ob die Firma auf ihren Gewinn schon Steuern gezahlt hat:</p>
+<ul>
+<li><strong>Voll versteuert („fully franked“):</strong> kein Abzug. So war es zuletzt bei <a href="/blog/bhp-analyse-2026.html">BHP</a> und <a href="/blog/fortescue-analyse-2026.html">Fortescue</a></li>
+<li><strong>Nicht versteuert („unfranked“):</strong> 30 %, mit dem Abkommen 15 %</li>
+<li><strong>Gemischt:</strong> Der Abzug betrifft nur den unversteuerten Teil</li>
+</ul>
+<p>Australier bekommen zusätzlich eine Steuergutschrift, die „Franking Credits“. Deutsche Anleger können damit nichts anfangen. Der Vorteil für dich ist allein der fehlende Abzug.</p>
 
-<p style="margin-bottom:0.5em;"><a href="/kategorien/high-yield-aktien.html">Welche Dividendenaktien betroffen sind — unsere Strategie</a></p>
-<h2><span class="flag">🇨🇦</span> Kanada: 15 % Quellensteuer via DBA</h2>
+<h2>Drei Tipps</h2>
+<ul>
+<li><strong>Freistellungsauftrag stellen:</strong> 1.000 € im Jahr sind steuerfrei, bei Ehepaaren 2.000 €</li>
+<li><strong>Abrechnung prüfen:</strong> Steht der richtige Satz darauf?</li>
+<li><strong>Jahresbescheinigung ansehen:</strong> Nicht angerechnete Quellensteuer kannst du in der Steuererklärung (Anlage KAP) angeben</li>
+</ul>
 
-<p><em>Weitere Dividenden-Analysen auf unserer <a href="../pages/dividendenaktien.html">Dividendenaktien-Seite</a>.</em></p>
-    <p>Das <strong>Doppelbesteuerungsabkommen (DBA)</strong> zwischen Deutschland und Kanada begrenzt die Quellensteuer auf <strong>15 % statt regulär 25 %</strong>. Für deutsche Anleger ergibt sich dadurch eine günstige Gesamtbelastung.</p>
+<h2>Mein Fazit</h2>
+<p>Beide Länder sind für deutsche Anleger angenehm. Bei Kanada solltest du einmal prüfen, ob dein Broker den richtigen Satz anwendet. Andere Länder stehen im <a href="/blog/quellensteuer-auslandsdividenden-2026.html">Überblick zur Quellensteuer</a>.</p>
 
-    <h3>Steuerberechnung: Kanada</h3>
-    <table class="tax-table">
-      <thead>
-        <tr><th>Schritt</th><th>Betrag (Beispiel: 1.000 € Bruttodividende)</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Bruttodividende</td><td>1.000,00 €</td></tr>
-        <tr><td>– Quellensteuer Kanada (15 % DBA)</td><td>– 150,00 €</td></tr>
-        <tr><td>Zwischenbetrag (netto nach CA-QSt)</td><td>850,00 €</td></tr>
-        <tr><td>Deutsche Abgeltungssteuer (26,375 %)</td><td>263,75 €</td></tr>
-        <tr><td>– Anrechnung CA-Quellensteuer</td><td>– 150,00 €</td></tr>
-        <tr><td>Verbleibende DE-Steuer</td><td>113,75 €</td></tr>
-        <tr class="highlight-row"><td><strong>Netto nach allen Steuern</strong></td><td><strong>736,25 € (73,6 %)</strong></td></tr>
-      </tbody>
-    </table>
+<h2>Häufige Fragen</h2>
+<h3>Wie hoch ist die Quellensteuer in Kanada?</h3>
+<p>25 %, mit dem Steuerabkommen 15 % für deutsche Privatanleger. Diese 15 % rechnet Deutschland an.</p>
+<h3>Behält Australien Steuer auf Dividenden ein?</h3>
+<p>Auf voll versteuerte („fully franked“) Dividenden nicht. Auf unversteuerte Teile sind es 30 %, mit dem Abkommen 15 %.</p>
+<h3>Kann ich Franking Credits nutzen?</h3>
+<p>Nein. Die Gutschrift gilt nur für Steuerpflichtige in Australien.</p>
 
-    <div class="example-box">
-      <h4>Praxisbeispiele: Kanadische Dividendenaktien</h4>
-      <ul>
-        <li>🛢️ <strong><a href="/blog/pipeline-serie-teil2-tc-energy-analyse-2025.html" style="color:#D4AF37;">TC Energy (TRP)</a></strong> – Gasleitungen und Strom, zahlt in kanadischen Dollar</li>
-        <li>🛢️ <strong>Pembina Pipeline (PPL)</strong> – <a href="/blog/pipeline-serie-teil1-pembina-pipeline-analyse-2025.html">Meine Analyse</a>, ~5–6 %</li>
-        <li>🏦 <strong>Royal Bank of Canada (RY)</strong> – Kanadas größte Bank, ~3–4 %</li>
-        <li>🏦 <strong>Toronto-Dominion Bank (TD)</strong> – 4–5 % Dividendenrendite</li>
-        <li>⛏️ <strong>Agnico Eagle Mines (AEM)</strong> – Goldmining, ~2–3 %</li>
-      </ul>
-    </div>
+<h2>Quellen</h2>
+<ul>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic76-12/applicable-rate-part-xiii-tax-on-amounts-paid-credited-persons-countries-which-canada-a-tax-convention.html" target="_blank" rel="noopener noreferrer">Kanadische Steuerbehörde: Steuer auf Zahlungen ins Ausland</a></li>
+<li><a href="https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/payments-non-residents/nr4-part-xiii-tax/remitting-part-xiii-deductions/applying-a-refund-tax-overpayments.html" target="_blank" rel="noopener noreferrer">Kanadische Steuerbehörde: Erstattung mit NR7-R</a></li>
+<li><a href="https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/in-detail/income/withholding-from-dividends-paid-to-foreign-residents" target="_blank" rel="noopener noreferrer">Australische Steuerbehörde: Dividenden ins Ausland</a></li>
+<li><a href="https://www.finanzfluss.de/geldanlage/quellensteuer/" target="_blank" rel="noopener noreferrer">Finanzfluss: Sätze und Anrechnung</a></li>
+</ul>
 
-    <p><strong>Wichtig für REIT-ähnliche Konstrukte:</strong> Kanadische Income Trusts und einige REITs können steuerlich anders behandelt werden. Im Zweifel beim Broker nachfragen, wie die Quellensteuer klassifiziert wird.</p>
-  </div>
-
-  <!-- AUSTRALIEN -->
-  <div class="country-section">
-    <!-- MB Capital Insider — Growth CTA (Blog-Mitte, CF Worker) -->
-<div class="mb-newsletter-cta" style="background:#12100d;padding:24px 28px;border-radius:8px;border-left:4px solid #D4AF37;margin:36px 0;font-family:Outfit,sans-serif;">
-  <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
-    <span style="color:#D4AF37;font-size:1.1rem;">&#x1F4CA;</span>
-    <h3 style="color:#D4AF37;margin:0;font-size:1rem;font-weight:700;">Wochenr&#xFC;ckblick Hard Assets &amp; Dividenden &mdash; kostenlos</h3>
-  </div>
-  <p style="color:#c8cfe0;margin:0 0 14px;font-size:0.88rem;line-height:1.6;">Marcos wöchentlicher Marktüberblick: Shipping, Mining, Energie, REITs. Jeden Sonntag, kein Spam, abmeldbar.</p>
-  <div style="display:flex;gap:8px;flex-wrap:wrap;">
-    <input type="email" aria-label="E-Mail-Adresse" autocomplete="email" id="mb-mid-email" placeholder="deine@email.de" required
-      style="padding:11px 14px;border:1px solid #1e1e35;background:#0c0b09;color:#f0f4ff;border-radius:4px;flex:1;min-width:180px;font-size:0.87rem;">
-    <button onclick="mbMidSubscribe()" data-cta="newsletter-de-mid"
-      style="padding:11px 22px;background:#D4AF37;color:#000;border:0;border-radius:4px;font-weight:700;cursor:pointer;font-size:0.87rem;white-space:nowrap;">Anmelden &rarr;</button>
-  </div>
-  <p id="mb-mid-msg" style="color:#8b98b5;font-size:0.74rem;margin:8px 0 0;display:none;"></p>
-  <p style="color:#8b98b5;font-size:0.72rem;margin:6px 0 0;">Keine Anlageberatung. Abmeldung jederzeit. DSGVO-konform. Double-Opt-In.</p>
-</div>
-<script>
-(function(){if(window._mbMidSubDefined)return;window._mbMidSubDefined=true;
-window.mbMidSubscribe=function(){
-  var e=document.getElementById("mb-mid-email"),m=document.getElementById("mb-mid-msg");
-  var email=e?e.value.trim():"";
-  if(!email||!email.includes("@")){if(m){m.style.display="block";m.style.color="#ef4444";m.textContent="Bitte eine gueltige E-Mail eingeben.";}return;}
-  if(m){m.style.display="block";m.style.color="#D4AF37";m.textContent="Wird angemeldet...";}
-  if(typeof gtag==="function"){gtag("event","newsletter_cta_click",{event_category:"engagement",event_label:"blog-mid"});}
-  // Worker entfernt 2026-10-04 — Brevo Form auf /insider/
-  try{sessionStorage.setItem('mbcs_email',email);}catch(e){} window.location.href = '/insider/'; /* DSGVO 03.12.2026: E-Mail nicht in der Adresse */
-};})();
-</script>
-<!-- END Growth CTA -->
-
-<h2><span class="flag">🇦🇺</span> Australien: Franking Credits – das besondere System</h2>
-
-    <p>Australien hat ein einzigartiges Steuersystem: das <strong>Dividend Imputation System</strong> (auch Franking-System). Wenn ein australisches Unternehmen Körperschaftsteuer (30 %) gezahlt hat, kann es diese als "Franking Credits" an Aktionäre weitergeben.</p>
-
-    <h3>Wie Franking Credits funktionieren</h3>
-    <p>Ein australisches Unternehmen zahlt beispielsweise 30 % Körperschaftsteuer auf Gewinne. Bei der Dividendenausschüttung gibt es den Aktionären eine <strong>Franking Credit in Höhe der bereits gezahlten Steuer</strong> mit. Australische Steuerzahler können diese Credit auf ihre Einkommensteuer anrechnen – oder erstattet bekommen.</p>
-
-    <div class="highlight">
-      <strong>Für deutsche Anleger:</strong> Franking Credits können leider <em>nicht</em> mit der deutschen Steuer verrechnet werden. Das australische Finanzamt (ATO) erstattet Franking Credits nur an in Australien ansässige Steuerpflichtige. Deutsche Anleger erhalten nur die <strong>Cash-Dividende</strong>.
-    </div>
-
-    <h3>Steuerberechnung: Australien (fully franked)</h3>
-    <table class="tax-table">
-      <thead>
-        <tr><th>Schritt</th><th>Beispiel BHP-Dividende: Cash-Teil 1.000 €</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Cash-Dividende (nach Körperschaftsteuer)</td><td>1.000,00 €</td></tr>
-        <tr><td>Franking Credit (für Deutsche: nicht nutzbar)</td><td>– (entfällt)</td></tr>
-        <tr><td>– Australische Quellensteuer (0 % bei fully franked)</td><td>0,00 €</td></tr>
-        <tr><td>Deutsche Abgeltungssteuer (26,375 %)</td><td>263,75 €</td></tr>
-        <tr class="highlight-row"><td><strong>Netto (Cash-Dividende)</strong></td><td><strong>736,25 € (73,6 % der Cash-Div.)</strong></td></tr>
-      </tbody>
-    </table>
-
-    <div class="example-box">
-      <h4>Praxisbeispiele: Australische Dividendenaktien</h4>
-      <ul>
-        <li>⛏️ <strong>BHP Group (BHP)</strong> – Rohstoffgigant, Dividende variabel (~4–6 %), <a href="/blog/bhp-analyse-2026.html">meine Analyse</a></li>
-        <li>⛏️ <strong>Fortescue (FMG)</strong> – Eisenerz, hohe Dividenden (~8–12 % in Boom-Jahren), <a href="/blog/fortescue-analyse-2026.html">meine Analyse</a></li>
-        <li>⛏️ <strong>Rio Tinto (RIO)</strong> – Diversifizierter Miner, ~5–7 %, <a href="/blog/rio-tinto-analyse-2026.html">meine Analyse</a></li>
-        <li>⛏️ <strong>Whitehaven Coal (WHC)</strong> – Thermalkohle, <a href="/blog/whitehaven-coal-analyse-2026.html">meine Analyse</a></li>
-        <li>⛏️ <strong>Yancoal Australia (YAL)</strong> – Kohle, sehr hohe Dividendenrenditen möglich</li>
-      </ul>
-    </div>
-
-    <h3>Unfranked vs. Fully Franked vs. Partially Franked</h3>
-    <table class="tax-table">
-      <thead>
-        <tr><th>Franking-Grad</th><th>Bedeutung für deutsche Anleger</th></tr>
-      </thead>
-      <tbody>
-        <tr><td><strong>Fully Franked (100 %)</strong></td><td>Beim Unternehmen vorbesteuert, keine australische Quellensteuer. Die Gutschrift selbst ist nicht nutzbar</td></tr>
-        <tr><td><strong>Partially Franked</strong></td><td>Quellensteuer nur auf den unfranked Teil (15 % mit DBA)</td></tr>
-        <tr><td><strong>Unfranked (0 %)</strong></td><td>30 % Quellensteuer, mit DBA 15 %</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <h2>🔧 Praktische Tipps für deutsche Anleger</h2>
-  <ul>
-    <li>✅ <strong>Freistellungsauftrag nutzen:</strong> Sparerpauschbetrag 1.000 € / 2.000 € (Eheleute) nicht vergessen</li>
-    <li>✅ <strong>Deutschen Broker bevorzugen:</strong> Scalable Capital, Trade Republic, ING, comdirect rechnen Quellensteuer meist automatisch an</li>
-    <li>✅ <strong>Jahressteuerbescheinigung prüfen:</strong> Steht die ausländische Quellensteuer korrekt drin? Falls nicht → Anlage KAP</li>
-    <li>✅ <strong>Anlage KAP bei Bedarf:</strong> Bei ausländischem Broker oder fehlerhafter Anrechnung – Zeile 55 für anrechenbare Quellensteuer</li>
-    <li>⚠️ <strong>W-8BEN-Formular:</strong> Für US-Aktien relevant (15 % statt 30 % QSt) – für Kanada/Australien nicht direkt anwendbar</li>
-  </ul>
-
-<!-- ABO-WACHSTUM blog-kasten b (MBC-108976) -->
-<div class="mb-abo-kasten" style="background:#12100d;padding:22px 26px;border-radius:8px;border-left:4px solid #D4AF37;margin:34px 0;font-family:Outfit,sans-serif;">
-  <div style="display:flex;align-items:center;gap:10px;margin-bottom:8px;">
-    <span style="color:#D4AF37;font-size:1.1rem;">&#x1F4E7;</span>
-    <h3 style="color:#D4AF37;margin:0;font-size:1rem;font-weight:700;">Der kostenlose Wochenr&uuml;ckblick</h3>
-  </div>
-  <p style="color:#c8cfe0;margin:0 0 16px;font-size:0.92rem;line-height:1.6;">Ich zeige jeden Sonntag, welche Dividenden-Aktien ich beobachte und warum &ndash; kostenlos per E-Mail, jederzeit abbestellbar.</p>
-  <a href="https://mbcapitalstrategies.com/newsletter/?src=blog-kasten-b-quellensteuer-kanada-australien" data-cta="blog-kasten-b" style="display:inline-block;background:#D4AF37;color:#000;font-weight:700;padding:11px 22px;text-decoration:none;border-radius:4px;font-size:0.9rem;">Jetzt kostenlos anmelden &rarr;</a>
-  <p style="color:#8b98b5;font-size:0.72rem;margin:8px 0 0;">Keine Anlageberatung. Abmeldung jederzeit m&ouml;glich.</p>
-</div>
-<!-- END ABO-WACHSTUM blog-kasten -->
-  <h2>📊 Ländervergleich auf einen Blick</h2>
-  <table class="tax-table">
-    <thead>
-      <tr><th>Land</th><th>Standard-QSt</th><th>DBA-QSt (DE)</th><th>Anrechenbar in DE</th><th>Netto von 1.000 €</th></tr>
-    </thead>
-    <tbody>
-      <tr><td>🇨🇦 Kanada</td><td>25 %</td><td>15 %</td><td>15 %</td><td>~736 €</td></tr>
-      <tr><td>🇦🇺 Australien</td><td>0 % (franked), 30 % (unfranked)</td><td>0 % / 15 %</td><td>bis 15 %</td><td>~736 €</td></tr>
-      <tr><td>USA</td><td>30 %</td><td>15 %</td><td>15 %</td><td>~736 €</td></tr>
-      <tr><td>UK</td><td>0 %</td><td>0 %</td><td>–</td><td>~736 €</td></tr>
-      <tr><td>🇳🇴 Norwegen</td><td>25 %</td><td>15 %</td><td>15 %</td><td>~736 €</td></tr>
-    </tbody>
-  </table>
-
-  <h2>❓ FAQ – Häufige Fragen</h2>
-
-  <details>
-    <summary>Wie hoch ist die Quellensteuer auf kanadische Dividenden für deutsche Anleger?</summary>
-    <div class="faq-body">
-      <p>Dank des DBA zwischen Deutschland und Kanada beträgt die Quellensteuer 15 % statt regulär 25 %. Diese 15 % werden vollständig auf die deutsche Abgeltungssteuer (26,375 %) angerechnet. Es verbleiben rund 10,55 % deutsche Steuer inklusive Solidaritätszuschlag. Netto bleiben rund 74,5 % der Bruttodividende.</p>
-    </div>
-  </details>
-
-  <details>
-    <summary>Was sind Franking Credits und warum kann ich sie als Deutscher nicht nutzen?</summary>
-    <div class="faq-body">
-      <p>Franking Credits sind Steuergutschriften aus der australischen Körperschaftsteuer (30 %), die Unternehmen an Aktionäre weitergeben. Das australische Finanzamt (ATO) erstattet diese Credits nur an in Australien steuerlich ansässige Personen. Deutsche Anleger erhalten ausschließlich die Cash-Dividende. Dafür behält Australien auf den franked Teil keine Quellensteuer ein.</p>
-    </div>
-  </details>
-
-  <details>
-    <summary>Muss ich Kanada- oder Australien-Dividenden in der deutschen Steuererklärung angeben?</summary>
-    <div class="faq-body">
-      <p>Bei deutschen Brokern (Scalable, Trade Republic, ING) wird die Quellensteuer meist automatisch angerechnet und in der Jahressteuerbescheinigung ausgewiesen – keine gesonderte Angabe nötig. Bei ausländischen Brokern oder fehlerhafter Anrechnung: Anlage KAP ausfüllen und anrechenbare Quellensteuer in Zeile 55 eintragen. Im Zweifel Steuerberater konsultieren.</p>
-    </div>
-  </details>
-
-  <details>
-    <summary>Was ist der Unterschied zwischen fully franked und unfranked Dividenden?</summary>
-    <div class="faq-body">
-      <p>"Fully franked" bedeutet, das Unternehmen hat 30 % Körperschaftsteuer auf die vollen Gewinne gezahlt und gibt diese Credits weiter. Auf diesen Teil fällt keine australische Quellensteuer an. "Unfranked" heißt, keine vorgelagerte Körperschaftsteuer – die volle Quellensteuer (bis zu 30 %) fällt an. Mit DBA sind es 15 %, aber das muss korrekt gemeldet sein. Partially franked ist eine Mischform. BHP, Fortescue und Rio Tinto schütten typischerweise fully oder partially franked aus.</p>
-    </div>
-  </details>
-
-  <details>
-    <summary>Lohnt sich die Anlage KAP bei kanadischen oder australischen Dividenden?</summary>
-    <div class="faq-body">
-      <p>Die Anlage KAP lohnt sich wenn: (1) dein Broker die Quellensteuer nicht automatisch angerechnet hat, (2) du einen ausländischen Broker nutzt, (3) du Günstigerprüfung beantragen willst (persönlicher Steuersatz unter 25 %), oder (4) du Verluste über Banken hinweg verrechnen willst. In allen anderen Fällen ist nichts zu tun – die Bank regelt es automatisch.</p>
-    </div>
-  </details>
-
-  <div class="cta-box">
-    <strong>Netto-Rendite berechnen & weiterführende Tools:</strong><br>
-    <a href="/dividendenstrategie/abgeltungssteuer.html">💶 Abgeltungssteuer Leitfaden</a>
-    <a href="/tools/yield-on-cost-rechner.html">📈 YOC-Rechner</a>
-    <a href="/tools/dividendenrechner.html">💰 Dividendenrechner</a>
-  </div>
-
-
-<!-- ===================== MID AD ===================== -->
-<ins class="adsbygoogle" style="display:block;text-align:center;margin:24px auto"
-     data-ad-client="ca-pub-7097302643579933"
-     data-ad-slot="1212067635"
-     data-ad-format="in-article"
-     data-full-width-responsive="true"></ins>
-<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-
-  <div class="sources-box">
-    🔎 <strong>Quellen & Grundlagen:</strong><br>
-    DBA Deutschland–Kanada (BGBl. II 2002, S. 671) | Art. 10 Dividenden<br>
-    DBA Deutschland–Australien | Art. 10 Dividenden<br>
-    § 34c EStG – Anrechnung ausländischer Steuern<br>
-    <a href="https://www.ato.gov.au/businesses-and-organisations/international-tax-for-business/in-detail/income/withholding-from-dividends-paid-to-foreign-residents" target="_blank" rel="noopener noreferrer">Australian Taxation Office (ATO): Quellensteuer auf Dividenden an Anleger im Ausland</a><br>
-    Bundeszentralamt für Steuern (BZSt): DBA-Übersicht
-  </div>
-
-  <div class="disclaimer">
-    📢 <strong>Transparenz & Rechtliches:</strong><br>
-    Dies ist meine persönliche Meinung & Strategie – keine Anlageberatung.<br>
-    Enthält Affiliate-Links. Wenn du über diese Links etwas abschließt, erhalte ich eine Provision – für dich entstehen keine Mehrkosten.
-  </div>
-  <div class="disclaimer-tax">
-    ⚠️ <strong>Steuerlicher Hinweis:</strong><br>
-    Steuergesetze und DBA-Regelungen ändern sich regelmäßig. Alle Angaben entsprechen dem Stand bei Veröffentlichung (Februar 2026) und können veraltet sein. Dies ist <strong>keine Steuerberatung</strong> – konsultiere für deine persönliche Situation einen <strong>Steuerberater oder das zuständige Finanzamt</strong>.
-  </div>
-
-  <section class="related">
-    <h3>📚 Weiterführende Inhalte</h3>
-    <ul>
-      <li>🔗 <a href="/dividendenstrategie/abgeltungssteuer.html">Abgeltungssteuer auf Dividenden – Der Komplettleitfaden</a></li>
-      <li>🔗 <a href="/blog/bhp-analyse-2026.html">BHP Group Analyse 2026</a></li>
-      <li>🔗 <a href="/blog/fortescue-analyse-2026.html">Fortescue Analyse 2026</a></li>
-      <li>🔗 <a href="/blog/rio-tinto-analyse-2026.html">Rio Tinto Analyse 2026</a></li>
-      <li>🔗 <a href="/blog/whitehaven-coal-analyse-2026.html">Whitehaven Coal Analyse 2026</a></li>
-      <li>🔗 <a href="/blog/pipeline-serie-teil1-pembina-pipeline-analyse-2025.html">Pembina Pipeline Analyse</a></li>
-      <li>🔗 <a href="/dividendenstrategie/">Dividendenstrategie Übersicht</a></li>
-    </ul>
-  </section>
-
-  <div style="text-align:center;">
-    <a href="/blog/" class="back-btn">⬅️ Zurück zu allen Blogartikeln</a>
-  </div>
-
-</div>
-
-
-
-
-<!-- Internal: Free Cashflow Glossar -->
-<div style="background:#14120f;border:1px solid rgba(212,175,55,0.3);border-radius:8px;padding:12px 16px;margin:16px 0;">
-  <p style="margin:0;color:#9aa6c0;font-size:0.85rem;">Begriff: <a href="/glossar/free-cashflow.html" style="color:#D4AF37;font-weight:600;">Free Cashflow (FCF) erklärt — warum er die wichtigste Kennzahl für Dividendeninvestoren ist →</a></p>
-</div>
-
-<!-- AUTHOR BOX -->
 <div class="related-articles">
-  <h3>Verwandte Analysen – Dividenden – Steuern</h3>
-  <ul>
-    <li><a href="/blog/10-high-yield-dividendenaktien-2026.html">10 High-Yield-Aktien im Check</a></li>
-    <li><a href="/blog/dividendenaktien-5-stabil-2025.html">5 stabile Dividendenaktien</a></li>
-    <li><a href="/blog/realty-income-analyse-2026.html">Realty Income (O) – der Monats-Dividendenzahler</a></li>
-    <li><a href="/blog/zwangsdividenden-reits-bdc-mlp-2026.html">Zwangsdividenden: Wer wirklich ausschütten muss</a></li>
-    <li><a href="/dividendenstrategie/">Dividendenstrategie – Cashflow-Fokus</a></li>
-    <li><a href="/glossar/dividend-yield.html">Glossar: Dividendenrendite einfach erklärt</a></li>
-  <li><a href="/blog/quellensteuer-auslandsdividenden-2026.html">Quellensteuer auf Auslandsdividenden: Kanada, Australien &amp; Bermuda 2026</a></li>
+<h3>Weiterlesen</h3>
+<ul>
+<li style="list-style:none"><a href="/blog/quellensteuer-auslandsdividenden-2026.html">Quellensteuer auf Auslandsdividenden</a></li>
+<li style="list-style:none"><a href="/dividendenstrategie/abgeltungssteuer.html">Abgeltungssteuer auf Dividenden</a></li>
+<li style="list-style:none"><a href="/midstream/">Pipeline-Aktien im Überblick</a></li>
 </ul>
 </div>
+<p style="font-size:.9rem;color:#9aa6c0"><strong>Werkzeug:</strong> Kennzahlen gleiche ich mit <a href="https://www.investing-referral.com/mbcapital3/?sub1=quellensteuer-kanada-australien" target="_blank" rel="sponsored nofollow noopener noreferrer">InvestingPro</a> ab (Affiliate-Link, für dich ohne Mehrkosten). <a href="https://mbcapitalstrategiesglobal.com/blog/withholding-tax-canada-australia.html" hreflang="en">Read this analysis in English</a>.</p>
 
+<div class="disclaimer"><strong>Offenlegung und Disclaimer:</strong> Das ist keine Steuerberatung. Ich halte Aktien von Enbridge, Pembina, BHP und Fortescue (Stand 28.12.2026). Keine Anlageberatung. Alle Angaben ohne Gewähr. Aktien können stark schwanken, Dividenden können gekürzt werden oder ausfallen.</div>
+</article>
+</main>
 
-<p style="margin:1em 0;font-size:0.9rem;color:#aaa;">Verwandte Infos: <a href="/bestenlisten/top-5-high-yield-aktien-2026.html" style="color:#D4AF37;">Top 5 High-Yield Aktien 2026 — internationale Quellensteuer beachten</a></p>
-<div class="author-box" style="max-width:860px;margin:40px auto 0;">
-  <picture><source srcset="/marco.webp" type="image/webp"><img loading="lazy" src="/marco.webp" onerror="this.onerror=null;this.src='/marco.webp'" alt="Marco Bozem" class="author-img" width="64" height="64"></picture>
-  <div class="author-info">
-    <span class="author-label">Autor</span>
-    <strong class="author-name">Marco Bozem</strong>
-    <p class="author-bio">Unabh&auml;ngiger Investor &amp; Finanz-Analyst mit Fokus auf Hard Assets, Rohstoffe und Cashflow-Strategien. Gr&uuml;nder von MB Capital Strategies.</p>
-    <div class="author-links">
-      <a href="/ueber-marco-bozem/">&Uuml;ber Marco</a>
-      <a href="https://www.youtube.com/@mbcapitalstrategies" target="_blank" rel="noopener">YouTube</a>
-      <a href="https://www.linkedin.com/in/marco-bozem-182173295" target="_blank" rel="noopener">LinkedIn</a>
-    </div>
-  </div>
-</div>
-
-<!-- SOURCES BOX -->
-<div class="sources-box" style="max-width:860px;margin:16px auto 0;">
-  <h4>Datenquellen &amp; Referenzen</h4>
-  <ul>
-    <li>Fundamentaldaten &amp; Kennzahlen: <a href="https://www.investing-referral.com/mbcapital3/?sub1=quellensteuer-kanada-australien" target="_blank" rel="noopener sponsored nofollow">InvestingPro</a> <span style="color:#9aa6c0;font-size:0.85em;">(Affiliate-Link)</span></li>
-    <li>Offizielle Gesch&auml;ftsberichte: Investor Relations des Unternehmens</li>
-    <li>Marktpreise &amp; Charts: Yahoo Finance</li>
-    <li>Nachrichten &amp; Meldungen: Reuters, Bloomberg</li>
-  </ul>
-  <p class="sources-disclaimer">Keine Anlageberatung. Alle Angaben ohne Gew&auml;hr. Bitte eigene Due Diligence durchf&uuml;hren.</p>
-</div>
-
-
-<div style="background:#14120f;border:1px solid #D4AF37;border-radius:10px;padding:18px 22px;margin:28px 0;text-align:center">
-  <p style="color:#D4AF37;font-size:1rem;font-weight:600;margin-bottom:8px">Jetzt selbst berechnen</p>
-  <p style="color:#c8cfe0;font-size:.9rem;margin-bottom:12px">Berechne Dividenden, Yield on Cost und Cashflow mit unseren kostenlosen Tools.</p>
-  <a href="/tools/dividendenrechner.html" style="display:inline-block;background:#D4AF37;color:#0c0b09;padding:10px 24px;border-radius:6px;text-decoration:none;font-weight:600;font-size:.9rem">Zum Dividendenrechner &rarr;</a>
-</div>
-
-<!-- MB-PREMIUM-CTA-V1 -->
-<!-- Premium Newsletter CTA (sector-contextual) -->
-<div style="background:linear-gradient(135deg,rgba(212,175,55,0.10) 0%,rgba(212,175,55,0.04) 100%);border-top:1px solid rgba(212,175,55,0.35);border-bottom:1px solid rgba(212,175,55,0.35);padding:36px 20px;text-align:center;margin:0;">
-  <div style="max-width:680px;margin:0 auto;">
-    <p style="color:#d4af37;font-size:0.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin:0 0 8px;font-family:Outfit,sans-serif;">Premium · MB Earnings Insider</p>
-    <h3 style="color:#f5f6fa;font-size:1.4rem;font-weight:700;margin:0 0 10px;font-family:Outfit,sans-serif;line-height:1.3;">📊 Jeden Quartalsbericht deiner Aktien direkt im Postfach.</h3>
-    <p style="color:#cbd5dd;font-size:0.92rem;margin:0 0 16px;font-family:Outfit,sans-serif;line-height:1.5;">9 Sektoren · 30–100 Aktien pro Sektor · pro Earnings-Release eine deutsche Tiefenanalyse mit Charts, KPIs, CEO-Quotes &amp; Sektor-Peer-Vergleich.</p>
-    <p style="color:#9aa6c0;font-size:0.82rem;margin:0 0 18px;font-family:Outfit,sans-serif;">
-      <strong style="color:#d4af37;">ab 5 €/Monat</strong> · 30 Tage gratis testen · 1-Klick-Cancel · <strong style="color:#d4af37;">Promo INSIDER1</strong> spart 1 €
-    </p>
-    <a href="/newsletter/?utm_source=internal&amp;utm_medium=cta&amp;utm_campaign=internationalen_dividenden-aktien" style="display:inline-block;padding:13px 28px;background:#d4af37;color:#0c0b09;font-weight:700;text-decoration:none;border-radius:6px;font-size:0.95rem;font-family:Outfit,sans-serif;letter-spacing:.02em;">
-      Premium-Newsletter ansehen →
-    </a>
-  </div>
-</div>
-<!-- /Premium Newsletter CTA -->
-
-<!-- SEO Internal Links 2026-09-01: Quick-Win cross-links to boost Pos 4-15 pages -->
-<div style="margin:30px 0;padding:16px;background:#151310;border-radius:8px;border-left:3px solid #d4af37;">
-  <p style="margin:0 0 8px;font-weight:700;color:#f5f6fa;">📊 Weiterführende Rechner &amp; Analysen:</p>
-  <ul style="margin:0;padding-left:20px;color:#9aa0b8;">
-    <li><a href="/tools/dividenden-wachstumsrechner.html" style="color:#d4af37;">Dividenden-Wachstumsrechner</a> — Wie entwickelt sich deine Dividendenrendite bei Reinvestition?</li>
-    <li><a href="/tools/dividenden-snowball-rechner.html" style="color:#d4af37;">Snowball-Rechner</a> — Zinseszins-Effekt deiner Dividenden visualisiert.</li>
-    <li><a href="/blog/torm-dividende-analyse-2026.html" style="color:#d4af37;">TORM Dividenden-Analyse 2026</a></li>
-  </ul>
-</div>
-
-<!-- ======================== MB CAPITAL INSIDER NEWSLETTER ======================== -->
-
-<p class="seo-internal-link"><a href="/blog/10-high-yield-dividendenaktien-2026.html" title="Dividendenaktien mit hoher Rendite">Dividendenaktien mit hoher Rendite</a></p>
-<p>Für weitere Analysen zu <a href="/kategorien/high-yield-aktien.html">Dividendenaktien mit starkem Free-Cashflow-Yield</a> besuchen Sie unsere Übersicht.</p>
 <footer class="site-footer">
   <div class="footer-inner">
     <div class="footer-col">
@@ -1018,44 +354,28 @@ window.mbMidSubscribe=function(){
   </div>
   <p class="footer-bmc" style="margin:14px 0 0;font-size:.85em;opacity:.85;text-align:center">☕ Wenn dir die Analysen helfen, kannst du sie hier unterstützen: <a href="https://buymeacoffee.com/mbcapitalstrategies" target="_blank" rel="noopener" style="color:var(--gold,#D4AF37)">buymeacoffee.com/mbcapitalstrategies</a></p>
 </footer>
-
 <script src="/assets/js/nav.min.js" defer></script>
 <script src="/assets/js/glossar-linking.js" defer></script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Wie hoch ist die Quellensteuer bei kanadischen Aktien für Deutsche?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Kanada erhebt 25% Quellensteuer auf Dividenden, die per DBA auf 15% für deutsche Anleger reduziert werden. Die restlichen 10% werden auf die deutsche Abgeltungssteuer (25%) angerechnet. Bei REIT-ähnlichen Strukturen (REITs, Income Funds) gilt oft der volle Satz von 25% ohne Reduktion."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Wie hoch ist die Quellensteuer bei australischen Aktien?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Auf voll versteuerte (fully franked) Dividenden behält Australien keine Quellensteuer ein. Auf den unversteuerten Teil sind es 30 %, mit Abkommen 15 % für deutsche Anleger. Die Steuergutschrift selbst (Franking Credit) können deutsche Anleger nicht nutzen."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Kann ich zu viel gezahlte Quellensteuer zurückfordern?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Ja — bei Kanada und Australien ist eine Rückerstattung beim jeweiligen Finanzamt des Quellenlandes möglich, aber aufwändig. Einfacher: Depotbank mit DBA-Abkommens-Entlastung nutzen (z.B. IB/Flatex ermöglichen teils automatische Reduktion). Bei kleinen Positionen lohnt der Aufwand meist nicht."
-      }
-    }
-  ]
-}
+<script>
+(function(){
+  function initYtLite(el){
+    el.addEventListener('click',function activate(){
+      el.removeEventListener('click',activate);
+      var id=el.dataset.id;
+      if(!id)return;
+      var iframe=document.createElement('iframe');
+      iframe.src='https://www.youtube.com/embed/'+id+'?autoplay=1&rel=0';
+      iframe.title=el.dataset.title||'YouTube Video';
+      iframe.allow='autoplay;encrypted-media;picture-in-picture';
+      iframe.allowFullscreen=true;
+      el.innerHTML='';
+      el.appendChild(iframe);
+      el.style.cursor='default';
+    });
+    el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){el.click();}});
+  }
+  document.querySelectorAll('.yt-lite[data-id]').forEach(initYtLite);
+})();
 </script>
-
-
-
-<p style="margin-top:20px;padding:12px 16px;background:rgba(212,175,55,0.08);border-radius:8px;border-left:3px solid #d4af37"><a href="../bestenlisten/beste-tanker-aktien-2026.html" style="color:#d4af37;text-decoration:none;font-weight:600">Tanker-Aktien und Reederei-Dividenden</a></p>
 </body>
 </html>
