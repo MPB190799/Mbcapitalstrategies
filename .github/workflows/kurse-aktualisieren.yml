@@ -26,17 +26,22 @@ jobs:
       - name: Kurstabellen aktualisieren
         run: python3 .claude/scripts/update-kurstabellen.py
 
+      # Für die Depot-Tabellen (update-depot.py, sonntags): Claude-Sitzungen erreichen Yahoo nicht.
+      - name: Dividenden der letzten 12 Monate ablegen
+        continue-on-error: true
+        run: python3 .claude/scripts/update-depot.py --dividenden
+
       - name: Änderungen committen und deployen
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet; then
+          git add bestenlisten .claude/daten
+          if git diff --cached --quiet; then
             echo "Keine Kursänderungen."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add bestenlisten
           git commit -m "Kurse aktualisiert: Bestenlisten (update-kurstabellen.py)"
           for i in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then

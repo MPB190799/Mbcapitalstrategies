@@ -22,6 +22,7 @@ Gewinn > 1000 % → Zelle bleibt unverändert, Warnung im Log.
 
 Nutzung im DE-Repo-Root:
     python3 .claude/scripts/update-depot.py parqet.json [--dry-run]
+    python3 .claude/scripts/update-depot.py --dividenden   (läuft samstags auf GitHub)
 """
 import argparse
 import collections
@@ -70,7 +71,24 @@ def fx(cur):
     return _fx[cur]
 
 
+DIV_FILE = ".claude/daten/dividenden-12m.json"  # schreibt der Workflow kurse-aktualisieren.yml jeden Samstag
+
+
 def ttm_div_eur(ticker):
+    """Dividenden der letzten 12 Monate je Aktie in EUR. Zuerst aus der Wochendatei
+    (Yahoo ist in den Claude-Sitzungen gesperrt), sonst direkt von Yahoo."""
+    try:
+        d = json.load(open(DIV_FILE, encoding="utf-8"))
+        age = (dt.date.today() - dt.date.fromisoformat(d["stand"])).days
+        if age <= 14 and ticker in d["werte"]:
+            return d["werte"][ticker]
+        print(f"{ticker}: Wochendatei zu alt oder ohne Eintrag, frage Yahoo direkt")
+    except (OSError, ValueError, KeyError):
+        pass
+    return ttm_div_eur_yahoo(ticker)
+
+
+def ttm_div_eur_yahoo(ticker):
     r = yahoo(ticker)
     meta = r["meta"]
     ts = int(meta["regularMarketTime"])
@@ -193,11 +211,35 @@ def update_page(path, lang, agg, total, largest, today, dry):
     print(f"{path}: {changed} Änderung(en){' (dry-run)' if dry else ''}")
 
 
+def write_dividends():
+    """Ohne Depotdaten: Dividenden aller markierten Aktien holen und als Wochendatei ablegen."""
+    tickers = sorted({t for p in DE_PAGES
+                      for t in re.findall(r'data-depot="[^"]+"[^>]*data-yahoo="([^"]+)"', open(p, encoding="utf-8").read())})
+    neu = {}
+    for t in tickers:
+        try:
+            neu[t] = round(ttm_div_eur_yahoo(t), 5)
+        except Exception as e:  # noqa: BLE001
+            warn(f"{t}: Dividenden-Abruf fehlgeschlagen ({e})")
+    if len(neu) < len(tickers):
+        sys.exit("Nicht alle Dividenden geladen – alte Wochendatei bleibt unverändert.")
+    with open(DIV_FILE, "w", encoding="utf-8") as f:
+        json.dump({"stand": dt.date.today().isoformat(), "quelle": "Yahoo Finance, EUR je Aktie, letzte 12 Monate",
+                   "werte": neu}, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    print(f"{len(neu)} Aktien geschrieben")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("parqet_json")
+    ap.add_argument("parqet_json", nargs="?")
+    ap.add_argument("--dividenden", action="store_true", help="nur die Wochendatei mit den Dividenden schreiben")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
+    if a.dividenden:
+        return write_dividends()
+    if not a.parqet_json:
+        ap.error("Parqet-Export fehlt")
     agg, total = load_holdings(a.parqet_json)
     top = sorted(agg.values(), key=lambda p: -p["value"])
     largest = (top[0]["name"], top[0]["value"])
