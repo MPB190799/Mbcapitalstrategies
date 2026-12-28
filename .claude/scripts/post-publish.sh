@@ -2,6 +2,7 @@
 # Nachbearbeitung neuer Blog-Artikel — läuft automatisch vor jedem Deploy
 # (.github/workflows/pages.yml) und kann jederzeit lokal im Repo-Root laufen.
 #   0. Bekannte Falschschreibungen von Firmennamen korrigieren (fix-names.py)
+#   0b. AdSense: ausgeblendete Anzeigen und Platzhalter-IDs reparieren (fix-werbung.py)
 #   1. Quellen-Box mit verifizierten Primärquellen ergänzen
 #   2. Glass-Designsystem + Navigation + Impressum-Footer einbinden (add_glass_css.py)
 #   3. Blog-Archiv um fehlende Artikel ergänzen (nur, wenn blog/archiv.html existiert)
@@ -23,6 +24,8 @@ step() {
 step "Firmennamen korrigieren"  python3 "$D/fix-names.py"
 # Design-Einbindung (apply-glow.py) bewusst NICHT automatisch: das Design wird
 # seitenweit über das Glass-Designsystem gesteuert (Entscheidung 02.12.2026).
+# Versteckte Anzeigen und Platzhalter statt Anzeigen-ID (28.12.2026)
+step "AdSense-Einbau reparieren" python3 "$D/fix-werbung.py"
 step "Quellen-Box ergänzen"     python3 "$D/add-sources.py"
 # Glass-Designsystem, Navigation (nav.js), Impressum-Footer, Consent-Fix für neue Seiten
 step "Designsystem einbinden"   python3 add_glass_css.py
