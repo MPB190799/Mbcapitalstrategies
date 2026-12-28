@@ -35,6 +35,7 @@ PAGES = [
     "bestenlisten/beste-tanker-aktien-2026.html",
     "bestenlisten/beste-lng-aktien-2026.html",
     "bestenlisten/top-5-high-yield-aktien-2026.html",
+    "blog/10-high-yield-dividendenaktien-2026.html",
 ]
 # Währungen: Yahoo liefert manche Börsen in Unterwährung (ZAc = Rand-Cent, GBp = Pence)
 CUR = {"USD": ("$", 1), "ZAc": ("R ", 100), "ZAR": ("R ", 1), "GBp": ("£", 100), "GBP": ("£", 1), "CAD": ("C$", 1), "EUR": ("€", 1)}

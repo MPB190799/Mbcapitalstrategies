@@ -35,7 +35,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git add bestenlisten .claude/daten
+          git add bestenlisten blog/10-high-yield-dividendenaktien-2026.html .claude/daten
           if git diff --cached --quiet; then
             echo "Keine Kursänderungen."
             exit 0
