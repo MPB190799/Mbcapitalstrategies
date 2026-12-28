@@ -4,15 +4,15 @@
   "compliance": "PASS",
   "lang": "de",
   "platform": "blog",
-  "checker": "artikel-auto",
-  "checked_at": "2026-12-04T10:59:27.606Z",
+  "checker": "content-qa-agent",
+  "checked_at": "2026-12-27T20:00:00+00:00",
   "content_sha": "af2d8435d995dac8",
   "hard_scan": "PASS",
   "note": "automatisch aus dem Videopaket abgeleitet (artikel-auto.py)",
   "factcheck": "pass",
   "factcheck_ledger": {
-    "checked": false,
-    "basis": "Text und Zahlen unveraendert aus Marcos gepruefter Videobeschreibung (veroeffentlichte YouTube-Beschreibung (Live-Abruf), Video wDFcaFE53xc)",
-    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+    "checked": true,
+    "basis": "/home/mbcap/websites/DE-Seite/blog/tiger-brands-dividende-59-lohnt-der-turnaround-oder-ist-es-2026.html.facts.json",
+    "note": "Nachgeprueft 27.12.2026: alle Zahlen gegen Tiger Brands IR verifiziert (5 VERIFIED, 0 FAILED)"
   }
 }
