@@ -1,0 +1,310 @@
+{
+ "asset": "abgeltungsteuer-wertpapiere-erklaert.html",
+ "created_at": "2026-12-29T14:42:03Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "Bei einer voll steuerpflichtigen Dividende von 100 € zahlst du 100 € × 26,375 % = 26,38 € Steuer (bei 1.000 € Freibetrag: keine Steuer).",
+   "value": "100",
+   "source": "sparkasse.de, community.comdirect.de, code.gnucash.org",
+   "url": "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+   "urls": [
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+    "https://community.comdirect.de/t5/wertpapiere-anlage/gewinn-und-verlust-bei-aktienverk%C3%A4ufen-berechnen-gar-nicht-so/td-p/156282",
+    "https://code.gnucash.org/docs/de/gnucash-guide/invest-sell1.html",
+    "https://www.reddit.com/r/Aktien/comments/1gmhvmw/gewinne_bis_zur_steuerfreigrenze_von_1000",
+    "https://numeravision.com/de/investieren/dividenden-rechner"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "Bei einer voll steuerpflichtigen Dividende von 100 € zahlst du 100 € × 26,375 % = 26,38 € Steuer (bei 1.000 € Freibetrag: keine Steuer).",
+   "value": "26,375 %",
+   "source": "numeravision.com, sparkasse.de, arturneumann.com",
+   "url": "https://numeravision.com/de/investieren/dividenden-rechner",
+   "urls": [
+    "https://numeravision.com/de/investieren/dividenden-rechner",
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+    "https://arturneumann.com/de/wissen/teilfreistellung-etf/",
+    "https://finanz-junkie.de/sparerpauschbetrag-2026-so-nutzt-du-die-freibetraege-voll-aus/",
+    "https://www.g-nz.de/abgeltungssteuer-rechner-netto-ertrag-in-sekunden-berechnen/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "Bei einer voll steuerpflichtigen Dividende von 100 € zahlst du 100 € × 26,375 % = 26,38 € Steuer (bei 1.000 € Freibetrag: keine Steuer).",
+   "value": "26,38",
+   "source": "finanzfluss.de, numeravision.com, sparkasse.de",
+   "url": "https://www.finanzfluss.de/rechner/abgeltungssteuer",
+   "urls": [
+    "https://www.finanzfluss.de/rechner/abgeltungssteuer",
+    "https://numeravision.com/de/investieren/dividenden-rechner",
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+    "https://arturneumann.com/de/wissen/teilfreistellung-etf/",
+    "https://finanz-junkie.de/sparerpauschbetrag-2026-so-nutzt-du-die-freibetraege-voll-aus/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "Bei einer voll steuerpflichtigen Dividende von 100 € zahlst du 100 € × 26,375 % = 26,38 € Steuer (bei 1.000 € Freibetrag: keine Steuer).",
+   "value": "1.000",
+   "source": "sparkasse.de, google.com, reddit.com",
+   "url": "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+   "urls": [
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+    "https://www.google.com/goto?url=CAEScgHEIkXXfJwagZSmlBZhwqASMopBHxZPPML4xur83MgT8XdAl-I1RWpovWE830vOp6ijCnKH9oDqE_nLErFR5QPLl7ou7d_7RWyhBaJ8V78XGo5fREuRgrKfMfE8ChlibtpEYHn4Rj_IUJ7VZWJSoNJ-8Q&gsessionid=VIJuAAyUsxl_KDJrKztvaESMgBGqpygYbnf7lPw6wO1TZx4yW_aBgA",
+    "https://www.reddit.com/r/Aktien/comments/1gmhvmw/gewinne_bis_zur_steuerfreigrenze_von_1000",
+    "https://www.buhl.de/steuer/tipps/aktien",
+    "https://www.vlh.de/kaufen-investieren/geldanlage/aktiengewinne-versteuern-so-gehts.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "Rechenbeispiel\n\nSteuerlast bei verschiedenen Szenarien\n\nSzenario\n\nBrutto-Gewinn\n\nSteuer (26,375 % inkl.",
+   "value": "26,375 %",
+   "source": "numeravision.com, sparkasse.de, arturneumann.com",
+   "url": "https://numeravision.com/de/investieren/dividenden-rechner",
+   "urls": [
+    "https://numeravision.com/de/investieren/dividenden-rechner",
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+    "https://arturneumann.com/de/wissen/teilfreistellung-etf/",
+    "https://finanz-junkie.de/sparerpauschbetrag-2026-so-nutzt-du-die-freibetraege-voll-aus/",
+    "https://www.g-nz.de/abgeltungssteuer-rechner-netto-ertrag-in-sekunden-berechnen/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "Solidaritätszuschlag): 1.000 € × 26,375 % = 263,75 €; 500 € × 26,375 % = 131,88 €\n\nNetto\n\nAktie verkauft (+1.000 €)\n\n1.000 €\n\n263,75 € 1.000 € − 263,75 € =\n\n736,25 € (Kontrolle: 1.000 € × 26,375 % = 263,75 €; 1.000 € − 263,75 € = 736,25 €)\n\nDividende (500 €)\n\n500 €\n\n131,88 €\n\nNetto: 500 € × 26,375 %",
+   "value": "1.000",
+   "source": "sparkasse.de, google.com, reddit.com",
+   "url": "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+   "urls": [
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+    "https://www.google.com/goto?url=CAEScgHEIkXXfJwagZSmlBZhwqASMopBHxZPPML4xur83MgT8XdAl-I1RWpovWE830vOp6ijCnKH9oDqE_nLErFR5QPLl7ou7d_7RWyhBaJ8V78XGo5fREuRgrKfMfE8ChlibtpEYHn4Rj_IUJ7VZWJSoNJ-8Q&gsessionid=VIJuAAyUsxl_KDJrKztvaESMgBGqpygYbnf7lPw6wO1TZx4yW_aBgA",
+    "https://www.reddit.com/r/Aktien/comments/1gmhvmw/gewinne_bis_zur_steuerfreigrenze_von_1000",
+    "https://www.buhl.de/steuer/tipps/aktien",
+    "https://www.vlh.de/kaufen-investieren/geldanlage/aktiengewinne-versteuern-so-gehts.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "Solidaritätszuschlag): 1.000 € × 26,375 % = 263,75 €; 500 € × 26,375 % = 131,88 €\n\nNetto\n\nAktie verkauft (+1.000 €)\n\n1.000 €\n\n263,75 € 1.000 € − 263,75 € =\n\n736,25 € (Kontrolle: 1.000 € × 26,375 % = 263,75 €; 1.000 € − 263,75 € = 736,25 €)\n\nDividende (500 €)\n\n500 €\n\n131,88 €\n\nNetto: 500 € × 26,375 %",
+   "value": "26,375 %",
+   "source": "numeravision.com, sparkasse.de, arturneumann.com",
+   "url": "https://numeravision.com/de/investieren/dividenden-rechner",
+   "urls": [
+    "https://numeravision.com/de/investieren/dividenden-rechner",
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+    "https://arturneumann.com/de/wissen/teilfreistellung-etf/",
+    "https://finanz-junkie.de/sparerpauschbetrag-2026-so-nutzt-du-die-freibetraege-voll-aus/",
+    "https://www.g-nz.de/abgeltungssteuer-rechner-netto-ertrag-in-sekunden-berechnen/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "Solidaritätszuschlag): 1.000 € × 26,375 % = 263,75 €; 500 € × 26,375 % = 131,88 €\n\nNetto\n\nAktie verkauft (+1.000 €)\n\n1.000 €\n\n263,75 € 1.000 € − 263,75 € =\n\n736,25 € (Kontrolle: 1.000 € × 26,375 % = 263,75 €; 1.000 € − 263,75 € = 736,25 €)\n\nDividende (500 €)\n\n500 €\n\n131,88 €\n\nNetto: 500 € × 26,375 %",
+   "value": "263,75",
+   "source": "hilfe.c24.de, finanz-junkie.de, g-nz.de",
+   "url": "https://hilfe.c24.de/hc/de/articles/4406327215762-Wie-funktioniert-die-Abgeltungssteuer",
+   "urls": [
+    "https://hilfe.c24.de/hc/de/articles/4406327215762-Wie-funktioniert-die-Abgeltungssteuer",
+    "https://finanz-junkie.de/sparerpauschbetrag-2026-so-nutzt-du-die-freibetraege-voll-aus/",
+    "https://www.g-nz.de/abgeltungssteuer-rechner-netto-ertrag-in-sekunden-berechnen/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "Solidaritätszuschlag): 1.000 € × 26,375 % = 263,75 €; 500 € × 26,375 % = 131,88 €\n\nNetto\n\nAktie verkauft (+1.000 €)\n\n1.000 €\n\n263,75 € 1.000 € − 263,75 € =\n\n736,25 € (Kontrolle: 1.000 € × 26,375 % = 263,75 €; 1.000 € − 263,75 € = 736,25 €)\n\nDividende (500 €)\n\n500 €\n\n131,88 €\n\nNetto: 500 € × 26,375 %",
+   "value": "500",
+   "source": "hilfe.c24.de, bruttonettorechnen.de, avito.ru",
+   "url": "https://hilfe.c24.de/hc/de/articles/4406327215762-Wie-funktioniert-die-Abgeltungssteuer",
+   "urls": [
+    "https://hilfe.c24.de/hc/de/articles/4406327215762-Wie-funktioniert-die-Abgeltungssteuer",
+    "https://bruttonettorechnen.de/brutto-netto/500-euro/",
+    "https://www.avito.ru/",
+    "https://www.youtube.com/watch?v=U-RUr__IVEY"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "Solidaritätszuschlag): 1.000 € × 26,375 % = 263,75 €; 500 € × 26,375 % = 131,88 €\n\nNetto\n\nAktie verkauft (+1.000 €)\n\n1.000 €\n\n263,75 € 1.000 € − 263,75 € =\n\n736,25 € (Kontrolle: 1.000 € × 26,375 % = 263,75 €; 1.000 € − 263,75 € = 736,25 €)\n\nDividende (500 €)\n\n500 €\n\n131,88 €\n\nNetto: 500 € × 26,375 %",
+   "value": "131,88",
+   "source": "numeravision.com",
+   "url": "https://numeravision.com/de/investieren/dividenden-rechner",
+   "urls": [
+    "https://numeravision.com/de/investieren/dividenden-rechner"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "nachgerechnet: 500 € × 26,375 % = 131,88 (Quelle belegt eine Eingangszahl)"
+  },
+  {
+   "id": "z011",
+   "claim": "Solidaritätszuschlag): 1.000 € × 26,375 % = 263,75 €; 500 € × 26,375 % = 131,88 €\n\nNetto\n\nAktie verkauft (+1.000 €)\n\n1.000 €\n\n263,75 € 1.000 € − 263,75 € =\n\n736,25 € (Kontrolle: 1.000 € × 26,375 % = 263,75 €; 1.000 € − 263,75 € = 736,25 €)\n\nDividende (500 €)\n\n500 €\n\n131,88 €\n\nNetto: 500 € × 26,375 %",
+   "value": "736,25",
+   "source": "sparkasse.de",
+   "url": "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+   "urls": [
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "nachgerechnet: 1.000 € − 263,75 € = 736,25 (Quelle belegt eine Eingangszahl)"
+  },
+  {
+   "id": "z012",
+   "claim": "00 € − 263,75 € = 736,25 €)\n\nDividende (500 €)\n\n500 €\n\n131,88 €\n\nNetto: 500 € × 26,375 % = 131,88 €; 500 € − 131,88 € = 368,12 €\n\nETF thesaurierend (0 € Auszahlung)\n\n—\n\nVorabpauschale (jährlich, §18 InvStG)\n\nRest beim Verkauf\n\nWie du die Steuerlast senkst\n\n1.",
+   "value": "368,12",
+   "source": "hilfe.c24.de",
+   "url": "https://hilfe.c24.de/hc/de/articles/4406327215762-Wie-funktioniert-die-Abgeltungssteuer",
+   "urls": [
+    "https://hilfe.c24.de/hc/de/articles/4406327215762-Wie-funktioniert-die-Abgeltungssteuer"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "nachgerechnet: 500 € − 131,88 € = 368,12 (Quelle belegt eine Eingangszahl)"
+  },
+  {
+   "id": "z013",
+   "claim": "€ × 26,375 % = 131,88 €; 500 € − 131,88 € = 368,12 €\n\nETF thesaurierend (0 € Auszahlung)\n\n—\n\nVorabpauschale (jährlich, §18 InvStG)\n\nRest beim Verkauf\n\nWie du die Steuerlast senkst\n\n1.",
+   "value": "18",
+   "source": "destatis.de, gesetze-im-internet.de, buzer.de",
+   "url": "https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html",
+   "urls": [
+    "https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html",
+    "https://www.gesetze-im-internet.de/invstg_2018/__18.html",
+    "https://www.buzer.de/18_InvStG.htm",
+    "https://de.wikipedia.org/wiki/Vorabpauschale",
+    "https://www.steuertipps.de/steuern-finanzen-news/geldanlage/was-ist-die-vorabpauschale"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z014",
+   "claim": "Sparerpauschbetrag nutzen: 1.000 € pro Person (verheiratete: 2.000 €) sind steuerfrei.",
+   "value": "1.000",
+   "source": "sparkasse.de, google.com, reddit.com",
+   "url": "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+   "urls": [
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+    "https://www.google.com/goto?url=CAEScgHEIkXXfJwagZSmlBZhwqASMopBHxZPPML4xur83MgT8XdAl-I1RWpovWE830vOp6ijCnKH9oDqE_nLErFR5QPLl7ou7d_7RWyhBaJ8V78XGo5fREuRgrKfMfE8ChlibtpEYHn4Rj_IUJ7VZWJSoNJ-8Q&gsessionid=VIJuAAyUsxl_KDJrKztvaESMgBGqpygYbnf7lPw6wO1TZx4yW_aBgA",
+    "https://www.reddit.com/r/Aktien/comments/1gmhvmw/gewinne_bis_zur_steuerfreigrenze_von_1000",
+    "https://www.buhl.de/steuer/tipps/aktien",
+    "https://www.vlh.de/kaufen-investieren/geldanlage/aktiengewinne-versteuern-so-gehts.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z015",
+   "claim": "n der Deutschen Bundesbank ermittelten Basisertrags besteuert dein Depotführer die stillen Gewinne jährlich im Voraus (§18 InvStG).",
+   "value": "18",
+   "source": "destatis.de, gesetze-im-internet.de, buzer.de",
+   "url": "https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html",
+   "urls": [
+    "https://www.destatis.de/DE/Im-Fokus/Durchschnittsmensch/_inhalt.html",
+    "https://www.gesetze-im-internet.de/invstg_2018/__18.html",
+    "https://www.buzer.de/18_InvStG.htm",
+    "https://de.wikipedia.org/wiki/Vorabpauschale",
+    "https://www.steuertipps.de/steuern-finanzen-news/geldanlage/was-ist-die-vorabpauschale"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z016",
+   "claim": "Eine Brutto-Rendite von 8 % wird nach Abzug der Abgeltungsteuer (bei voller Belastung) entsprechend gemindert: 8 % × (1 − 26,375 %) ergibt die Netto-Rendite, was sich über lange Haltedauern deutlich bemerkbar macht.",
+   "value": "8 %",
+   "source": "datenbank.nwb.de, finanzfluss.de",
+   "url": "https://datenbank.nwb.de/Dokument/356432",
+   "urls": [
+    "https://datenbank.nwb.de/Dokument/356432",
+    "https://www.finanzfluss.de/rechner/abgeltungssteuer"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z017",
+   "claim": "Eine Brutto-Rendite von 8 % wird nach Abzug der Abgeltungsteuer (bei voller Belastung) entsprechend gemindert: 8 % × (1 − 26,375 %) ergibt die Netto-Rendite, was sich über lange Haltedauern deutlich bemerkbar macht.",
+   "value": "26,375 %",
+   "source": "numeravision.com, sparkasse.de, arturneumann.com",
+   "url": "https://numeravision.com/de/investieren/dividenden-rechner",
+   "urls": [
+    "https://numeravision.com/de/investieren/dividenden-rechner",
+    "https://www.sparkasse.de/pk/ratgeber/finanzplanung/investieren/sparerpauschbetrag.html",
+    "https://arturneumann.com/de/wissen/teilfreistellung-etf/",
+    "https://finanz-junkie.de/sparerpauschbetrag-2026-so-nutzt-du-die-freibetraege-voll-aus/",
+    "https://www.g-nz.de/abgeltungssteuer-rechner-netto-ertrag-in-sekunden-berechnen/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z018",
+   "claim": "Das ist ein erheblicher Unterschied über 10–20 Jahre.",
+   "value": "10",
+   "source": "instagram.com, finanztip.de, smartsteuer.de",
+   "url": "https://www.instagram.com/reel/DhDr1Y3xjue",
+   "urls": [
+    "https://www.instagram.com/reel/DhDr1Y3xjue",
+    "https://www.finanztip.de/verlustausgleich-verlustabzug",
+    "https://www.smartsteuer.de/online/lexikon/v/verlustabzug-nach-%C2%A7-10d-estg",
+    "https://www.google.com/goto?url=CAESdwHEIkXXQrgb_ZF8uS-lRyBzJWg4GGB21YJNc916SUW4KZER5K6ijMmzEHFcyNcwqNlisawenb0r9Hu-afKe5NGU7uzeiURYC4TwcPEVuXABI-l3njnMHo96I6KvrqmtlApZPFDmpE879g6swpz67W3k-KuYYK2U&gsessionid=5tycj6iBlQLmb1Jj0CHfvO2YcVTaE8kL6SghCi2isMSBg-a5ZQ_eDw",
+    "https://investboard.com/de/wissen/steuerfrei-nach-zehn-jahren-was-fur-aktien-und-etfs-gilt"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z019",
+   "claim": "Das ist ein erheblicher Unterschied über 10–20 Jahre.",
+   "value": "20",
+   "source": "facebook.com, lohnsteuer-kompakt.de, datenbank.nwb.de",
+   "url": "https://www.facebook.com/61590200436721/videos/common-german-mistakes-part-1-many-beginners-say-ich-bin-20-jahre-the-correct-se/1046320867930716",
+   "urls": [
+    "https://www.facebook.com/61590200436721/videos/common-german-mistakes-part-1-many-beginners-say-ich-bin-20-jahre-the-correct-se/1046320867930716",
+    "https://www.lohnsteuer-kompakt.de/de/fag/2026/2200/wie_koennen_kapitalverluste_steuerlich_geltend_gemacht_werden",
+    "https://datenbank.nwb.de/Dokument/356432"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:42:03Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}

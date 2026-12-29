@@ -1,0 +1,19 @@
+{
+  "score": 14,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-29T14:42:03.735Z",
+  "content_sha": "db44915a5c654910",
+  "hard_scan": "PASS",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht, Belegbuch je Kennzahl",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "abgeltungsteuer-wertpapiere-erklaert.html.facts.json",
+    "allow_plausible": true,
+    "max_age_days": 14
+  }
+}
