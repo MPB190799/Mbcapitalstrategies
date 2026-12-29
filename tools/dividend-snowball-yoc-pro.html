@@ -446,7 +446,7 @@
           <tbody id="tableBody"></tbody>
         </table>
       </div>
-      <p style="margin-top:0.75rem;font-size:0.78rem;color:var(--text-dim);">Keine Anlageberatung. Reinvest zum Kaufkurs berechnet.</p>
+      <p style="margin-top:0.75rem;font-size:0.78rem;color:var(--text-dim);">Keine Anlageberatung. Annahme: Der Kurs steigt im gleichen Tempo wie die Dividende, die Marktrendite bleibt also gleich.</p>
     </div>
   </div>
   <!-- AFFILIATE -->
@@ -520,24 +520,24 @@
         <tr>
           <td>5 % Wachstum, kein Reinvest</td>
           <td>5,89 %</td>
-          <td>9,60 %</td>
-          <td>15,64 %</td>
-          <td>2,7×</td>
+          <td>9,14 %</td>
+          <td>14,88 %</td>
+          <td>2,5×</td>
         </tr>
         <tr class="highlight-row">
           <td>5 % Wachstum + 100 % Reinvest</td>
           <td>5,89 %</td>
-          <td>13,2 %</td>
-          <td>30,5 %</td>
-          <td>5,2×</td>
+          <td>15,3 %</td>
+          <td>44,2 %</td>
+          <td>7,5×</td>
         </tr>
       </tbody>
     </table>
-    <p style="font-size:0.8rem;color:var(--text-dim);">Basis: Kaufkurs 25 €, 200 Aktien, 2 € Startdividende (8 % brutto / 5,89 % netto). Näherungswerte.</p>
+    <p style="font-size:0.8rem;color:var(--text-dim);">Basis: Kaufkurs 25 €, 200 Aktien, 2 € Startdividende (8 % brutto / 5,89 % netto). Jahr 10 und 20 = Nettodividende des jeweiligen Jahres, der Kurs steigt mit der Dividende.</p>
 
     <p>
-      <strong>Der Snowball-Faktor von 5,2×</strong> bedeutet: Nach 20 Jahren erhältst du
-      mehr als das Fünffache deines ursprünglichen Netto-YOC –
+      <strong>Der Snowball-Faktor von 7,5×</strong> bedeutet: Nach 20 Jahren erhältst du
+      mehr als das Siebenfache deines ursprünglichen Netto-YOC –
       ohne einen Cent neue Einzahlung, nur durch Wachstum und Reinvest.
     </p>
   </section>
@@ -676,8 +676,8 @@
     </p>
     <p style="color:var(--text-muted);line-height:1.8;margin-bottom:16px;">
       Beispiel: Du kaufst 100 Aktien von Main Street Capital zu 40 € mit 3,30 € Dividende je Aktie
-      (YOC Start: 8,25 %). Bei 5 % Dividendenwachstum und 80 % Reinvest nach Steuer wächst dein
-      YOC nach 20 Jahren auf über 22 % – auf deinen Kaufpreis von 40 €, nicht auf den dann
+      (YOC Start: 8,25 % brutto, 6,07 % netto). Bei 5 % Dividendenwachstum und 80 % Reinvest nach Steuer wächst dein
+      Netto-YOC im 20. Jahr auf rund 38 % – auf deinen Kaufpreis von 40 €, nicht auf den dann
       wahrscheinlich höheren Börsenkurs.
     </p>
 
@@ -798,6 +798,7 @@ function runSnowball() {
 
   let cumNet = 0;
   let lastNet = 0;
+  let price = buyPrice; // Kurs waechst mit der Dividende, Marktrendite bleibt konstant (Fix 29.12.2026)
   let doubledYear = null;
   let doubleYOC = initYOC * 2;
 
@@ -810,9 +811,10 @@ function runSnowball() {
     const gross    = divPS * numShares;
     const net      = gross * (1 - taxRate);
     const reinvAmt = net * reinvestPct;
-    const newShares= reinvAmt / buyPrice;
+    const newShares= reinvAmt / price;
     numShares += newShares;
     divPS     *= (1 + growth);
+    price     *= (1 + growth);
     cumNet    += net;
     lastNet    = net;
 

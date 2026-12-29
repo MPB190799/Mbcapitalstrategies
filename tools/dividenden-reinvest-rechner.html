@@ -23,7 +23,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="de_DE">
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Dividenden Reinvest Rechner: 5.000€ → 13.000€ in 20J" />
+  <meta name="twitter:title" content="Dividenden Reinvest Rechner: 5.000€ → 15.700€ in 20J" />
   <meta name="twitter:description" content="Dividenden Reinvestment Rechner: Zinseszins durch Dividenden-Reinvest berechnen. Mit Jahrestabelle & Steuer. Kostenlos & ohne Anmeldung. Jetzt berechnen!" />
   <meta name="twitter:image" content="https://mbcapitalstrategies.com/assets/og-dividenden.jpg" />
   <meta name="author" content="Marco Bozem" />
@@ -505,7 +505,7 @@
 
     <div class="formula-box">
       Kapital(n) = Startkapital × (1 + Nettodividendenrendite)ⁿ
-      <small>Beispiel: 10.000 € × (1 + 0,0589)²⁰ = 31.200 € netto (bei 8 % Rendite, 26,375 % Steuer)</small>
+      <small>Beispiel: 10.000 € × (1 + 0,0589)²⁰ = 31.400 € netto (bei 8 % Rendite, 26,375 % Steuer)</small>
     </div>
 
     <div class="example-box">
@@ -514,7 +514,7 @@
         Du investierst einmalig <strong>10.000 €</strong> in ein Portfolio mit
         <strong>8 % Dividendenrendite</strong> und reinvestierst alle Dividenden
         – brutto ohne Steuer: nach 20 Jahren <strong>46.600 €</strong>.
-        Netto nach Abgeltungssteuer (26,375 %): <strong>31.200 €</strong>.
+        Netto nach Abgeltungssteuer (26,375 %): <strong>31.400 €</strong>.
         Immer noch mehr als das 3-fache – ohne eine einzige zusätzliche Einzahlung.
       </p>
     </div>
@@ -596,7 +596,7 @@
           <td>Ohne Reinvest (Entnahme)</td>
           <td>10.000 € (unverändert)</td>
           <td>10.000 € (unverändert)</td>
-          <td>~14.800 € (netto, 20 J.)</td>
+          <td>~11.800 € (netto, 20 J.)</td>
         </tr>
         <tr>
           <td>Mit Reinvest (brutto)</td>
@@ -606,8 +606,8 @@
         </tr>
         <tr class="highlight-row">
           <td>Mit Reinvest (netto, 26,375 %)</td>
-          <td>~17.800 €</td>
-          <td>~31.200 €</td>
+          <td>~17.700 €</td>
+          <td>~31.400 €</td>
           <td>im Depot thesauriert</td>
         </tr>
       </tbody>
@@ -617,7 +617,7 @@
     <p>
       <strong>Fazit:</strong> Wer 20 Jahre lang Dividenden entnimmt, hat am Ende
       10.000 € Kapital + kumulierte Ausschüttungen.
-      Wer reinvestiert, hat fast <strong>das 3-fache Kapital</strong> im Depot –
+      Wer reinvestiert, hat rund <strong>das 3-fache Kapital</strong> im Depot –
       das dann seinerseits deutlich höhere Dividenden produziert.
     </p>
   </section>
@@ -888,11 +888,12 @@ function calcDRIP() {
   const milestones = new Set([5, 10, 15, 20, 25, 30]);
 
   for (let i = 1; i <= years; i++) {
-    const grossDiv  = capitalGross * yldRaw;
-    const netDiv    = capitalNet   * netYld;
-    const taxPaid   = grossDiv * taxRate;
+    // Steuer faellt nur auf die Dividende des tatsaechlich vorhandenen Kapitals an (Fix 29.12.2026)
+    const grossDiv  = (useTax ? capitalNet : capitalGross) * yldRaw;
+    const taxPaid   = useTax ? grossDiv * taxRate : 0;
+    const netDiv    = grossDiv - taxPaid;
 
-    capitalGross += grossDiv;
+    capitalGross += capitalGross * yldRaw;
     capitalNet   += netDiv;
     cumReinvest  += netDiv;
     cumTax       += taxPaid;

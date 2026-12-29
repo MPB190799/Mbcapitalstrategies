@@ -543,7 +543,7 @@ addEventListener("load",function(){setTimeout(l,6000)})})();</script>
         Enbridge erhöht die Ausschüttung historisch um ca. <strong>3 % p.a.</strong>
         Nach 20 Jahren beträgt deine Jahresdividende aus dieser unveränderten Position
         bereits <strong>2.165 €</strong> – ohne Reinvest, ohne Nachkauf.
-        Dazu kommen die Gesamtausschüttungen über 20 Jahre: über <strong>32.000 €</strong>.
+        Dazu kommen die Gesamtausschüttungen über 20 Jahre: über <strong>33.000 €</strong>.
       </p>
     </div>
   </section>
@@ -706,8 +706,8 @@ addEventListener("load",function(){setTimeout(l,6000)})})();</script>
         <tr class="highlight-row">
           <td>Dividende 5 % / 5 % Wachstum</td>
           <td>1.000 €</td>
-          <td>~1.215 € (real +21 %)</td>
-          <td>~1.478 € (real +47 %)</td>
+          <td>~1.212 € (real +21 %)</td>
+          <td>~1.469 € (real +47 %)</td>
         </tr>
       </tbody>
     </table>
@@ -768,7 +768,7 @@ addEventListener("load",function(){setTimeout(l,6000)})})();</script>
     <div style="background:#14120f;border:1px solid rgba(212,175,55,0.3);border-radius:8px;padding:16px 20px;margin:16px 0;font-family:monospace;font-size:1.0rem;color:#D4AF37;text-align:center;">
       DGR (%) = (Dividende<sub>neu</sub> / Dividende<sub>alt</sub> - 1) &times; 100
     </div>
-    <p><strong>Beispiel:</strong> Enbridge zahlt 2024 jährlich 3,77 CAD statt 3,55 CAD (2023) → DGR = (3,77/3,55 − 1) &times; 100 = <strong>6,2 %</strong>. Über 5 Jahre CAGR: (Div<sub>2024</sub>/Div<sub>2019</sub>)^(1/5) − 1.</p>
+    <p><strong>Beispiel:</strong> Enbridge zahlt 2024 jährlich 3,66 CAD statt 3,55 CAD (2023) → DGR = (3,66/3,55 − 1) &times; 100 = <strong>3,1 %</strong>. Über 5 Jahre CAGR: (Div<sub>2024</sub>/Div<sub>2019</sub>)^(1/5) − 1.</p>
 
     <p style="color:#aab3c7;font-size:0.9rem;margin-top:16px;">Marco Bozem, MB Capital Strategies: "Ich nutze den 5-Jahres-CAGR als primäre DGR-Kennzahl — er glättet Sonderdividenden und zeigt das strukturelle Wachstumstempo. Für Shipping-Aktien ist die DGR weniger relevant: dort zählt der FCF-Yield im Zyklus-Hoch."</p>
   </section>
@@ -979,7 +979,7 @@ function calcGrowth() {
 
   const dN = d0 * Math.pow(1 + g, n);
   let total = 0;
-  for (let t = 0; t < n; t++) total += d0 * Math.pow(1 + g, t);
+  for (let t = 1; t <= n; t++) total += d0 * Math.pow(1 + g, t);
 
   const wachstumFaktor = ((dN / d0 - 1) * 100).toFixed(1);
   const realDN = dN / Math.pow(1 + inf, n);
@@ -993,7 +993,7 @@ function calcGrowth() {
   for (let t = 1; t <= n; t++) {
     const div = d0 * Math.pow(1 + g, t);
     const realDiv = div / Math.pow(1 + inf, t);
-    const cumulative = (() => { let s = 0; for (let i = 0; i < t; i++) s += d0 * Math.pow(1+g,i); return s; })();
+    const cumulative = (() => { let s = 0; for (let i = 1; i <= t; i++) s += d0 * Math.pow(1+g,i); return s; })();
     const barPct = Math.round((div / maxDiv) * 100);
     const isMilestone = milestones.has(t);
     const rowClass = t === n ? "freedom" : (isMilestone ? "milestone" : "");
@@ -1175,7 +1175,7 @@ document.addEventListener("keydown", e => { if (e.key === "Enter") calcGrowth();
       "name": "Was zeigt ein Dividendenwachstumsrechner?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Der Dividendenwachstumsrechner projiziert, wie sich deine Dividendenzahlungen mit der Zeit entwickeln — bei konstantem Dividendenwachstum und Reinvestition (DRIP). Eingabe: Startinvestition, aktuelle Rendite, jährliches Dividendenwachstum, Anlagezeitraum. Ergebnis: Jahres-Dividende in 5, 10, 20 Jahren + YOC-Entwicklung."
+        "text": "Der Dividendenwachstumsrechner projiziert, wie sich deine Dividendenzahlungen mit der Zeit entwickeln — bei konstantem Dividendenwachstum, ohne Wiederanlage. Eingabe: aktuelle Jahresdividende, jährliches Dividendenwachstum, Zeitraum und Inflation. Ergebnis: Dividende je Jahr, Kaufkraft und Gesamtausschüttung."
       }
     },
     {
