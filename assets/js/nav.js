@@ -858,3 +858,4 @@
   else verdrahten();
 }());
 ;(function(){/* Partner-Klicks ohne Cookies, 29.12.2026 */var s=document.createElement('script');s.src='/assets/js/klick.js';s.async=true;document.head.appendChild(s);}());
+;(function(){/* InvestingPro-Rabattphase, 29.12.2026 */var s=document.createElement('script');s.src='/assets/js/investingpro-aktion.js';s.async=true;document.head.appendChild(s);}());
