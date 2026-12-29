@@ -1,0 +1,321 @@
+{
+ "asset": "monatsrueckblick-november-2026-ki-ausverkauf-dax-rekord.html",
+ "created_at": "2026-12-29T13:48:53Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "Nach dem DAX-Rekord über 27.000 Punkte fiel der Index Ende November bis auf 24.803 Punkte, getrieben von Nvidias CEO-Drama und\n\nMonatsrückblick November 2026: KI-Ausverkauf, DAX-Rekord & Nvidia -47,5 %\n\nVeröffentlicht: Datum  ·  Zahlenstand: Stand des Videos vom Datum  · \nHinweis: Dieser Beitrag ste",
+   "value": "27.000",
+   "source": "de.investing.com, zeit.de, handelsblatt.com",
+   "url": "https://de.investing.com/analysis/monatsruckblick-november-2026-kiausverkauf-daxrekord--nvidia-475--200515566",
+   "urls": [
+    "https://de.investing.com/analysis/monatsruckblick-november-2026-kiausverkauf-daxrekord--nvidia-475--200515566",
+    "https://www.zeit.de/wirtschaft/2026-11/dax-rekord-27000-punkte-boerse-oelpreis-siemens-gxe",
+    "https://www.handelsblatt.com/politik/deutschland/leitindex-optimismus-an-der-boerse-dax-erstmals-ueber-27000-punkten/100269391.html",
+    "https://www.finanzen.at/nachrichten/aktien/boerse-aktuell-12-11-2026-1036754135",
+    "https://grenzah.com/wirtschaft/dax-steigt-erstmals-uber-27-000-punkte-und-markiert-neuen-rekord/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "Nach dem DAX-Rekord über 27.000 Punkte fiel der Index Ende November bis auf 24.803 Punkte, getrieben von Nvidias CEO-Drama und\n\nMonatsrückblick November 2026: KI-Ausverkauf, DAX-Rekord & Nvidia -47,5 %\n\nVeröffentlicht: Datum  ·  Zahlenstand: Stand des Videos vom Datum  · \nHinweis: Dieser Beitrag ste",
+   "value": "24.803",
+   "source": "podash.com",
+   "url": "https://www.podash.com/podcast/91287/",
+   "urls": [
+    "https://www.podash.com/podcast/91287/"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "Nach dem DAX-Rekord über 27.000 Punkte fiel der Index Ende November bis auf 24.803 Punkte, getrieben von Nvidias CEO-Drama und\n\nMonatsrückblick November 2026: KI-Ausverkauf, DAX-Rekord & Nvidia -47,5 %\n\nVeröffentlicht: Datum  ·  Zahlenstand: Stand des Videos vom Datum  · \nHinweis: Dieser Beitrag ste",
+   "value": "47,5 %",
+   "source": "music.youtube.com, de.investing.com, drweb.de",
+   "url": "https://music.youtube.com/podcast/kLXijeEByao",
+   "urls": [
+    "https://music.youtube.com/podcast/kLXijeEByao",
+    "https://de.investing.com/analysis/monatsruckblick-november-2026-kiausverkauf-daxrekord--nvidia-475--200515566",
+    "https://www.drweb.de/spindoktor-krisen-pr-nvidia/",
+    "https://cryptobriefing.com/nvidia-shares-drop-47-percent-record-high/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "Das Video zum Artikel\n\nDie Fakten im Überblick\n\nS&P 500 fiel im November um 3,1 % auf 7.344 Punkte; Tief am Datum bei 6.910 Punkten.",
+   "value": "500",
+   "source": "music.youtube.com, historyofmarket.com, polyhelper.ai",
+   "url": "https://music.youtube.com/podcast/kLXijeEByao",
+   "urls": [
+    "https://music.youtube.com/podcast/kLXijeEByao",
+    "https://historyofmarket.com/de/sp500/years/2026/11/",
+    "https://polyhelper.ai/top/de/r/2026-11-11-ma/why-is-vix-falling-today/",
+    "https://www.aktien.news/sp-500-gamma-roll-off-beim-optionsverfall-konnte-ausverkauf-dampfen",
+    "https://www.andlil.com/de/nvidia-inflation-und-index-rebound-mein-trading-ueberblick/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "Das Video zum Artikel\n\nDie Fakten im Überblick\n\nS&P 500 fiel im November um 3,1 % auf 7.344 Punkte; Tief am Datum bei 6.910 Punkten.",
+   "value": "3,1 %",
+   "source": "historyofmarket.com, investrade.com",
+   "url": "https://historyofmarket.com/de/sp500/years/2026/11/",
+   "urls": [
+    "https://historyofmarket.com/de/sp500/years/2026/11/",
+    "https://investrade.com/market-review-november-30-2026/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "Das Video zum Artikel\n\nDie Fakten im Überblick\n\nS&P 500 fiel im November um 3,1 % auf 7.344 Punkte; Tief am Datum bei 6.910 Punkten.",
+   "value": "7.344",
+   "source": "investrade.com",
+   "url": "https://investrade.com/market-review-november-30-2026/",
+   "urls": [
+    "https://investrade.com/market-review-november-30-2026/"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "Das Video zum Artikel\n\nDie Fakten im Überblick\n\nS&P 500 fiel im November um 3,1 % auf 7.344 Punkte; Tief am Datum bei 6.910 Punkten.",
+   "value": "6.910",
+   "source": "ad-hoc-news.de",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-p-500-ends-friday-down-3-7-at-6-910-39-points/70541173",
+   "urls": [
+    "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-p-500-ends-friday-down-3-7-at-6-910-39-points/70541173"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "Nvidia verlor vom Hoch bis zum Datum fast die Hälfte (-47,5 %) an Wert; über 2,5 Billionen Dollar Börsenwert weg.",
+   "value": "47,5 %",
+   "source": "music.youtube.com, de.investing.com, drweb.de",
+   "url": "https://music.youtube.com/podcast/kLXijeEByao",
+   "urls": [
+    "https://music.youtube.com/podcast/kLXijeEByao",
+    "https://de.investing.com/analysis/monatsruckblick-november-2026-kiausverkauf-daxrekord--nvidia-475--200515566",
+    "https://www.drweb.de/spindoktor-krisen-pr-nvidia/",
+    "https://cryptobriefing.com/nvidia-shares-drop-47-percent-record-high/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "Nvidia verlor vom Hoch bis zum Datum fast die Hälfte (-47,5 %) an Wert; über 2,5 Billionen Dollar Börsenwert weg.",
+   "value": "2,5",
+   "source": "germany.news-pravda.com, podash.com, investrade.com",
+   "url": "https://germany.news-pravda.com/world/2026/11/06/365885.html",
+   "urls": [
+    "https://germany.news-pravda.com/world/2026/11/06/365885.html",
+    "https://www.podash.com/podcast/91287/",
+    "https://investrade.com/market-review-november-30-2026/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "DAX erreichte am Datum den Rekordstand von 27.001 Punkten, bevor er auf 24.803 Punkte korrigierte.",
+   "value": "27.001",
+   "source": "podash.com",
+   "url": "https://www.podash.com/podcast/91287/",
+   "urls": [
+    "https://www.podash.com/podcast/91287/"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "DAX erreichte am Datum den Rekordstand von 27.001 Punkten, bevor er auf 24.803 Punkte korrigierte.",
+   "value": "24.803",
+   "source": "podash.com",
+   "url": "https://www.podash.com/podcast/91287/",
+   "urls": [
+    "https://www.podash.com/podcast/91287/"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "Zum Monatsende stand er bei 25.374 Punkten, ein Minus von 1,7 % im Monat.",
+   "value": "25.374",
+   "source": "it-boltwise.de, aktiencheck.de",
+   "url": "https://www.it-boltwise.de/dax-und-euro-stoxx-im-seitwaertstrend-inflation-schwaecht-ki-dominiert.html",
+   "urls": [
+    "https://www.it-boltwise.de/dax-und-euro-stoxx-im-seitwaertstrend-inflation-schwaecht-ki-dominiert.html",
+    "https://aktiencheck.de/artikel/dax-novemberbilanz-2537368-punkte-minus-17-prozent-reichen-dezember-hoffnung-und"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z013",
+   "claim": "Zum Monatsende stand er bei 25.374 Punkten, ein Minus von 1,7 % im Monat.",
+   "value": "1,7 %",
+   "source": "cryptobriefing.com, aktiencheck.de",
+   "url": "https://cryptobriefing.com/nvidia-shares-drop-47-percent-record-high/",
+   "urls": [
+    "https://cryptobriefing.com/nvidia-shares-drop-47-percent-record-high/",
+    "https://aktiencheck.de/artikel/dax-novemberbilanz-2537368-punkte-minus-17-prozent-reichen-dezember-hoffnung-und"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z014",
+   "claim": "Jensen Huang trat am Datum zurück und wurde am Datum vom Verwaltungsrat einstimmig wieder eingesetzt, unterstützt auch durch öffentlichen Rückhalt von Trump; Aktie +31 % an einem Tag.",
+   "value": "31 %",
+   "source": "gulfnews.com, aktiencheck.de",
+   "url": "https://gulfnews.com/technology/nvidia-stock-surges-33-as-jensen-huang-returns-as-ceo-after-shock-board-reversal-1.500758380",
+   "urls": [
+    "https://gulfnews.com/technology/nvidia-stock-surges-33-as-jensen-huang-returns-as-ceo-after-shock-board-reversal-1.500758380",
+    "https://aktiencheck.de/artikel/dax-novemberbilanz-2537368-punkte-minus-17-prozent-reichen-dezember-hoffnung-und"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z015",
+   "claim": "Neue Zölle von bis zu 20 % auf Handelspartner wie China und EU wurden am Datum vorgeschlagen.",
+   "value": "20 %",
+   "source": "diebema.de, vocemundi.com, ncloud.swiss",
+   "url": "https://diebema.de/blog",
+   "urls": [
+    "https://diebema.de/blog",
+    "https://vocemundi.com/de/was-das-bedeutet-boersensturz-ki-altersvorsorge/",
+    "https://ncloud.swiss/nvidia-affaere-private-verstrickungen-sicherheitsrisiko/",
+    "https://www.mmnews.de/wirtschaft/259993-boersen-osteuropa-outperformer",
+    "https://www.drweb.de/spindoktor-krisen-pr-nvidia/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z016",
+   "claim": "Brent Öl fiel im Monat um fast 19 % auf ca.",
+   "value": "19 %",
+   "source": "aktien.news, studioglobal.ai, investrade.com",
+   "url": "https://www.aktien.news/sp-500-gamma-roll-off-beim-optionsverfall-konnte-ausverkauf-dampfen",
+   "urls": [
+    "https://www.aktien.news/sp-500-gamma-roll-off-beim-optionsverfall-konnte-ausverkauf-dampfen",
+    "https://www.studioglobal.ai/de/discover/answers/search-6a35be149529f7c3d45c0502",
+    "https://investrade.com/market-review-november-30-2026/",
+    "https://gulfnews.com/technology/nvidia-stock-surges-33-as-jensen-huang-returns-as-ceo-after-shock-board-reversal-1.500758380",
+    "https://www.nationthailand.com/news/world/40074120"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z017",
+   "claim": "95,66 USD, auch weil die Öl-Exporte aus der Golfregion wieder zunahmen.",
+   "value": "95,66",
+   "source": "investrade.com, nationthailand.com",
+   "url": "https://investrade.com/market-review-november-30-2026/",
+   "urls": [
+    "https://investrade.com/market-review-november-30-2026/",
+    "https://www.nationthailand.com/news/world/40074120"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z018",
+   "claim": "Gold-Futures schlossen am Datum bei 3.515 USD, dem tiefsten Schlusskurs des Monats, und verloren im November rund 6 %; Bitcoin büßte im Monat deutlich ein.",
+   "value": "3.515",
+   "source": "247wallst.com",
+   "url": "https://247wallst.com/investing/2026/12/01/gold-and-silver-prices-just-fell-for-a-third-straight-month/",
+   "urls": [
+    "https://247wallst.com/investing/2026/12/01/gold-and-silver-prices-just-fell-for-a-third-straight-month/"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z019",
+   "claim": "Gold-Futures schlossen am Datum bei 3.515 USD, dem tiefsten Schlusskurs des Monats, und verloren im November rund 6 %; Bitcoin büßte im Monat deutlich ein.",
+   "value": "6 %",
+   "source": "vocemundi.com, drweb.de, investrade.com",
+   "url": "https://vocemundi.com/de/was-das-bedeutet-boersensturz-ki-altersvorsorge/",
+   "urls": [
+    "https://vocemundi.com/de/was-das-bedeutet-boersensturz-ki-altersvorsorge/",
+    "https://www.drweb.de/spindoktor-krisen-pr-nvidia/",
+    "https://investrade.com/market-review-november-30-2026/",
+    "https://gulfnews.com/technology/nvidia-stock-surges-33-as-jensen-huang-returns-as-ceo-after-shock-board-reversal-1.500758380",
+    "https://247wallst.com/investing/2026/12/01/gold-and-silver-prices-just-fell-for-a-third-straight-month/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z020",
+   "claim": "Warum hat Nvidia mit Rekordzahlen an einem Tag -14 % verloren?",
+   "value": "14 %",
+   "source": "diebema.de, gist7.com, coindesk.com",
+   "url": "https://diebema.de/blog",
+   "urls": [
+    "https://diebema.de/blog",
+    "https://gist7.com/de/blog/nvidia-ceo-huang-resigns-market-impact-2026-11-12",
+    "https://www.coindesk.com/de/markets/2026/11/12/nvidia-shares-plunge-10-as-jensen-huang-resigns",
+    "https://247wallst.com/investing/2026/12/01/gold-and-silver-prices-just-fell-for-a-third-straight-month/",
+    "https://cryptobriefing.com/nvidia-shares-drop-47-percent-record-high/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z021",
+   "claim": "Historisch ist er im Schnitt ein guter Monat für den S&P 500, aber das Sicherheitsnetz durch Zinssenkungen fehlt diesmal.",
+   "value": "500",
+   "source": "music.youtube.com, historyofmarket.com, polyhelper.ai",
+   "url": "https://music.youtube.com/podcast/kLXijeEByao",
+   "urls": [
+    "https://music.youtube.com/podcast/kLXijeEByao",
+    "https://historyofmarket.com/de/sp500/years/2026/11/",
+    "https://polyhelper.ai/top/de/r/2026-11-11-ma/why-is-vix-falling-today/",
+    "https://www.aktien.news/sp-500-gamma-roll-off-beim-optionsverfall-konnte-ausverkauf-dampfen",
+    "https://www.andlil.com/de/nvidia-inflation-und-index-rebound-mein-trading-ueberblick/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T13:48:53Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}

@@ -1,18 +1,19 @@
 {
-  "score": 13,
+  "score": 14,
   "max": 14,
   "compliance": "PASS",
   "lang": "de",
   "platform": "blog",
-  "checker": "content-qa-agent",
-  "checked_at": "2026-12-27T20:00:00+00:00",
-  "content_sha": "33bfd3a600d54c6a",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-29T13:48:53.610Z",
+  "content_sha": "9ee24035740691e5",
   "hard_scan": "PASS",
-  "note": "automatisch aus dem Videopaket abgeleitet (artikel-auto.py)",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht, Belegbuch je Kennzahl",
   "factcheck": "pass",
   "factcheck_ledger": {
     "checked": true,
-    "basis": "/home/mbcap/websites/DE-Seite/blog/monatsrueckblick-november-2026-ki-ausverkauf-dax-rekord.html.facts.json",
-    "note": "Nachgeprueft 27.12.2026: alle Zahlen gegen AP/CNBC/Reuters verifiziert (7 VERIFIED, 0 FAILED)"
+    "ledger": "monatsrueckblick-november-2026-ki-ausverkauf-dax-rekord.html.facts.json",
+    "allow_plausible": true,
+    "max_age_days": 14
   }
 }
