@@ -1,0 +1,155 @@
+{
+ "asset": "wacc-gewichteter-kapitalkosten-satz.html",
+ "created_at": "2026-12-29T14:32:17Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "70 % (frei gewählt, illustrativ)\n\nFremdkapitalquote\n\n30 %\n\nEigenkapitalkosten (r_e)\n\n10 %\n\nFremdkapitalkosten (r_d)\n\n4 %\n\nSteuersatz\n\n30 %\n\nWACC\n\n0,7 × 10 % + 0,3 × 4 % × (1 − 0,3) = 7,84 %\n\nDer steuerliche Vorteil der Fremdkapitalzinsen (Zinsen sind absetzbar) senkt den effektiven WACC — der genaue",
+   "value": "70 %",
+   "source": "bafin.de",
+   "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2017/rs_1711_hinweise_anlage_sicherungsvermoegen_va.html",
+   "urls": [
+    "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Rundschreiben/2017/rs_1711_hinweise_anlage_sicherungsvermoegen_va.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "70 % (frei gewählt, illustrativ)\n\nFremdkapitalquote\n\n30 %\n\nEigenkapitalkosten (r_e)\n\n10 %\n\nFremdkapitalkosten (r_d)\n\n4 %\n\nSteuersatz\n\n30 %\n\nWACC\n\n0,7 × 10 % + 0,3 × 4 % × (1 − 0,3) = 7,84 %\n\nDer steuerliche Vorteil der Fremdkapitalzinsen (Zinsen sind absetzbar) senkt den effektiven WACC — der genaue",
+   "value": "30 %",
+   "source": "fsv.uni-jena.de, google.com",
+   "url": "https://www.fsv.uni-jena.de/fsvmedia/81631/thema42021.pdf",
+   "urls": [
+    "https://www.fsv.uni-jena.de/fsvmedia/81631/thema42021.pdf",
+    "https://www.google.com/goto?url=CAESYwHEIkXX8i6IocHVDjXXudJ2YaShDBgJWNhD1QUKQpI1vT2QXFTWs5StM3D9E7d1Icm2ORx9Q-cK0JhFF9yx5Gqw8PsW2Gn5izyWAkUfUYmvw0fgOamxU47Yi-CTs3fJQfPDcw&gsessionid=n4Z5pTe4QikB_LUx9ck4oAdOyPbeX1syVnnjHJZWTAxk7FOKgFPrkw"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "70 % (frei gewählt, illustrativ)\n\nFremdkapitalquote\n\n30 %\n\nEigenkapitalkosten (r_e)\n\n10 %\n\nFremdkapitalkosten (r_d)\n\n4 %\n\nSteuersatz\n\n30 %\n\nWACC\n\n0,7 × 10 % + 0,3 × 4 % × (1 − 0,3) = 7,84 %\n\nDer steuerliche Vorteil der Fremdkapitalzinsen (Zinsen sind absetzbar) senkt den effektiven WACC — der genaue",
+   "value": "10 %",
+   "source": "symbolab.com, e-control.at, fsv.uni-jena.de",
+   "url": "https://www.symbolab.com/popular-algebra/algebra-377742",
+   "urls": [
+    "https://www.symbolab.com/popular-algebra/algebra-377742",
+    "https://www.e-control.at/documents/1785851/1811582/02_3_Gutachten+WACC+%281%29.pdf/d63ecd59-4f58-a87c-8bc0-50d5b038f4af?t=1668673987435",
+    "https://www.fsv.uni-jena.de/fsvmedia/81631/thema42021.pdf",
+    "https://www.google.com/goto?url=CAESYwHEIkXX8i6IocHVDjXXudJ2YaShDBgJWNhD1QUKQpI1vT2QXFTWs5StM3D9E7d1Icm2ORx9Q-cK0JhFF9yx5Gqw8PsW2Gn5izyWAkUfUYmvw0fgOamxU47Yi-CTs3fJQfPDcw&gsessionid=n4Z5pTe4QikB_LUx9ck4oAdOyPbeX1syVnnjHJZWTAxk7FOKgFPrkw",
+    "https://www.hs-merseburg.de/fileadmin/Extra/Hagenloch/Lehre/Grundidee_SHV.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "70 % (frei gewählt, illustrativ)\n\nFremdkapitalquote\n\n30 %\n\nEigenkapitalkosten (r_e)\n\n10 %\n\nFremdkapitalkosten (r_d)\n\n4 %\n\nSteuersatz\n\n30 %\n\nWACC\n\n0,7 × 10 % + 0,3 × 4 % × (1 − 0,3) = 7,84 %\n\nDer steuerliche Vorteil der Fremdkapitalzinsen (Zinsen sind absetzbar) senkt den effektiven WACC — der genaue",
+   "value": "4 %",
+   "source": "metricgate.com, de.khanacademy.org, google.com",
+   "url": "https://metricgate.com/calculator/de/cost-of-equity",
+   "urls": [
+    "https://metricgate.com/calculator/de/cost-of-equity",
+    "https://de.khanacademy.org/economics-finance-domain/core-finance/interest-tutorial/present-value/v/present-value-4-and-discounted-cash-flow",
+    "https://www.google.com/goto?url=CAESYwHEIkXX8i6IocHVDjXXudJ2YaShDBgJWNhD1QUKQpI1vT2QXFTWs5StM3D9E7d1Icm2ORx9Q-cK0JhFF9yx5Gqw8PsW2Gn5izyWAkUfUYmvw0fgOamxU47Yi-CTs3fJQfPDcw&gsessionid=n4Z5pTe4QikB_LUx9ck4oAdOyPbeX1syVnnjHJZWTAxk7FOKgFPrkw"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "70 % (frei gewählt, illustrativ)\n\nFremdkapitalquote\n\n30 %\n\nEigenkapitalkosten (r_e)\n\n10 %\n\nFremdkapitalkosten (r_d)\n\n4 %\n\nSteuersatz\n\n30 %\n\nWACC\n\n0,7 × 10 % + 0,3 × 4 % × (1 − 0,3) = 7,84 %\n\nDer steuerliche Vorteil der Fremdkapitalzinsen (Zinsen sind absetzbar) senkt den effektiven WACC — der genaue",
+   "value": "0,7",
+   "source": "symbolab.com",
+   "url": "https://www.symbolab.com/popular-algebra/algebra-377742",
+   "urls": [
+    "https://www.symbolab.com/popular-algebra/algebra-377742"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "70 % (frei gewählt, illustrativ)\n\nFremdkapitalquote\n\n30 %\n\nEigenkapitalkosten (r_e)\n\n10 %\n\nFremdkapitalkosten (r_d)\n\n4 %\n\nSteuersatz\n\n30 %\n\nWACC\n\n0,7 × 10 % + 0,3 × 4 % × (1 − 0,3) = 7,84 %\n\nDer steuerliche Vorteil der Fremdkapitalzinsen (Zinsen sind absetzbar) senkt den effektiven WACC — der genaue",
+   "value": "0,3",
+   "source": "symbolab.com",
+   "url": "https://www.symbolab.com/popular-algebra/algebra-377742",
+   "urls": [
+    "https://www.symbolab.com/popular-algebra/algebra-377742"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "70 % (frei gewählt, illustrativ)\n\nFremdkapitalquote\n\n30 %\n\nEigenkapitalkosten (r_e)\n\n10 %\n\nFremdkapitalkosten (r_d)\n\n4 %\n\nSteuersatz\n\n30 %\n\nWACC\n\n0,7 × 10 % + 0,3 × 4 % × (1 − 0,3) = 7,84 %\n\nDer steuerliche Vorteil der Fremdkapitalzinsen (Zinsen sind absetzbar) senkt den effektiven WACC — der genaue",
+   "value": "7,84 %",
+   "source": "google.com",
+   "url": "https://www.google.com/goto?url=CAESYwHEIkXX8i6IocHVDjXXudJ2YaShDBgJWNhD1QUKQpI1vT2QXFTWs5StM3D9E7d1Icm2ORx9Q-cK0JhFF9yx5Gqw8PsW2Gn5izyWAkUfUYmvw0fgOamxU47Yi-CTs3fJQfPDcw&gsessionid=n4Z5pTe4QikB_LUx9ck4oAdOyPbeX1syVnnjHJZWTAxk7FOKgFPrkw",
+   "urls": [
+    "https://www.google.com/goto?url=CAESYwHEIkXX8i6IocHVDjXXudJ2YaShDBgJWNhD1QUKQpI1vT2QXFTWs5StM3D9E7d1Icm2ORx9Q-cK0JhFF9yx5Gqw8PsW2Gn5izyWAkUfUYmvw0fgOamxU47Yi-CTs3fJQfPDcw&gsessionid=n4Z5pTe4QikB_LUx9ck4oAdOyPbeX1syVnnjHJZWTAxk7FOKgFPrkw"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "Warum 1 % im WACC so viel ausmacht\n\nIm DCF-Bewertungsmodell wird jeder zukünftige Cashflow mit dem WACC abgezinst.",
+   "value": "1 %",
+   "source": "nachfolge.de, datafuji.com, e-control.at",
+   "url": "https://nachfolge.de/unternehmenswert/wacc",
+   "urls": [
+    "https://nachfolge.de/unternehmenswert/wacc",
+    "https://www.datafuji.com/de/tools/wacc-berechnen",
+    "https://www.e-control.at/documents/1785851/1811582/02_3_Gutachten+WACC+%281%29.pdf/d63ecd59-4f58-a87c-8bc0-50d5b038f4af?t=1668673987435",
+    "https://www.nextlevel.college/glossar-2/wacc-(weighted-average-cost-of-capital)",
+    "https://viaquanta.de/wissenswertes/boersenlexikon/eigenkapitalkosten"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "Ein Beispiel: Bei einem 10-Jahres-Horizont führt schon ein um einen Prozentpunkt höherer WACC zu einem spürbar niedrigeren Barwert des Cashflows – der exakte Unterschied hängt von der Höhe des Cashflows und des Zinssatzes ab.",
+   "value": "10",
+   "source": "symbolab.com, e-control.at, fsv.uni-jena.de",
+   "url": "https://www.symbolab.com/popular-algebra/algebra-377742",
+   "urls": [
+    "https://www.symbolab.com/popular-algebra/algebra-377742",
+    "https://www.e-control.at/documents/1785851/1811582/02_3_Gutachten+WACC+%281%29.pdf/d63ecd59-4f58-a87c-8bc0-50d5b038f4af?t=1668673987435",
+    "https://www.fsv.uni-jena.de/fsvmedia/81631/thema42021.pdf",
+    "https://www.google.com/goto?url=CAESYwHEIkXX8i6IocHVDjXXudJ2YaShDBgJWNhD1QUKQpI1vT2QXFTWs5StM3D9E7d1Icm2ORx9Q-cK0JhFF9yx5Gqw8PsW2Gn5izyWAkUfUYmvw0fgOamxU47Yi-CTs3fJQfPDcw&gsessionid=n4Z5pTe4QikB_LUx9ck4oAdOyPbeX1syVnnjHJZWTAxk7FOKgFPrkw",
+    "https://www.hs-merseburg.de/fileadmin/Extra/Hagenloch/Lehre/Grundidee_SHV.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "Mein Take\n\nBei zyklischen Unternehmen nutze ich einen konservativen WACC — typischerweise 1–2 % über dem, was eine einfache Beta-Berechnung ergibt.",
+   "value": "2 %",
+   "source": "symbolab.com, nextlevel.college, viaquanta.de",
+   "url": "https://www.symbolab.com/popular-algebra/algebra-377742",
+   "urls": [
+    "https://www.symbolab.com/popular-algebra/algebra-377742",
+    "https://www.nextlevel.college/glossar-2/wacc-(weighted-average-cost-of-capital)",
+    "https://viaquanta.de/wissenswertes/boersenlexikon/eigenkapitalkosten",
+    "https://www.google.com/goto?url=CAESYwHEIkXX8i6IocHVDjXXudJ2YaShDBgJWNhD1QUKQpI1vT2QXFTWs5StM3D9E7d1Icm2ORx9Q-cK0JhFF9yx5Gqw8PsW2Gn5izyWAkUfUYmvw0fgOamxU47Yi-CTs3fJQfPDcw&gsessionid=n4Z5pTe4QikB_LUx9ck4oAdOyPbeX1syVnnjHJZWTAxk7FOKgFPrkw"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:32:17Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}

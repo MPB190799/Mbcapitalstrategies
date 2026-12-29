@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#0c0b09">
+
+  <title>WACC erklärt: der richtige Zinssatz für die Bewertung</title>
+  <meta name="description" content="Der WACC (Weighted Average Cost of Capital) ist der gewichtete Kapitalkosten-Satz aus Eigen- und Fremdkapital. Rechenbeispiel + warum er für DCF-Bewertungen zentral ist.">
+  <meta name="author" content="Marco Bozem">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="canonical" href="https://mbcapitalstrategies.com/blog/wacc-gewichteter-kapitalkosten-satz.html">
+  <link rel="alternate" hreflang="de" href="https://mbcapitalstrategies.com/blog/wacc-gewichteter-kapitalkosten-satz.html">
+  <link rel="alternate" hreflang="x-default" href="https://mbcapitalstrategies.com/blog/wacc-gewichteter-kapitalkosten-satz.html">
+  <meta property="og:title" content="WACC erklärt: der richtige Zinssatz für die Bewertung">
+  <meta property="og:description" content="Der WACC ist der gewichtete Kapitalkosten-Satz aus Eigen- und Fremdkapital. Rechenbeispiel + warum er für DCF-Bewertungen zentral ist.">
+  <meta property="og:image" content="https://mbcapitalstrategies.com/assets/og-dividenden.jpg">
+  <meta property="og:url" content="https://mbcapitalstrategies.com/blog/wacc-gewichteter-kapitalkosten-satz.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="MB Capital Strategies">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WACC erklärt: der richtige Zinssatz für die Bewertung">
+  <meta name="twitter:description" content="Der WACC ist der gewichtete Kapitalkosten-Satz aus Eigen- und Fremdkapital. Rechenbeispiel + warum er für DCF-Bewertungen zentral ist.">
+
+  <style>
+    :root{--gold:#d4af37;--bg:#0c0b09;--bg-soft:#151310;--text:#f0f1f5;--text-muted:#9aa0b8;--radius:16px}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:'Outfit',system-ui,sans-serif;line-height:1.7;overflow-x:hidden}
+    h1{font-size:clamp(1.8rem,4.5vw,2.8rem);font-weight:800;color:var(--gold);margin:0 0 18px;line-height:1.1;letter-spacing:-0.02em}
+    h2{font-size:1.4rem;font-weight:700;color:var(--gold);margin:36px 0 14px}
+    p{margin:0 0 16px}
+    a{color:var(--gold);text-decoration:none}
+    .news-box{background:#151310;border-left:3px solid var(--gold);border-radius:0 12px 12px 0;padding:20px 24px;margin:24px 0}
+    .news-box h3{margin:0 0 12px;font-size:.95rem;text-transform:uppercase;letter-spacing:.04em;color:var(--gold)}
+    .factbox{background:#12181f;border:1px solid rgba(212,175,55,.3);border-radius:10px;padding:18px 22px;margin:28px 0}
+    .factbox h4{color:var(--gold);margin:0 0 12px;font-size:.95rem;text-transform:uppercase;letter-spacing:.04em}
+    .factbox table{width:100%;border-collapse:collapse;font-size:.9rem}
+    .factbox td{padding:7px 10px;border-bottom:1px solid rgba(255,255,255,.06);color:#ccc}
+    .factbox td:first-child{font-weight:600;color:#fff;width:40%}
+    .cta-box{background:#151310;padding:22px;border-radius:12px;border:1px solid rgba(212,175,55,.35);margin:40px 0}
+    .cta-btn{display:inline-block;padding:12px 18px;background:#d4af37;color:#000;font-weight:700;border-radius:8px;text-decoration:none}
+    .breadcrumbs{max-width:900px;margin:0 auto;padding:16px 24px 0;font-size:.85rem;color:var(--text-muted)}
+    .breadcrumbs a{color:var(--text-muted)}
+    .disclaimer{max-width:900px;margin:32px auto;padding:20px 24px;background:#12181f;border-radius:10px;font-size:.85rem;color:var(--text-muted)}
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "WACC erklärt: der richtige Zinssatz für die Bewertung",
+    "description": "Der WACC ist der gewichtete Kapitalkosten-Satz aus Eigen- und Fremdkapital.",
+    "author": {"@type": "Person", "name": "Marco Bozem"},
+    "publisher": {"@type": "Organization", "name": "MB Capital Strategies", "url": "https://mbcapitalstrategies.com"},
+    "datePublished": "2026-12-27",
+    "mainEntityOfPage": "https://mbcapitalstrategies.com/blog/wacc-gewichteter-kapitalkosten-satz.html"
+  }
+  </script>
+<script>window.mbLoadGA=window.mbLoadGA||function(){if(document.querySelector('script[src*="googletagmanager.com/gtag/js"]'))return;var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id=G-J1NWEPPKNE";document.head.appendChild(s);};/* DSGVO 03.12.2026: Google Analytics erst nach Einwilligung laden */try{if(localStorage.getItem("mbcs_consent_v1")==="granted")window.mbLoadGA();}catch(e){}</script>
+</head>
+<body style="background:#0c0b09;color:#f0f1f5;font-family:'Outfit',system-ui,sans-serif;line-height:1.7;margin:0">
+
+  <nav style="position:sticky;top:0;z-index:100;background:rgba(12,11,9,.94);backdrop-filter:blur(20px);border-bottom:1px solid rgba(212,175,55,.1)">
+    <div style="max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:center;justify-content:space-between;height:60px">
+      <a href="/" style="display:flex;align-items:center;gap:10px;text-decoration:none"><span style="color:#d4af37;font-weight:700;font-size:.9rem;letter-spacing:.02em">MB CAPITAL STRATEGIES</span></a>
+    </div>
+  </nav>
+
+  <div class="breadcrumbs">
+    <a href="/">Startseite</a> › <a href="/blog/">Blog</a> › WACC
+  </div>
+
+  <header style="max-width:900px;margin:0 auto;padding:40px 24px 0">
+    <h1>WACC: der richtige Zinssatz für die Bewertung</h1>
+    <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px">
+      <img src="/marco.webp" alt="Marco Bozem" width="48" height="48" style="border-radius:50%;border:2px solid #d4af37" loading="lazy">
+      <div>
+        <p style="margin:0;font-weight:600;color:#fff">Marco Bozem</p>
+        <p style="margin:0;font-size:.85rem;color:#9aa0b8">27. Dezember 2026 · 4 Min. Lesezeit</p>
+      </div>
+    </div>
+    <div class="news-box">
+      <h3>Das Wichtigste in 3 Sätzen</h3>
+      <p><strong>Formel:</strong> WACC = (Eigenkapitalquote × Eigenkapitalkosten) + (Fremdkapitalquote × Fremdkapitalkosten × (1 − Steuersatz)).</p>
+      <p><strong>Warum er wichtig ist:</strong> Der WACC ist der Diskontierungszinssatz im DCF. Ein Fehler von 1 % im WACC kann die Bewertung um 10–15 % verschieben.</p>
+      <p><strong>Mein Take:</strong> Bei zyklischen Unternehmen wie Shipping und Mining ist der WACC besonders heikel — die Kapitalkosten schwanken mit dem Zyklus. Ich nutze einen konservativen, zykluskorrigierten Wert.</p>
+    </div>
+  </header>
+
+  <div style="max-width:900px;margin:0 auto;padding:24px">
+
+    <!-- Video Embed -->
+    <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:12px;margin:16px 0 28px"><iframe src="https://www.youtube-nocookie.com/embed/GyvgOLKzIvo" title="WACC: der richtige Zinssatz für die Bewertung" loading="lazy" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+
+    <h2>Was der WACC misst</h2>
+    <p>Der Weighted Average Cost of Capital ist die durchschnittliche Kosten, die ein Unternehmen für seine Finanzierung zahlt. Er gewichtet die Eigenkapitalkosten und die Fremdkapitalkosten nach deren Anteil an der Gesamtfinanzierung.</p>
+    <p>Warum „gewichteter"? Weil ein Unternehmen nicht nur mit Eigenkapital finanziert ist. Die Gläubiger verlangen Zinsen, die Aktionäre verlangen eine Rendite. Der WACC bringt beides auf einen gemeinsamen Nenner.</p>
+
+    <h2>Rechenbeispiel</h2>
+    <div class="factbox">
+      <h4>WACC-Berechnung</h4>
+      <table>
+        <tr><td>Eigenkapitalquote (rein hypothetischer Beispielwert zur Illustration, kein belegter Marktwert)</td><td>hier z. B. 70 % (frei gewählt, illustrativ)</td></tr>
+        <tr><td>Fremdkapitalquote</td><td>30 %</td></tr>
+        <tr><td>Eigenkapitalkosten (r_e)</td><td>10 %</td></tr>
+        <tr><td>Fremdkapitalkosten (r_d)</td><td>4 %</td></tr>
+        <tr><td>Steuersatz</td><td>30 %</td></tr>
+        <tr><td>WACC</td><td>0,7 × 10 % + 0,3 × 4 % × (1 − 0,3) = <strong>7,84 %</strong></td></tr>
+      </table>
+    </div>
+
+    <p>Der steuerliche Vorteil der Fremdkapitalzinsen (Zinsen sind absetzbar) senkt den effektiven WACC — der genaue Effekt hängt von der konkreten Kapitalstruktur und dem jeweiligen Steuersatz ab. Das ist ein wichtiger Punkt: Mit zunehmender Verschuldung sinkt der WACC zunächst — steigt aber ab einem bestimmten Verschuldungsgrad wieder an, da Fremd- und Eigenkapitalkosten wegen des höheren Ausfallrisikos zunehmen.</p>
+
+    <h2>Warum 1 % im WACC so viel ausmacht</h2>
+    <p>Im DCF-Bewertungsmodell wird jeder zukünftige Cashflow mit dem WACC abgezinst. Ein niedrigerer WACC bedeutet: Die zukünftigen Cashflows werden weniger stark abgezinst → höherer Unternehmenswert.</p>
+    <p>Ein Beispiel: Bei einem 10-Jahres-Horizont führt schon ein um einen Prozentpunkt höherer WACC zu einem spürbar niedrigeren Barwert des Cashflows – der exakte Unterschied hängt von der Höhe des Cashflows und des Zinssatzes ab. Das ist ein erheblicher Bewertungsunterschied, der allein aus der Wahl des Diskontierungszinssatzes resultiert.</p>
+
+    <h2>Typische Fehler bei der WACC-Bestimmung</h2>
+    <p><strong>1. Eigenkapitalkosten zu niedrig ansetzen:</strong> Viele nutzen den risikofreien Zins + einen kleinen Risikoaufschlag. Bei zyklischen Unternehmen wie Shipping oder Mining ist das zu optimistisch. Der Beta-Faktor schwankt stark mit dem Zyklus.</p>
+    <p><strong>2. Steuereffekt ignorieren:</strong> Die Zinsen sind absetzbar, das senkt den effektiven Fremdkapitalkosten-Anteil. Wer das weglässt, überschätzt den WACC.</p>
+    <p><strong>3. Markt- statt Buchwerte nutzen:</strong> Der WACC sollte auf Marktwerten basieren, nicht auf Buchwerten. Die Marktkapitalisierung ist der relevante Wert für die Eigenkapitalquote.</p>
+
+    <h2>Mein Take</h2>
+    <p>Bei zyklischen Unternehmen nutze ich einen konservativen WACC — typischerweise 1–2 % über dem, was eine einfache Beta-Berechnung ergibt. Warum? Weil der Beta-Faktor in der Aufwärtsphase niedrig ist (hohe Gewinne, niedrige Volatilität) und in der Abwärtsphase hoch. Ein zykluskorrigierter Wert gibt ein realistischeres Bild.</p>
+    <p>Der WACC ist keine exakte Wissenschaft — aber er ist der wichtigste Hebel im DCF. Wenn du den WACC falsch setzt, ist die restliche Bewertung egal.</p>
+
+    <!-- mb-sources -->
+
+    <aside class="mb-sources" aria-label="Quellen &amp; Primärdaten">
+
+    <h2>Quellen &amp; Primärdaten</h2>
+
+    <p>Primärquellen für die WACC-Formel, Kapitalstruktur-Benchmarks und Rechenbeispiele — zum Nachprüfen:</p>
+
+    <ul><li><a href="https://www.bhp.com/investors" target="_blank" rel="noopener noreferrer">BHP – Investor Relations (Kapitalstruktur)</a></li><li><a href="https://www.frontlineplc.cy/investor-relations/" target="_blank" rel="noopener noreferrer">Frontline – Investor Relations</a></li></ul>
+
+    </aside>
+
+      <h3 style="margin:0 0 12px;color:#d4af37">Mehr zu Bewertungs-Methoden</h3>
+      <p style="margin:0 0 16px;color:#ccc">Im MB Earnings Insider zeige ich jede Woche, wie ich die relevanten Kennzahlen für die Bewertung nutze — mit konkreten Zahlen und meiner Einschätzung.</p>
+      <a href="/insider/?src=de-wacc" class="cta-btn">Zum MB Earnings Insider →</a>
+    </div>
+
+    <div class="disclaimer">
+      <p style="margin:0 0 8px"><strong style="color:#d4af37">Hinweis:</strong> Dieser Artikel dient ausschließlich Informationszwecken und stellt keine Anlageberatung dar. Alle Angaben ohne Gewähr. Investieren Sie nur Geld, dessen Verlust Sie sich leisten können.</p>
+      <p style="margin:0"><strong style="color:#d4af37">Quellen:</strong> Formel und Rechenbeispiele basieren auf standardisierten Finanzkennzahlen. Die Interpretation ist meine eigene Analyse.</p>
+    </div>
+
+  </div>
+  <p class="footer-bmc" style="margin:14px 0 0;font-size:.85em;opacity:.85;text-align:center">☕ Wenn dir die Analysen helfen, kannst du sie hier unterstützen: <a href="https://buymeacoffee.com/mbcapitalstrategies" target="_blank" rel="noopener" style="color:#d4af37">buymeacoffee.com/mbcapitalstrategies</a></p>
+
+</body>
+</html>
