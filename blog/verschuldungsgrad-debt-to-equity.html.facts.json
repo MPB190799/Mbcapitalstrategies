@@ -1,0 +1,177 @@
+{
+ "asset": "verschuldungsgrad-debt-to-equity.html",
+ "created_at": "2026-12-29T14:39:37Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "Ein Wert von 0,6 heißt: Das Unternehmen finanziert sich mit deutlich mehr Eigenkapital als Schulden — gerechnet als Schuldenanteil am Gesamtkapital (0,6 ÷ (1+0,6)) überwiegt das Eigenkapital klar.",
+   "value": "0,6",
+   "source": "canvena.cy",
+   "url": "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+   "urls": [
+    "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "nachgerechnet: 300 ÷ 500 = 0,6 (Quelle belegt eine Eingangszahl)"
+  },
+  {
+   "id": "z002",
+   "claim": "Ein Wert von 3,0 heißt: Auf jeden Euro Eigenkapital kommen drei Euro Schulden.",
+   "value": "3,0",
+   "source": "canvena.cy",
+   "url": "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+   "urls": [
+    "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "Rechenbeispiel\n\nBilanz-Check\n\nEigenkapital\n\n500 Mio.",
+   "value": "500 Mio",
+   "source": "lbbw.de",
+   "url": "https://www.lbbw.de/artikel/news-und-einschaetzungen/kmd-hohe-nervositaet-bei-tech-aktien_anq69okq5i_d.html",
+   "urls": [
+    "https://www.lbbw.de/artikel/news-und-einschaetzungen/kmd-hohe-nervositaet-bei-tech-aktien_anq69okq5i_d.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "€\n\nFremdkapital (langfr.)\n\n300 Mio.",
+   "value": "300 Mio",
+   "source": "canvena.cy",
+   "url": "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+   "urls": [
+    "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "€\n\nDebt-to-Equity\n\n300 ÷ 500 = 0,6\n\nBedeutung\n\nSolide Bilanz — Eigenkapital überwiegt die Fremdfinanzierung\n\nSektorabhängige Benchmarks\n\nNicht jeder Sektor verträgt dieselbe Verschuldung.",
+   "value": "300",
+   "source": "canvena.cy",
+   "url": "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+   "urls": [
+    "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "€\n\nDebt-to-Equity\n\n300 ÷ 500 = 0,6\n\nBedeutung\n\nSolide Bilanz — Eigenkapital überwiegt die Fremdfinanzierung\n\nSektorabhängige Benchmarks\n\nNicht jeder Sektor verträgt dieselbe Verschuldung.",
+   "value": "500",
+   "source": "lbbw.de",
+   "url": "https://www.lbbw.de/artikel/news-und-einschaetzungen/kmd-hohe-nervositaet-bei-tech-aktien_anq69okq5i_d.html",
+   "urls": [
+    "https://www.lbbw.de/artikel/news-und-einschaetzungen/kmd-hohe-nervositaet-bei-tech-aktien_anq69okq5i_d.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "€\n\nDebt-to-Equity\n\n300 ÷ 500 = 0,6\n\nBedeutung\n\nSolide Bilanz — Eigenkapital überwiegt die Fremdfinanzierung\n\nSektorabhängige Benchmarks\n\nNicht jeder Sektor verträgt dieselbe Verschuldung.",
+   "value": "0,6",
+   "source": "canvena.cy",
+   "url": "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+   "urls": [
+    "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "nachgerechnet: 300 ÷ 500 = 0,6 (Quelle belegt eine Eingangszahl)"
+  },
+  {
+   "id": "z008",
+   "claim": "Cashflow deckt Zinsen locker: Wenn die Interest Coverage Ratio (EBIT geteilt durch Zinsaufwand) über 3x liegt, kann das Unternehmen seine Zinslast mehrfach aus dem operativen Ergebnis decken — ein Zeichen tragbarer Verschuldung.",
+   "value": "3x",
+   "source": "eib.org, destatis.de, allvest.de",
+   "url": "https://www.eib.org/de/podcasts/capital-adequacy-for-dummies",
+   "urls": [
+    "https://www.eib.org/de/podcasts/capital-adequacy-for-dummies",
+    "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Einkommen-Konsum-Lebensbedingungen/Vermoegen-Schulden/_inhalt.html",
+    "https://www.allvest.de/cmp/magazin/die-fuenf-haeufigsten-fehler-bei-der-kapitalanlage",
+    "https://www.test.de/Anlagefehler-vermeiden-Anlagestrategie-optimieren-6312987-0/?srsltid=AY6E963hSrhoc895hG592cNNh49NPSSNj0c93Yolbe-4cLXpnjElMu4M",
+    "https://aktiencheck.de/artikel/bilanz-lesen-so-erkennen-sie-ueberschuldete-unternehmen-fuenf-kennzahlen-die-in"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "Ein Unternehmen mit 2,0 D/E aber 5x Interest Coverage ist sicherer als eines mit 1,0 D/E und nur 1,5x Coverage.",
+   "value": "2,0",
+   "source": "bajajfinserv.in, canvena.cy, linguee.de",
+   "url": "https://www.bajajfinserv.in/what-is-interest-coverage-ratio",
+   "urls": [
+    "https://www.bajajfinserv.in/what-is-interest-coverage-ratio",
+    "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+    "https://www.linguee.de/deutsch-englisch/uebersetzung/nettoverschuldung+zu+ebitda.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "Ein Unternehmen mit 2,0 D/E aber 5x Interest Coverage ist sicherer als eines mit 1,0 D/E und nur 1,5x Coverage.",
+   "value": "5x",
+   "source": "bundesfinanzhof.de, wirtschaftsdienst.eu, consultingrechner.de",
+   "url": "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202610042",
+   "urls": [
+    "https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202610042",
+    "https://www.wirtschaftsdienst.eu/inhalt/jahr/2015/heft/5/beitrag/schulden-dulden-kredit-geniessen-zur-bestaendigkeit-und-bedeutung-von-budgetdefiziten.html",
+    "https://www.consultingrechner.de/ratgeber/02-36-wie-viel-schulden-kann-mein-unternehmen-tragen",
+    "https://cmdahub.com/education/financials/leverage-solvency-ratios",
+    "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/Expertisen/Staatsverschuldung_wirksam_begrenzen.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "Ein Unternehmen mit 2,0 D/E aber 5x Interest Coverage ist sicherer als eines mit 1,0 D/E und nur 1,5x Coverage.",
+   "value": "1,0",
+   "source": "canvena.cy, iqwig.de",
+   "url": "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+   "urls": [
+    "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+    "https://www.iqwig.de/download/v20-01_zweitmeinung_rapid-report_v1-0.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "Ein Unternehmen mit 2,0 D/E aber 5x Interest Coverage ist sicherer als eines mit 1,0 D/E und nur 1,5x Coverage.",
+   "value": "1,5x",
+   "source": "canvena.cy, geminiq.com, cmdahub.com",
+   "url": "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+   "urls": [
+    "https://canvena.cy/pages/blog/161_bilanzanalyse.html",
+    "https://www.geminiq.com/blog/interest-coverage-ratio-explained",
+    "https://cmdahub.com/education/financials/leverage-solvency-ratios",
+    "https://www.finance-watch.org/understand-finance/guides/die-finanzwelt-verstehen-4-eigenkapital-der-banken-die-ruckkehr-eines-mythos"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-29T14:39:37Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
