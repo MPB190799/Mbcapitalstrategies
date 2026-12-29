@@ -1,6 +1,6 @@
 {
  "asset": "verschuldungsgrad-debt-to-equity.html",
- "created_at": "2026-12-29T14:39:37Z",
+ "created_at": "2026-12-29T14:42:47Z",
  "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
  "claims": [
   {
@@ -13,7 +13,7 @@
     "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "nachgerechnet: 300 ÷ 500 = 0,6 (Quelle belegt eine Eingangszahl)"
   },
   {
@@ -26,7 +26,7 @@
     "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -39,7 +39,7 @@
     "https://www.lbbw.de/artikel/news-und-einschaetzungen/kmd-hohe-nervositaet-bei-tech-aktien_anq69okq5i_d.html"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -52,7 +52,7 @@
     "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -65,7 +65,7 @@
     "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -78,7 +78,7 @@
     "https://www.lbbw.de/artikel/news-und-einschaetzungen/kmd-hohe-nervositaet-bei-tech-aktien_anq69okq5i_d.html"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -91,7 +91,7 @@
     "https://canvena.cy/pages/blog/161_bilanzanalyse.html"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "nachgerechnet: 300 ÷ 500 = 0,6 (Quelle belegt eine Eingangszahl)"
   },
   {
@@ -108,7 +108,7 @@
     "https://aktiencheck.de/artikel/bilanz-lesen-so-erkennen-sie-ueberschuldete-unternehmen-fuenf-kennzahlen-die-in"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -123,7 +123,7 @@
     "https://www.linguee.de/deutsch-englisch/uebersetzung/nettoverschuldung+zu+ebitda.html"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -140,7 +140,7 @@
     "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/Expertisen/Staatsverschuldung_wirksam_begrenzen.pdf"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -154,7 +154,7 @@
     "https://www.iqwig.de/download/v20-01_zweitmeinung_rapid-report_v1-0.pdf"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -170,7 +170,7 @@
     "https://www.finance-watch.org/understand-finance/guides/die-finanzwelt-verstehen-4-eigenkapital-der-banken-die-ruckkehr-eines-mythos"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T14:39:37Z",
+   "checked_at": "2026-12-29T14:42:47Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   }
  ]
