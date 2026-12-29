@@ -1,11 +1,11 @@
 {
  "asset": "monatsrueckblick-november-2026-ki-ausverkauf-dax-rekord.html",
- "created_at": "2026-12-29T13:48:53Z",
+ "created_at": "2026-12-29T13:54:54Z",
  "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
  "claims": [
   {
    "id": "z001",
-   "claim": "Nach dem DAX-Rekord über 27.000 Punkte fiel der Index Ende November bis auf 24.803 Punkte, getrieben von Nvidias CEO-Drama und\n\nMonatsrückblick November 2026: KI-Ausverkauf, DAX-Rekord & Nvidia -47,5 %\n\nVeröffentlicht: Datum  ·  Zahlenstand: Stand des Videos vom Datum  · \nHinweis: Dieser Beitrag ste",
+   "claim": "Nach dem DAX-Rekord über 27.000 Punkte fiel der Index bis zum Datum auf 24.702 Punkte, getrieben von Nvidias CEO-Drama und\n\nMonatsrückblick November 2026: KI-Ausverkauf, DAX-Rekord & Nvidia -47,5 %\n\nVeröffentlicht: Datum  ·  Zahlenstand: Stand des Videos vom Datum  · \nHinweis: Dieser Beitrag stellt ",
    "value": "27.000",
    "source": "de.investing.com, zeit.de, handelsblatt.com",
    "url": "https://de.investing.com/analysis/monatsruckblick-november-2026-kiausverkauf-daxrekord--nvidia-475--200515566",
@@ -17,25 +17,25 @@
     "https://grenzah.com/wirtschaft/dax-steigt-erstmals-uber-27-000-punkte-und-markiert-neuen-rekord/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
    "id": "z002",
-   "claim": "Nach dem DAX-Rekord über 27.000 Punkte fiel der Index Ende November bis auf 24.803 Punkte, getrieben von Nvidias CEO-Drama und\n\nMonatsrückblick November 2026: KI-Ausverkauf, DAX-Rekord & Nvidia -47,5 %\n\nVeröffentlicht: Datum  ·  Zahlenstand: Stand des Videos vom Datum  · \nHinweis: Dieser Beitrag ste",
-   "value": "24.803",
-   "source": "podash.com",
-   "url": "https://www.podash.com/podcast/91287/",
+   "claim": "Nach dem DAX-Rekord über 27.000 Punkte fiel der Index bis zum Datum auf 24.702 Punkte, getrieben von Nvidias CEO-Drama und\n\nMonatsrückblick November 2026: KI-Ausverkauf, DAX-Rekord & Nvidia -47,5 %\n\nVeröffentlicht: Datum  ·  Zahlenstand: Stand des Videos vom Datum  · \nHinweis: Dieser Beitrag stellt ",
+   "value": "24.702",
+   "source": "live.deutsche-boerse.com",
+   "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Flucht-aus-KI-Aktien-belastet-Dax-erneut-598fa257-d44d-4fc1-9390-eb6edf2f0f7f",
    "urls": [
-    "https://www.podash.com/podcast/91287/"
+    "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Flucht-aus-KI-Aktien-belastet-Dax-erneut-598fa257-d44d-4fc1-9390-eb6edf2f0f7f"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
    "id": "z003",
-   "claim": "Nach dem DAX-Rekord über 27.000 Punkte fiel der Index Ende November bis auf 24.803 Punkte, getrieben von Nvidias CEO-Drama und\n\nMonatsrückblick November 2026: KI-Ausverkauf, DAX-Rekord & Nvidia -47,5 %\n\nVeröffentlicht: Datum  ·  Zahlenstand: Stand des Videos vom Datum  · \nHinweis: Dieser Beitrag ste",
+   "claim": "Nach dem DAX-Rekord über 27.000 Punkte fiel der Index bis zum Datum auf 24.702 Punkte, getrieben von Nvidias CEO-Drama und\n\nMonatsrückblick November 2026: KI-Ausverkauf, DAX-Rekord & Nvidia -47,5 %\n\nVeröffentlicht: Datum  ·  Zahlenstand: Stand des Videos vom Datum  · \nHinweis: Dieser Beitrag stellt ",
    "value": "47,5 %",
    "source": "music.youtube.com, de.investing.com, drweb.de",
    "url": "https://music.youtube.com/podcast/kLXijeEByao",
@@ -46,7 +46,7 @@
     "https://cryptobriefing.com/nvidia-shares-drop-47-percent-record-high/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -63,7 +63,7 @@
     "https://www.andlil.com/de/nvidia-inflation-und-index-rebound-mein-trading-ueberblick/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -77,7 +77,7 @@
     "https://investrade.com/market-review-november-30-2026/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -90,7 +90,7 @@
     "https://investrade.com/market-review-november-30-2026/"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -103,7 +103,7 @@
     "https://www.ad-hoc-news.de/boerse/news/marktberichte/s-p-500-ends-friday-down-3-7-at-6-910-39-points/70541173"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -119,7 +119,7 @@
     "https://cryptobriefing.com/nvidia-shares-drop-47-percent-record-high/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -134,12 +134,12 @@
     "https://investrade.com/market-review-november-30-2026/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
    "id": "z010",
-   "claim": "DAX erreichte am Datum den Rekordstand von 27.001 Punkten, bevor er auf 24.803 Punkte korrigierte.",
+   "claim": "DAX erreichte am Datum den Rekordstand von 27.001 Punkten, bevor er bis zum Datum auf 24.702 Punkte (Schlusskurs) korrigierte.",
    "value": "27.001",
    "source": "podash.com",
    "url": "https://www.podash.com/podcast/91287/",
@@ -147,20 +147,20 @@
     "https://www.podash.com/podcast/91287/"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
    "id": "z011",
-   "claim": "DAX erreichte am Datum den Rekordstand von 27.001 Punkten, bevor er auf 24.803 Punkte korrigierte.",
-   "value": "24.803",
-   "source": "podash.com",
-   "url": "https://www.podash.com/podcast/91287/",
+   "claim": "DAX erreichte am Datum den Rekordstand von 27.001 Punkten, bevor er bis zum Datum auf 24.702 Punkte (Schlusskurs) korrigierte.",
+   "value": "24.702",
+   "source": "live.deutsche-boerse.com",
+   "url": "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Flucht-aus-KI-Aktien-belastet-Dax-erneut-598fa257-d44d-4fc1-9390-eb6edf2f0f7f",
    "urls": [
-    "https://www.podash.com/podcast/91287/"
+    "https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Flucht-aus-KI-Aktien-belastet-Dax-erneut-598fa257-d44d-4fc1-9390-eb6edf2f0f7f"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -174,7 +174,7 @@
     "https://aktiencheck.de/artikel/dax-novemberbilanz-2537368-punkte-minus-17-prozent-reichen-dezember-hoffnung-und"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -188,7 +188,7 @@
     "https://aktiencheck.de/artikel/dax-novemberbilanz-2537368-punkte-minus-17-prozent-reichen-dezember-hoffnung-und"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -202,7 +202,7 @@
     "https://aktiencheck.de/artikel/dax-novemberbilanz-2537368-punkte-minus-17-prozent-reichen-dezember-hoffnung-und"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -219,12 +219,12 @@
     "https://www.drweb.de/spindoktor-krisen-pr-nvidia/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
    "id": "z016",
-   "claim": "Brent Öl fiel im Monat um fast 19 % auf ca.",
+   "claim": "Brent Öl fiel im Monat um fast 19 % auf 95,66 USD, auch weil die Öl-Exporte aus der Golfregion wieder zunahmen.",
    "value": "19 %",
    "source": "aktien.news, studioglobal.ai, investrade.com",
    "url": "https://www.aktien.news/sp-500-gamma-roll-off-beim-optionsverfall-konnte-ausverkauf-dampfen",
@@ -236,12 +236,12 @@
     "https://www.nationthailand.com/news/world/40074120"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
    "id": "z017",
-   "claim": "95,66 USD, auch weil die Öl-Exporte aus der Golfregion wieder zunahmen.",
+   "claim": "Brent Öl fiel im Monat um fast 19 % auf 95,66 USD, auch weil die Öl-Exporte aus der Golfregion wieder zunahmen.",
    "value": "95,66",
    "source": "investrade.com, nationthailand.com",
    "url": "https://investrade.com/market-review-november-30-2026/",
@@ -250,12 +250,12 @@
     "https://www.nationthailand.com/news/world/40074120"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
    "id": "z018",
-   "claim": "Gold-Futures schlossen am Datum bei 3.515 USD, dem tiefsten Schlusskurs des Monats, und verloren im November rund 6 %; Bitcoin büßte im Monat deutlich ein.",
+   "claim": "Gold-Futures schlossen am Datum bei 3.515 USD, dem tiefsten Schlusskurs des Monats, und verloren im November rund 6 %; Auch Bitcoin stand im November unter Druck.",
    "value": "3.515",
    "source": "247wallst.com",
    "url": "https://247wallst.com/investing/2026/12/01/gold-and-silver-prices-just-fell-for-a-third-straight-month/",
@@ -263,12 +263,12 @@
     "https://247wallst.com/investing/2026/12/01/gold-and-silver-prices-just-fell-for-a-third-straight-month/"
    ],
    "verdict": "PLAUSIBLE",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
    "id": "z019",
-   "claim": "Gold-Futures schlossen am Datum bei 3.515 USD, dem tiefsten Schlusskurs des Monats, und verloren im November rund 6 %; Bitcoin büßte im Monat deutlich ein.",
+   "claim": "Gold-Futures schlossen am Datum bei 3.515 USD, dem tiefsten Schlusskurs des Monats, und verloren im November rund 6 %; Auch Bitcoin stand im November unter Druck.",
    "value": "6 %",
    "source": "vocemundi.com, drweb.de, investrade.com",
    "url": "https://vocemundi.com/de/was-das-bedeutet-boersensturz-ki-altersvorsorge/",
@@ -280,7 +280,7 @@
     "https://247wallst.com/investing/2026/12/01/gold-and-silver-prices-just-fell-for-a-third-straight-month/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -297,7 +297,7 @@
     "https://cryptobriefing.com/nvidia-shares-drop-47-percent-record-high/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
@@ -314,7 +314,7 @@
     "https://www.andlil.com/de/nvidia-inflation-und-index-rebound-mein-trading-ueberblick/"
    ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-12-29T13:48:53Z",
+   "checked_at": "2026-12-29T13:54:54Z",
    "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   }
  ]
