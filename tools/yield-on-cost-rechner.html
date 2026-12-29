@@ -1302,10 +1302,10 @@
     const cashflow = div * stueck;
     const monatlich = cashflow / 12;
 
-    document.getElementById('res-yoc').textContent = yoc.toFixed(2) + ' %';
-    document.getElementById('res-aktuell-yield').textContent = aktuelleYield ? aktuelleYield.toFixed(2) + ' %' : '—';
-    document.getElementById('res-cashflow').textContent = cashflow.toFixed(2) + ' €';
-    document.getElementById('res-monatlich').textContent = monatlich.toFixed(2) + ' €';
+    document.getElementById('res-yoc').textContent = yoc.toFixed(2).replace('.', ',') + ' %';
+    document.getElementById('res-aktuell-yield').textContent = aktuelleYield ? aktuelleYield.toFixed(2).replace('.', ',') + ' %' : '—';
+    document.getElementById('res-cashflow').textContent = cashflow.toFixed(2).replace('.', ',') + ' €';
+    document.getElementById('res-monatlich').textContent = monatlich.toFixed(2).replace('.', ',') + ' €';
 
     // Bar: YOC im Verhältnis zur aktuellen Rendite
     if (aktuelleYield) {
@@ -1315,11 +1315,11 @@
 
     let txt = '';
     if (yoc >= 10) {
-      txt = `💪 Starker YOC: Dein Kapital erwirtschaftet <strong>${yoc.toFixed(1)} %</strong> auf den Einstandskurs. Das ist ein echter Cashflow-Erfolg.`;
+      txt = `💪 Starker YOC: Dein Kapital erwirtschaftet <strong>${yoc.toFixed(1).replace('.', ',')} %</strong> auf den Einstandskurs. Das ist ein echter Cashflow-Erfolg.`;
     } else if (yoc >= 5) {
-      txt = `✅ Solider YOC: Mit <strong>${yoc.toFixed(1)} %</strong> liegt dein Yield on Cost im guten Bereich für Dividendeninvestoren.`;
+      txt = `✅ Solider YOC: Mit <strong>${yoc.toFixed(1).replace('.', ',')} %</strong> liegt dein Yield on Cost im guten Bereich für Dividendeninvestoren.`;
     } else {
-      txt = `🔍 YOC von <strong>${yoc.toFixed(1)} %</strong> – noch im frühen Bereich. Dividendenwachstum und Reinvestition erhöhen deinen YOC über die Zeit.`;
+      txt = `🔍 YOC von <strong>${yoc.toFixed(1).replace('.', ',')} %</strong> – noch im frühen Bereich. Dividendenwachstum und Reinvestition erhöhen deinen YOC über die Zeit.`;
     }
     document.getElementById('res-text').innerHTML = txt;
 
@@ -1333,9 +1333,9 @@
       var ctaTxt = document.getElementById('yoc-nl-cta-text');
       if (ctaTxt) {
         if (yoc < 8) {
-          ctaTxt.innerHTML = 'Dein YOC liegt bei <strong style="color:#D4AF37;">' + yoc.toFixed(1) + ' %</strong>. Welche Aktien schaffen dir ≥ 8 %? Jeden Sonntag: Marcos Wochenrückblick mit Shipping, Mining &amp; Dividenden-News — kostenlos.';
+          ctaTxt.innerHTML = 'Dein YOC liegt bei <strong style="color:#D4AF37;">' + yoc.toFixed(1).replace('.', ',') + ' %</strong>. Welche Aktien schaffen dir ≥ 8 %? Jeden Sonntag: Marcos Wochenrückblick mit Shipping, Mining &amp; Dividenden-News — kostenlos.';
         } else {
-          ctaTxt.innerHTML = 'Starker YOC von <strong style="color:#D4AF37;">' + yoc.toFixed(1) + ' %</strong>! Auf welche Aktien setzt Marco für YOC ≥ 8 %? Jeden Sonntag: der Wochenrückblick mit Depot-News, Dividenden-Zahlen &amp; Markteinordnung — kostenlos.';
+          ctaTxt.innerHTML = 'Starker YOC von <strong style="color:#D4AF37;">' + yoc.toFixed(1).replace('.', ',') + ' %</strong>! Auf welche Aktien setzt Marco für YOC ≥ 8 %? Jeden Sonntag: der Wochenrückblick mit Depot-News, Dividenden-Zahlen &amp; Markteinordnung — kostenlos.';
         }
       }
       nlCta.style.display = 'block';

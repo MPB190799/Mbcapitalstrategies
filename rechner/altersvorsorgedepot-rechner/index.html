@@ -151,7 +151,7 @@ details.avd-adv .avd-grid { margin-top: 14px; }
       <div class="avd-field"><label for="ret">Rendite p.a. (%)</label><input id="ret" type="number" min="0" max="15" step="0.5" value="7"><small>vor Kosten, z.&nbsp;B. MSCI World langfristig ~7&nbsp;%</small></div>
       <div class="avd-field"><label for="cost">Kosten AV-Depot p.a. (%)</label><input id="cost" type="number" min="0" max="3" step="0.05" value="0.2"><small>Depot + ETF-Kosten (TER)</small></div>
     </div>
-    <label class="avd-check"><input id="bonus" type="checkbox"> Berufseinsteiger-Bonus (einmalig 200 €, Erstabschluss vor dem 25. Geburtstag)</label>
+    <label class="avd-check"><input id="bonus" type="checkbox"> Berufseinsteiger-Bonus (einmalig 200 €, zu Beginn des Beitragsjahres unter 25)</label>
 
     <details class="avd-adv">
       <summary>Erweiterte Annahmen</summary>
@@ -226,14 +226,17 @@ details.avd-adv .avd-grid { margin-top: 14px; }
         <tbody>
           <tr><td>Grundzulage</td><td>50&nbsp;% auf die ersten 360&nbsp;€ + 25&nbsp;% auf 361–1.800&nbsp;€ Eigenbeitrag → max. <strong>540&nbsp;€/Jahr</strong></td></tr>
           <tr><td>Mindesteigenbeitrag</td><td>120&nbsp;€ pro Jahr (10&nbsp;€/Monat)</td></tr>
-          <tr><td>Kinderzulage</td><td>1&nbsp;€ je eingezahltem Euro, max. <strong>300&nbsp;€ pro Kind und Jahr</strong> (bei Kindergeldanspruch)</td></tr>
-          <tr><td>Berufseinsteiger-Bonus</td><td>einmalig 200&nbsp;€ bei Erstabschluss vor dem 25. Geburtstag</td></tr>
+          <tr><td>Kinderzulage</td><td>1&nbsp;€ je eingezahltem Euro, max. <strong>300&nbsp;€ pro Kind und Jahr</strong> (bei Kindergeldanspruch, nur für einen Elternteil)</td></tr>
+          <tr><td>Höchste Einzahlung</td><td>6.840&nbsp;€ pro Jahr und Vertrag (570&nbsp;€/Monat), gefördert werden 1.800&nbsp;€</td></tr>
+          <tr><td>Auszahlung</td><td>frühestens ab 65, spätestens ab 70, davon bis zu 30&nbsp;% auf einmal</td></tr>
+          <tr><td>Kostendeckel</td><td>höchstens 1&nbsp;% Effektivkosten pro Jahr, gilt nur für das Standarddepot</td></tr>
+          <tr><td>Berufseinsteiger-Bonus</td><td>einmalig 200&nbsp;€, wenn du zu Beginn des Beitragsjahres noch keine 25 bist</td></tr>
           <tr><td>Besteuerung</td><td>nachgelagert: Auszahlungen mit persönlichem Steuersatz</td></tr>
-          <tr><td>Start</td><td>01.01.2027</td></tr>
+          <tr><td>Start</td><td>01.01.2027 (Altersvorsorgereformgesetz, BGBl. I 2026 Nr. 156)</td></tr>
         </tbody>
       </table>
     </div>
-    <div class="info-box" style="margin-top:18px"><strong>Was der Rechner bewusst vereinfacht:</strong> Sonderausgabenabzug (Günstigerprüfung) wird nicht berücksichtigt. Die Kinderzulage wird je Kind mit bis zu 300&nbsp;€ angesetzt, solange der Eigenbeitrag reicht. Zulagen werden am Jahresende gutgeschrieben (in der Praxis kommen sie zeitversetzt). Die Steuer wird pauschal auf das gesamte Endkapital gerechnet, nicht über einen Auszahlungsplan. Im freien Depot sind Vorabpauschale und Sparerpauschbetrag nicht berücksichtigt.</div>
+    <div class="info-box" style="margin-top:18px"><strong>Was der Rechner bewusst vereinfacht:</strong> Sonderausgabenabzug (Günstigerprüfung) wird nicht berücksichtigt. Die Kinderzulage wird je Kind mit bis zu 300&nbsp;€ angesetzt, solange der Eigenbeitrag reicht. Zulagen werden am Jahresende gutgeschrieben (in der Praxis kommen sie zeitversetzt). Die Steuer wird pauschal auf das gesamte Endkapital gerechnet, nicht über einen Auszahlungsplan. Voll besteuert wird nur der geförderte Teil, für Beiträge über 1.800&nbsp;€ im Jahr rechnet der Rechner deshalb zu deinen Ungunsten. Im freien Depot sind Vorabpauschale und Sparerpauschbetrag nicht berücksichtigt.</div>
   </section>
 
   <section class="faq-section avd-card">
@@ -246,6 +249,8 @@ details.avd-adv .avd-grid { margin-top: 14px; }
     <p>Ab dem 1. Januar 2027.</p>
     <h3>Wie wird es besteuert?</h3>
     <p>Nachgelagert: In der Ansparphase steuerfrei, im Alter mit deinem persönlichen Einkommensteuersatz.</p>
+    <h3>Was bringt es Dividenden-Anlegern?</h3>
+    <p>Erträge bleiben in der Ansparphase steuerfrei, auch Ausschüttungen. Im freien Depot gehen davon bis zu 26,375&nbsp;% ab, sobald der Sparerpauschbetrag ausgeschöpft ist. Wie stark das beim Wiederanlegen bremst, zeigt der <a href="/tools/dividenden-reinvest-rechner.html">Dividenden-Reinvest-Rechner</a>. Dafür kommst du vor 65 in der Regel nicht an das Geld. Wer von laufenden Dividenden leben will, braucht zusätzlich ein freies Depot.</p>
     <h3>Lohnt es sich gegenüber einem freien ETF-Depot?</h3>
     <p>Bei moderaten Sparraten und Kindern meistens, weil die Förderquote hoch ist. Dafür ist das Geld bis zur Rente gebunden. Prüfe deine Zahlen oben im Vergleich.</p>
   </section>
@@ -329,6 +334,7 @@ const RULES = {
   minOwn: 120,          // Mindesteigenbeitrag p.a.
   tier1: 360, rate1: 0.5,
   tier2: 1800, rate2: 0.25,
+  maxOwn: 6840,         // höchste Einzahlung pro Jahr und Vertrag
   kidMax: 300,          // pro Kind und Jahr, 1:1
   starterBonus: 200,
   abgSt: 0.26375,       // Abgeltungssteuer inkl. Soli
@@ -375,7 +381,7 @@ function simulate(p, costPct, withZulage) {
 function readInputs() {
   const age = num('age', 30), retire = num('retire', 67);
   return {
-    rate: Math.max(0, num('rate', 0)),
+    rate: Math.min(RULES.maxOwn / 12, Math.max(0, num('rate', 0))),
     years: Math.max(1, Math.min(60, Math.round(retire - age))),
     age,
     kids: Math.max(0, Math.round(num('kids', 0))),
@@ -405,7 +411,9 @@ function render() {
   const zYear = grundzulage(annualOwn) + (p.kidYears > 0 ? kinderzulage(annualOwn, p.kids) : 0);
   $('k-year').textContent = annualOwn < RULES.minOwn
     ? 'Hinweis: Unter 120 € Eigenbeitrag pro Jahr gibt es keine Zulage.'
-    : `${p.years} Jahre Ansparphase · Eigenbeitrag ${eur(annualOwn)}/Jahr · Zulage im ersten Jahr ${eur(zYear + (p.bonus ? RULES.starterBonus : 0))}`;
+    : `${p.years} Jahre Ansparphase · Eigenbeitrag ${eur(annualOwn)}/Jahr · Zulage im ersten Jahr ${eur(zYear + (p.bonus ? RULES.starterBonus : 0))}`
+      + (num('rate', 0) * 12 > RULES.maxOwn ? ' · Mehr als 570 €/Monat sind je Vertrag nicht möglich, gerechnet wird mit 570 €.' : '')
+      + (num('retire', 67) < 65 ? ' · Auszahlung in der Regel frühestens ab 65.' : '');
 
   // Vergleich freies ETF-Depot
   const free = simulate(p, p.costFree, false);
