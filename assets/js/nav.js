@@ -612,7 +612,9 @@
           'https://www.youtube.com/@mbcapitalstrategies',
           'https://www.youtube.com/@MBCapitalStrategiesGlobal',
           'https://www.linkedin.com/in/marco-bozem-182173295',
-          'https://www.linkedin.com/company/mb-capital-strategies/'
+          'https://www.linkedin.com/company/mb-capital-strategies/',
+          'https://www.instagram.com/_mbcapitalstrategies_/',
+          'https://www.tiktok.com/@mbcapitalstrategies'
         ]
       },
       'publisher': {
