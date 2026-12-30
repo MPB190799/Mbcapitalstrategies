@@ -27,7 +27,7 @@
   },
   {
    "id": "z002",
-   "claim": "Der Zins liegt bei 11,25 % im Jahr, die Laufzeit endet voraussichtlich im Januar 2027.",
+   "claim": "Der Zins liegt bei 11,25 % im Jahr.",
    "value": "11,25",
    "source": "Marcos Video vom Februar 2026, Untertitel von YouTube (Investitionsdatum 30.1.26, 100 €, 11,25 %)",
    "url": "https://www.youtube.com/watch?v=4bzUrKNVRNk",
@@ -115,6 +115,38 @@
    "urls": [
     "https://p2p-game.com/en/debitum-review/",
     "https://rethink-p2p.de/debitum-erfahrungen/"
+   ]
+  },
+  {
+   "id": "z010",
+   "claim": "Von Privatanlegern aus EU und EWR, also auch aus Deutschland, behält Debitum 5 % Quellensteuer ein.",
+   "value": "5",
+   "source": "Debitum, Hilfeseite zur Besteuerung",
+   "url": "https://debitum.investments/faq/en/articles/13002762-how-is-income-from-investments-taxed",
+   "urls": [
+    "https://debitum.investments/faq/en/articles/13002762-how-is-income-from-investments-taxed"
+   ]
+  },
+  {
+   "id": "z011",
+   "claim": "Ende Februar 2026 betrug die Restlaufzeit noch 10 Monate und 26 Tage, das Ende fällt also voraussichtlich in den Januar 2027.",
+   "value": "10",
+   "source": "Marcos Video vom 24.02.2026, Untertitel von YouTube: Restlaufzeit 10 Monate und 26 Tage",
+   "url": "https://www.youtube.com/watch?v=4bzUrKNVRNk",
+   "urls": [
+    "https://www.youtube.com/watch?v=4bzUrKNVRNk",
+    "https://www.youtube.com/api/timedtext?v=4bzUrKNVRNk&ei=zkU1a8eENK3w6LUPmv7n0Ac&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1798678590&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=B40CF6215587F7B2612F7FC0A862C83A3FFA661A.528E84030F5099E2F677DB1009EE30E634525073&key=yt8&kind=asr&lang=de&fmt=srv1"
+   ]
+  },
+  {
+   "id": "z012",
+   "claim": "Ende Februar 2026 betrug die Restlaufzeit noch 10 Monate und 26 Tage, das Ende fällt also voraussichtlich in den Januar 2027.",
+   "value": "26",
+   "source": "Marcos Video vom 24.02.2026, Untertitel von YouTube: Restlaufzeit 10 Monate und 26 Tage",
+   "url": "https://www.youtube.com/watch?v=4bzUrKNVRNk",
+   "urls": [
+    "https://www.youtube.com/watch?v=4bzUrKNVRNk",
+    "https://www.youtube.com/api/timedtext?v=4bzUrKNVRNk&ei=zkU1a8eENK3w6LUPmv7n0Ac&caps=asr&opi=112496729&xoaf=5&xowf=1&xospf=1&hl=en&ip=0.0.0.0&ipbits=0&expire=1798678590&sparams=ip%2Cipbits%2Cexpire%2Cv%2Cei%2Ccaps%2Copi%2Cxoaf&signature=B40CF6215587F7B2612F7FC0A862C83A3FFA661A.528E84030F5099E2F677DB1009EE30E634525073&key=yt8&kind=asr&lang=de&fmt=srv1"
    ]
   }
  ]
