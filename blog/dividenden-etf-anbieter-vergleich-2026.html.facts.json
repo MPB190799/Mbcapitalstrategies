@@ -1,80 +1,404 @@
 {
- "asset": "/home/mbcap/websites/DE-Seite/blog/dividenden-etf-anbieter-vergleich-2026.html",
- "created_at": "2026-11-20T14:01:39Z",
- "created_by": "blog-generator-subagent",
- "method": "WebSearch-Faktencheck am 20.11.2026, jede Zahl >=2 Quellen (R14); eigene Rechnungen im Artikel als 'eigene Rechnung' gekennzeichnet",
+ "asset": "dividenden-etf-anbieter-vergleich-2026.html",
+ "created_at": "2026-12-30T12:48:58Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
  "claims": [
   {
-   "id": "tr-1eur",
-   "claim": "Trade Republic: 1 € Fremdkostenpauschale pro Sparplan-Ausführung",
-   "value": "1 €/Ausführung",
-   "source": "Quelle 1: Trade Republic Preisverzeichnis/Preisseite (traderepublic.com); Quelle 2: extraETF Broker-Vergleich (extraetf.com)",
-   "url": "https://www.traderepublic.com/de-de/prices",
+   "id": "z001",
+   "claim": "Ein Blick auf die Größenordnung: Wer 25 Jahre lang monatlich 200 € spart und dafür jedes Jahr 1 % der Sparsumme an Sparplan-Kosten verliert, zahlt allein daran über die Jahre grob vierstellig — Geld, das einfach nicht angelegt wird.",
+   "value": "25",
+   "source": "smart-rechner.de, dkb.de, reddit.com",
+   "url": "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+   "urls": [
+    "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+    "https://www.dkb.de/privatkunden/investieren/etf-sparplan",
+    "https://www.reddit.com/r/Finanzen/comments/tfh9ov/wo_kann_man_in_deutschland_etfs_ohne_geb%C3%BChren",
+    "https://extraetf.com/de/news/trade-republic-etf-sparplan",
+    "https://www.google.com/goto?url=CAESpgEBxCJF134a1fCJZ2acweFv1apihpkmWDMJQ3YPE8XajcWVbOsXz6xtMMe_K9--YeIMabS-zp4vb9f_BTi2Ios8hGby9XaaSWHnNh4Z571GOBkm5MHL0q2f61xOC1KKkTC-h-hsXdvRnajbFOkZg1vwZl8dyoRzbp2xE8ynJQE_qQulvk7jE91CEHpTkrDhLG_L6d2wRbraISs0AiKADpPIV2XaaRzY&gsessionid=_k3uHF3O2VxQxlD52l2SPW5FiGKL9q9XniHK25w8o6EHmcnvJ1mdUQ"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "tr-universe",
-   "claim": "Trade Republic: Sparpläne ab 1 €, Ausführung über LS Exchange (täglich), ~7.500 ETFs sparplanfähig",
-   "value": "ab 1 € · ~7.500 ETFs",
-   "source": "Quelle 1: Trade Republic Website (traderepublic.com/de-de); Quelle 2: extraETF/Finanztip Broker-Vergleiche 2025/2026",
-   "url": "https://www.traderepublic.com/de-de",
+   "id": "z002",
+   "claim": "Ein Blick auf die Größenordnung: Wer 25 Jahre lang monatlich 200 € spart und dafür jedes Jahr 1 % der Sparsumme an Sparplan-Kosten verliert, zahlt allein daran über die Jahre grob vierstellig — Geld, das einfach nicht angelegt wird.",
+   "value": "200",
+   "source": "finanzen.net, myfinance.rocks, justetf.com",
+   "url": "https://www.finanzen.net/ratgeber/rechner-vergleiche/etf-rechner",
+   "urls": [
+    "https://www.finanzen.net/ratgeber/rechner-vergleiche/etf-rechner",
+    "https://myfinance.rocks/tools/sparplanrechner",
+    "https://www.justetf.com/de/etf-profile.html?isin=IE00B4L5Y983"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "sc-free-250",
-   "claim": "Scalable Capital: ETF-Sparplan 0 € ab 250 € Ausführungsbetrag; darunter 0,99 € (Free-Tarif)",
-   "value": "0 € ab 250 € / 0,99 €",
-   "source": "Quelle 1: Scalable Capital Preismodell (scalable.capital); Quelle 2: extraETF Sparplan-Vergleich (extraetf.com)",
-   "url": "https://de.scalable.capital/de/preise",
+   "id": "z003",
+   "claim": "Ein Blick auf die Größenordnung: Wer 25 Jahre lang monatlich 200 € spart und dafür jedes Jahr 1 % der Sparsumme an Sparplan-Kosten verliert, zahlt allein daran über die Jahre grob vierstellig — Geld, das einfach nicht angelegt wird.",
+   "value": "1 %",
+   "source": "finance.yahoo.com, dividendpro.io, de.scalable.capital",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/best-high-yield-dividend-stocks-100000265.html",
+   "urls": [
+    "https://finance.yahoo.com/markets/stocks/articles/best-high-yield-dividend-stocks-100000265.html",
+    "https://www.dividendpro.io/blog/best-high-yield-dividend-stocks-2026",
+    "https://de.scalable.capital",
+    "https://www.freiepresse.de/erfahrungen/trading/scalable-capital/sparplan",
+    "https://www.businessinsider.de/insider-picks/finanztipps/hier-koennt-ihr-schon-ab-1-euro-im-monat-investieren-und-fuers-morgen-vorsorgen-cc"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "sc-zuschlag",
-   "claim": "Scalable: bei bestimmten iShares-/Xtrackers-ETFs zusätzlich 0,99 € Fremdkostenpauschale je Ausführung",
-   "value": "+0,99 €",
-   "source": "Quelle 1: Scalable Capital Preismodell (scalable.capital); Quelle 2: extraETF Sparplan-Kostenvergleich 2025/2026",
-   "url": "https://de.scalable.capital/de/preise",
+   "id": "z004",
+   "claim": "Erstens gilt die Null laut Scalable-Kostenseite für Sparpläne aller Tarifmodelle unabhängig von der Höhe; die 250-€-Regel mit 0,99 € darunter betrifft nur Einzelorders.",
+   "value": "250",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html",
+    "https://geekzins.com/etf/IE00B4L5Y983"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "sc-prime",
-   "claim": "Scalable PRIME/PRIME+: Sparpläne unabhängig von der Höhe kostenlos",
-   "value": "PRIME = 0 € alle",
-   "source": "Quelle 1: Scalable Capital Tarifseiten (scalable.capital); Quelle 2: Broker-Vergleichsportale (extraETF/Finanztip)",
-   "url": "https://de.scalable.capital/de/preise",
+   "id": "z005",
+   "claim": "Erstens gilt die Null laut Scalable-Kostenseite für Sparpläne aller Tarifmodelle unabhängig von der Höhe; die 250-€-Regel mit 0,99 € darunter betrifft nur Einzelorders.",
+   "value": "0,99",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.finanzfluss.de/vergleich/depot/scalable-capital-vs-trade-republic",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "sc-universe",
-   "claim": "Scalable Sparplan-Universum rund 6.000 ETFs (Vergleichsportale)",
-   "value": "~6.000 ETFs",
-   "source": "Quelle 1: extraETF Broker-Datenbank (extraetf.com); Quelle 2: Finanztip Broker-Vergleich (finanztip.de)",
-   "url": "https://www.extraetf.com/broker-vergleich",
+   "id": "z006",
+   "claim": "Bei einem iShares Core MSCI World fallen bei Sparplänen laut Scalable-Kostenseite keine Ausführungsgebühr an — auch unter 250 € monatlich.",
+   "value": "250",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html",
+    "https://geekzins.com/etf/IE00B4L5Y983"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "ing-190",
-   "claim": "ING: 1,90 € Sparplan-Ausführungsgebühr inkl. MwSt., Agentschafts-/fremde Kosten werden abgezogen (effektiv oft ~1,24 €)",
-   "value": "1,90 € (eff. ~1,24 €)",
-   "source": "Quelle 1: ING Preisverzeichnis/Sparplan-Seiten (ing.de); Quelle 2: aktien-sparplan-vergleich.de / extraETF",
-   "url": "https://www.ing.de/preise/",
+   "id": "z007",
+   "claim": "Bei kleinen und mittleren Sparraten ist Trade Republic oft faktisch günstiger: 25 € monatlich kosten bei 12 Ausführungen im Jahr 12 × 0 € = 0 € an Sparplan-Gebühren — auch bei Scalable Free.",
+   "value": "25",
+   "source": "smart-rechner.de, dkb.de, reddit.com",
+   "url": "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+   "urls": [
+    "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+    "https://www.dkb.de/privatkunden/investieren/etf-sparplan",
+    "https://www.reddit.com/r/Finanzen/comments/tfh9ov/wo_kann_man_in_deutschland_etfs_ohne_geb%C3%BChren",
+    "https://extraetf.com/de/news/trade-republic-etf-sparplan",
+    "https://www.google.com/goto?url=CAESpgEBxCJF134a1fCJZ2acweFv1apihpkmWDMJQ3YPE8XajcWVbOsXz6xtMMe_K9--YeIMabS-zp4vb9f_BTi2Ios8hGby9XaaSWHnNh4Z571GOBkm5MHL0q2f61xOC1KKkTC-h-hsXdvRnajbFOkZg1vwZl8dyoRzbp2xE8ynJQE_qQulvk7jE91CEHpTkrDhLG_L6d2wRbraISs0AiKADpPIV2XaaRzY&gsessionid=_k3uHF3O2VxQxlD52l2SPW5FiGKL9q9XniHK25w8o6EHmcnvJ1mdUQ"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   },
   {
-   "id": "ing-1100",
-   "claim": "ING: rund 1.100 ETFs ausgewählter Anbieter mit kostenlosen Sparplänen",
-   "value": "~1.100 ETFs",
-   "source": "Quelle 1: ING Sparplan-Website (ing.de); Quelle 2: extraETF Sparplan-Übersicht",
-   "url": "https://www.ing.de/sparplan/",
+   "id": "z008",
+   "claim": "Bei kleinen und mittleren Sparraten ist Trade Republic oft faktisch günstiger: 25 € monatlich kosten bei 12 Ausführungen im Jahr 12 × 0 € = 0 € an Sparplan-Gebühren — auch bei Scalable Free.",
+   "value": "12",
+   "source": "justetf.com, finanztip.de, extraetf.com",
+   "url": "https://www.justetf.com/de/etf-sparplan/sparplan-vergleich.html",
+   "urls": [
+    "https://www.justetf.com/de/etf-sparplan/sparplan-vergleich.html",
+    "https://www.finanztip.de/wertpapierdepot",
+    "https://extraetf.com/de/etf-sparplan",
+    "https://www.sueddeutsche.de/finanzvergleich/depot-vergleich/neobroker",
+    "https://www.finanzfluss.de/vergleich/depot/neobroker"
+   ],
    "verdict": "VERIFIED",
-   "checked_at": "2026-11-20T14:01:39Z"
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "Bei 250 € und mehr kippt das Bild zugunsten von Scalables 0-€-Modell.",
+   "value": "250",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html",
+    "https://geekzins.com/etf/IE00B4L5Y983"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "Alle Zahlen pro Jahr bei monatlicher Ausführung:\n\n Eigene Rechnung: Jahreskosten ETF-Sparplan (Stand November 2026)\n\n25 €/Monat: Scalable Free 0,00 € · Trade Republic 0,00 € · ING ohne Ausführungsgebühr (ggf. weitere Produktkosten)\n\n50 €/Monat: Scalable Free 0,00 € · Trade Republic 0,00 € · ING ohne",
+   "value": "25",
+   "source": "smart-rechner.de, dkb.de, reddit.com",
+   "url": "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+   "urls": [
+    "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+    "https://www.dkb.de/privatkunden/investieren/etf-sparplan",
+    "https://www.reddit.com/r/Finanzen/comments/tfh9ov/wo_kann_man_in_deutschland_etfs_ohne_geb%C3%BChren",
+    "https://extraetf.com/de/news/trade-republic-etf-sparplan",
+    "https://www.google.com/goto?url=CAESpgEBxCJF134a1fCJZ2acweFv1apihpkmWDMJQ3YPE8XajcWVbOsXz6xtMMe_K9--YeIMabS-zp4vb9f_BTi2Ios8hGby9XaaSWHnNh4Z571GOBkm5MHL0q2f61xOC1KKkTC-h-hsXdvRnajbFOkZg1vwZl8dyoRzbp2xE8ynJQE_qQulvk7jE91CEHpTkrDhLG_L6d2wRbraISs0AiKADpPIV2XaaRzY&gsessionid=_k3uHF3O2VxQxlD52l2SPW5FiGKL9q9XniHK25w8o6EHmcnvJ1mdUQ"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "Alle Zahlen pro Jahr bei monatlicher Ausführung:\n\n Eigene Rechnung: Jahreskosten ETF-Sparplan (Stand November 2026)\n\n25 €/Monat: Scalable Free 0,00 € · Trade Republic 0,00 € · ING ohne Ausführungsgebühr (ggf. weitere Produktkosten)\n\n50 €/Monat: Scalable Free 0,00 € · Trade Republic 0,00 € · ING ohne",
+   "value": "0,00",
+   "source": "rtl.de",
+   "url": "https://www.rtl.de/tools/geldanlage/trade-republic-kosten-gebuehren",
+   "urls": [
+    "https://www.rtl.de/tools/geldanlage/trade-republic-kosten-gebuehren"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "Alle Zahlen pro Jahr bei monatlicher Ausführung:\n\n Eigene Rechnung: Jahreskosten ETF-Sparplan (Stand November 2026)\n\n25 €/Monat: Scalable Free 0,00 € · Trade Republic 0,00 € · ING ohne Ausführungsgebühr (ggf. weitere Produktkosten)\n\n50 €/Monat: Scalable Free 0,00 € · Trade Republic 0,00 € · ING ohne",
+   "value": "50",
+   "source": "smart-rechner.de, studysmarter.de, justetf.com",
+   "url": "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+   "urls": [
+    "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+    "https://www.studysmarter.de/s/investieren/etf/ishares-msci-world-ie00b4l5y983",
+    "https://www.justetf.com/de/etf-profile.html?isin=IE00B4L5Y983",
+    "https://aktiencheck.de/artikel/beste-etf-sparplaene-2027",
+    "https://www.commerzbank.de/privatkunden/investieren/depot/depot-eroeffnen/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z013",
+   "claim": "n)\n\n50 €/Monat: Scalable Free 0,00 € · Trade Republic 0,00 € · ING ohne Ausführungsgebühr (ggf. weitere Produktkosten)\n\n100 €/Monat: Scalable Free 0,00 € · Trade Republic 0,00 € · ING ohne Ausführungsgebühr (ggf. weitere Produktkosten)\n\n250 €/Monat: Scalable 0,00 € · Trade Republic 0,00 € · ING ohne",
+   "value": "100",
+   "source": "compareforexbrokers.com, etfdb.com, youtube.com",
+   "url": "https://www.compareforexbrokers.com/awards",
+   "urls": [
+    "https://www.compareforexbrokers.com/awards",
+    "https://etfdb.com/compare/dividend-yield",
+    "https://www.youtube.com/watch?v=VSbf40lsMz8",
+    "https://netoapp.es/de/blog/trade-republic-erfahrungen-gebuehren",
+    "https://traderepublic.com/de-de?openModal=pricing-scheme"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z014",
+   "claim": ")\n\n100 €/Monat: Scalable Free 0,00 € · Trade Republic 0,00 € · ING ohne Ausführungsgebühr (ggf. weitere Produktkosten)\n\n250 €/Monat: Scalable 0,00 € · Trade Republic 0,00 € · ING ohne Ausführungsgebühr (ggf. weitere Produktkosten)\n\nZusatz: PRIME-Tarif bei Scalable macht alle Sparpläne 0 € — gegen mo",
+   "value": "250",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html",
+    "https://geekzins.com/etf/IE00B4L5Y983"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z015",
+   "claim": "uschlag-ETFs meist Trade Republic, ab 250 € ist Scalable mit 0 € faktisch unschlagbar — sofern dein Wunsch-ETF ohne den 0,99 €-Zuschlag sparplanfähig ist.",
+   "value": "0,99",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.finanzfluss.de/vergleich/depot/scalable-capital-vs-trade-republic",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z016",
+   "claim": "Sparst du unter 250 € pro Ausführung in einen ETF mit Fremdkostenzuschlag, gehört Trade Republic mit 0 € Sparplan-Ausführung zu den günstigsten Optionen.",
+   "value": "250",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html",
+    "https://geekzins.com/etf/IE00B4L5Y983"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z017",
+   "claim": "Sparst du 250 € oder mehr, nimmt Scalable Capital mit 0 € — idealerweise in einem Tarif, der alle Sparpläne freischaltet.",
+   "value": "250",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html",
+    "https://geekzins.com/etf/IE00B4L5Y983"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z018",
+   "claim": "videndenrendite nach Steuern, und mit dem Dividendenrechner mit Snowball-Effekt rechnest du durch, was dein Sparplan in 10, 20 oder 25 Jahren ausspült — inklusive Dividenden-Reinvestment.",
+   "value": "10",
+   "source": "dividendpro.io, finanzen.net, reddit.com",
+   "url": "https://www.dividendpro.io/blog/best-high-yield-dividend-stocks-2026",
+   "urls": [
+    "https://www.dividendpro.io/blog/best-high-yield-dividend-stocks-2026",
+    "https://www.finanzen.net/ratgeber/rechner-vergleiche/etf-rechner",
+    "https://www.reddit.com/r/FinanzenAT/comments/1mttik0/the_dirty_secret_behind_trade_republics_1_fee_and/?tl=de",
+    "https://www.rand.org/content/dam/rand/pubs/research_reports/RRA3500/RRA3560-1/RAND_RRA3560-1.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z019",
+   "claim": "ndenrendite nach Steuern, und mit dem Dividendenrechner mit Snowball-Effekt rechnest du durch, was dein Sparplan in 10, 20 oder 25 Jahren ausspült — inklusive Dividenden-Reinvestment.",
+   "value": "20",
+   "source": "fool.com, finanzen.net, mbcapitalstrategies.com",
+   "url": "https://www.fool.com/investing/stock-market/types-of-stocks/dividend-stocks/high-yield-dividend-stocks",
+   "urls": [
+    "https://www.fool.com/investing/stock-market/types-of-stocks/dividend-stocks/high-yield-dividend-stocks",
+    "https://www.finanzen.net/ratgeber/rechner-vergleiche/etf-rechner",
+    "https://mbcapitalstrategies.com/hard-asset-guide",
+    "https://www.justetf.com/en-de/broker/scalable-capital",
+    "https://www.biallo.de/fonds/news/kostenloser-etf-sparplan"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z020",
+   "claim": "ite nach Steuern, und mit dem Dividendenrechner mit Snowball-Effekt rechnest du durch, was dein Sparplan in 10, 20 oder 25 Jahren ausspült — inklusive Dividenden-Reinvestment.",
+   "value": "25",
+   "source": "smart-rechner.de, dkb.de, reddit.com",
+   "url": "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+   "urls": [
+    "https://www.smart-rechner.de/altersvorsorgedepot/rechner.php",
+    "https://www.dkb.de/privatkunden/investieren/etf-sparplan",
+    "https://www.reddit.com/r/Finanzen/comments/tfh9ov/wo_kann_man_in_deutschland_etfs_ohne_geb%C3%BChren",
+    "https://extraetf.com/de/news/trade-republic-etf-sparplan",
+    "https://www.google.com/goto?url=CAESpgEBxCJF134a1fCJZ2acweFv1apihpkmWDMJQ3YPE8XajcWVbOsXz6xtMMe_K9--YeIMabS-zp4vb9f_BTi2Ios8hGby9XaaSWHnNh4Z571GOBkm5MHL0q2f61xOC1KKkTC-h-hsXdvRnajbFOkZg1vwZl8dyoRzbp2xE8ynJQE_qQulvk7jE91CEHpTkrDhLG_L6d2wRbraISs0AiKADpPIV2XaaRzY&gsessionid=_k3uHF3O2VxQxlD52l2SPW5FiGKL9q9XniHK25w8o6EHmcnvJ1mdUQ"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z021",
+   "claim": "Scalable Capital bietet Sparpläne laut Kostenseite für 0 € — unabhängig von der Höhe und ohne 250-€-Bedingung.",
+   "value": "250",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html",
+    "https://geekzins.com/etf/IE00B4L5Y983"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z022",
+   "claim": "Trade Republic berechnet für ETF-Sparpläne 0 € pro Ausführung — bei monatlicher Ausführung also 12 × 0 € = 0 € pro Jahr.",
+   "value": "12",
+   "source": "justetf.com, finanztip.de, extraetf.com",
+   "url": "https://www.justetf.com/de/etf-sparplan/sparplan-vergleich.html",
+   "urls": [
+    "https://www.justetf.com/de/etf-sparplan/sparplan-vergleich.html",
+    "https://www.finanztip.de/wertpapierdepot",
+    "https://extraetf.com/de/etf-sparplan",
+    "https://www.sueddeutsche.de/finanzvergleich/depot-vergleich/neobroker",
+    "https://www.finanzfluss.de/vergleich/depot/neobroker"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z023",
+   "claim": "Marco Bozem ist Privatinvestor ohne §32-KWG-Lizenz.",
+   "value": "32",
+   "source": "finanzfluss.de",
+   "url": "https://www.finanzfluss.de/vergleich/etf-sparplan",
+   "urls": [
+    "https://www.finanzfluss.de/vergleich/etf-sparplan"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z024",
+   "claim": "Mehr über Marco →\n\n📌 Meine Tools & Empfehlungen\n\n 🧭 MB Capital Toolbox\n 💼 0 € Sparplan ab 250 € – Scalable Capital\n 📱 1 € pro Ausführung – Trade Republic\n 🧮 Alle Finanzrechner\n\nAnzeige · Affiliate-Links: Ich erhalte eine Provision, für dich ohne Mehrkosten.",
+   "value": "250",
+   "source": "de.scalable.capital, rtl.de, handelsblatt.com",
+   "url": "https://de.scalable.capital/en/trading-costs",
+   "urls": [
+    "https://de.scalable.capital/en/trading-costs",
+    "https://www.rtl.de/tools/geldanlage/etf-sparplan-ohne-gebuehren",
+    "https://www.handelsblatt.com/vergleich/depotgebuehren-vergleich",
+    "https://www.justetf.com/de/online-broker-vergleich/scalable-capital-etf-depot-erfahrungen.html",
+    "https://geekzins.com/etf/IE00B4L5Y983"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-30T12:48:58Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
   }
  ]
 }

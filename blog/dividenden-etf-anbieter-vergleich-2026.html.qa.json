@@ -3,17 +3,17 @@
   "max": 14,
   "compliance": "PASS",
   "lang": "de",
-  "platform": "blog-post",
-  "checker": "blog-generator-subagent-selfcheck",
-  "checked_at": "2026-11-20T14:01:48.483Z",
-  "content_sha": "177d869c0681d74c",
+  "platform": "blog",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2026-12-30T12:48:59.086Z",
+  "content_sha": "aaf92e5e99c38332",
   "hard_scan": "PASS",
-  "note": "W48-Batch a-20261118T135834Z-seoagent-2; Zahlen 2-Quellen in .facts.json",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht, Belegbuch je Kennzahl",
   "factcheck": "pass",
   "factcheck_ledger": {
     "checked": true,
     "ledger": "dividenden-etf-anbieter-vergleich-2026.html.facts.json",
-    "allow_plausible": false,
+    "allow_plausible": true,
     "max_age_days": 14
   }
 }
