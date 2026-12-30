@@ -20,44 +20,31 @@ Allow: /*.css
 Allow: /*.js
 
 # --- AI-Crawler explizit erlauben (Citation in AIO, ChatGPT, Claude, Perplexity, Bing-Chat)
+# Eine Gruppe mit eigenem Namen erbt die Sperren von "*" nicht, deshalb stehen sie hier noch einmal (30.12.2026)
 User-agent: GPTBot
-Allow: /
-
 User-agent: ChatGPT-User
-Allow: /
-
 User-agent: OAI-SearchBot
-Allow: /
-
 User-agent: ClaudeBot
-Allow: /
-
 User-agent: Claude-Web
-Allow: /
-
 User-agent: anthropic-ai
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
 User-agent: Perplexity-User
-Allow: /
-
 User-agent: Google-Extended
-Allow: /
-
 User-agent: Applebot-Extended
-Allow: /
-
 User-agent: CCBot
-Allow: /
-
 User-agent: Bytespider
-Allow: /
-
 User-agent: meta-externalagent
+User-agent: Claude-SearchBot
+User-agent: Claude-User
 Allow: /
+Allow: /earnings-archive/DEMO_FRO_2026Q1.html
+Allow: /earnings-archive/DEMO_NEM_2026Q1.html
+Disallow: /admin/
+Disallow: /community/admin
+Disallow: /draft/
+Disallow: /tmp/
+Disallow: /private/
+Disallow: /earnings-archive/
 
 # --- IndexNow API Key (Bing, Yandex, automatische Indexierung)
 # https://mbcapitalstrategies.com/1353804911fc41b4802b780e8fca77b5.txt
