@@ -71,7 +71,7 @@
       "https://www.reddit.com/r/MBCapitalStrategies/"
     ]
   },
-  "dateModified": "2026-03-06",
+  "dateModified": "2026-12-30",
   "inLanguage": "de",
   "publisher": {
     "@type": "Organization",
@@ -255,7 +255,7 @@
 
     .parqet-grid {
       display:grid;
-      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      grid-template-columns:minmax(0,1fr);
       gap:16px;
       margin-top:10px;
     }
@@ -267,10 +267,20 @@
     }
     .parqet-iframe {
       width:100%;
-      height:480px;
+      height:760px;
       border:none;
       border-radius:12px;
       background:#0c0b09;
+    }
+    .parqet-knopf {
+      display:inline-block;
+      padding:12px 24px;
+      border-radius:999px;
+      background:linear-gradient(135deg,#f0d77b,#d4af37 55%,#a67c1e);
+      color:#15120c;
+      font-weight:700;
+      text-decoration:none;
+      box-shadow:0 6px 20px rgba(212,175,55,.25);
     }
 
     details {
@@ -295,7 +305,7 @@
       .page{padding:14px;}
       .video-grid{grid-template-columns:1fr;}
       .video-iframe{min-height:220px;}
-      .parqet-iframe{height:420px;}
+      .parqet-iframe{height:640px;}
     }
 
     footer {
@@ -533,36 +543,20 @@
   <!-- 5. Mein Depot live – Parqet-Übersicht -->
   <section class="section">
     <h2>5. Mein Depot live – Parqet-Übersicht</h2>
-    <p class="muted">Hier siehst du meine Depots transparent bei Parqet eingebunden – inklusive aktueller Gewichtungen &amp; Entwicklung.</p>
+    <p class="muted">Hier siehst du meine Depots bei Scalable Capital und Trade Republic zusammen in einer Ansicht – inklusive aktueller Gewichtungen &amp; Entwicklung.</p>
 
     <div class="parqet-grid">
-      <!-- Scalable Capital Depot -->
+      <!-- Scalable Capital + Trade Republic, gemeinsame Parqet-Ansicht -->
       <div class="parqet-card">
-        <h3>Scalable Capital Depot</h3>
+        <h3>Scalable Capital + Trade Republic</h3>
         <iframe
           class="parqet-iframe"
-          src="https://app.parqet.com/p/684bfcdc153874c6847481c2/embed"
+          src="https://app.parqet.com/v/v_01a11020db01796b9e8b9e5d4869ceab"
           loading="lazy"
-          title="Parqet-Übersicht Scalable Capital Depot">
+          title="Parqet-Übersicht: Scalable Capital und Trade Republic in einer Ansicht">
         </iframe>
-        <p class="muted" style="margin-top:8px;">
-          Direkt bei Parqet ansehen:
-          <a href="https://app.parqet.com/p/684bfcdc153874c6847481c2" target="_blank" rel="noopener noreferrer" style="color:#d4af37;">Scalable Depot →</a>
-        </p>
-      </div>
-
-      <!-- Trade Republic Depot -->
-      <div class="parqet-card">
-        <h3>Trade Republic Depot</h3>
-        <iframe
-          class="parqet-iframe"
-          src="https://app.parqet.com/p/6824832384201a4508f5d693/embed"
-          loading="lazy"
-          title="Parqet-Übersicht Trade Republic Depot">
-        </iframe>
-        <p class="muted" style="margin-top:8px;">
-          Direkt bei Parqet ansehen:
-          <a href="https://app.parqet.com/p/6824832384201a4508f5d693" target="_blank" rel="noopener noreferrer" style="color:#d4af37;">TR Depot →</a>
+        <p style="margin:14px 0 4px;text-align:center;">
+          <a class="parqet-knopf" href="https://app.parqet.com/v/v_01a11020db01796b9e8b9e5d4869ceab" target="_blank" rel="noopener noreferrer">Depot bei Parqet öffnen →</a>
         </p>
       </div>
     </div>
