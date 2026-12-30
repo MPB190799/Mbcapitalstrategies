@@ -859,3 +859,4 @@
 }());
 ;(function(){/* Partner-Klicks ohne Cookies, 29.12.2026 */var s=document.createElement('script');s.src='/assets/js/klick.js';s.async=true;document.head.appendChild(s);}());
 ;(function(){/* InvestingPro-Rabattphase, 29.12.2026 */var s=document.createElement('script');s.src='/assets/js/investingpro-aktion.js';s.async=true;document.head.appendChild(s);}());
+;(function(){/* Google-Favoriten-Knopf in Artikeln, 30.12.2026 */if(!/^\/blog\/[^\/]+$/.test(location.pathname))return;var s=document.createElement('script');s.src='/assets/js/favoriten.js';s.async=true;document.head.appendChild(s);}());
