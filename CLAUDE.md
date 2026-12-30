@@ -2552,3 +2552,14 @@ MCP-Server werden in der Claude Code Konfiguration (`~/.claude/settings.json` od
 - **Redirect stubs** must include `<meta name="robots" content="noindex, follow">` to prevent indexing of old URLs
 - **Blog article exclusions** — `nav.js` excludes `alle-finanzrechner.html` from both author bio and schema injection. Additionally, `meine-toolbox-broker-tools-plattformen-2025.html` and `wise-airalo-vietnam-erfahrungen.html` are excluded from schema injection only (they still get author bio)
 - **Custom 404 page** — `404.html` is served by GitHub Pages for all 404 errors, styled consistently with the site design
+
+## Lokale Vorschau ohne Werbung und Analytics (seit 30.12.2026)
+
+Lokale Kopien (127.0.0.1, localhost, file://) laden sonst den AdSense-Code und zählen als Seitenaufrufe im Konto
+(29.12.2026: 277 von 325 Aufrufen, alle aus lokalen Vorschauen, 0 € Einnahmen). Deshalb bei jeder lokalen Vorschau,
+jedem Screenshot und jedem Browser-Test die Werbe- und Analytics-Hosts sperren:
+
+- Playwright: `await context.route(/(googlesyndication|googletagmanager|google-analytics|doubleclick|googleadservices)\./, r => r.abort());`
+- Chromium/Chrome: `--host-resolver-rules="MAP pagead2.googlesyndication.com 0.0.0.0, MAP www.googletagmanager.com 0.0.0.0, MAP *.google-analytics.com 0.0.0.0"`
+
+Die Flotte zählt in Cockpit und Auswertungen ohnehin nur die echte Domain (Filter `DOMAIN_NAME=@mbcapitalstrategies`).
