@@ -1,0 +1,148 @@
+{
+ "asset": "wochenrueckblick-kw34-2026.html",
+ "created_at": "2026-12-31T12:43:13Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "Brent: seit Anfang August kontinuierlich gestiegen — zuletzt wieder rund 94 $/Barrel — angetrieben von Hormus-Eskalation\n\nGold: trotz geopolitischer Unsicherheit zuletzt unter Druck — der sichere Hafen funktioniert in dieser Krise derzeit anders als erwartet\n\nDepot Juli: erneut zahlreiche Dividenden",
+   "value": "94",
+   "source": "rhein-zeitung.de, n-tv.de",
+   "url": "https://www.rhein-zeitung.de/deutschland-welt/wirtschaft/was-die-haengepartie-im-iran-krieg-fuer-autofahrer-bedeutet_arid-4149504.html",
+   "urls": [
+    "https://www.rhein-zeitung.de/deutschland-welt/wirtschaft/was-die-haengepartie-im-iran-krieg-fuer-autofahrer-bedeutet_arid-4149504.html",
+    "https://www.n-tv.de/wirtschaft/Das-bedeutet-die-Haengepartie-im-Iran-Krieg-fuer-Autofahrer-id31222910.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "t: Die Durchfahrten blieben lange auf einem Bruchteil des Vorkriegsniveaus: Vor dem Krieg passierten üblicherweise rund 140 Schiffe pro Tag die Meerenge — eine umfassende Normalisierung ist derzeit nicht absehbar Die Lage in der Meerenge war auch zuvor immer wieder zugespitzt; medial dokumentiert si",
+   "value": "140",
+   "source": "tagesschau.de",
+   "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/strasse-von-hormus-schiffe-maut-iran-100.html",
+   "urls": [
+    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/strasse-von-hormus-schiffe-maut-iran-100.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "erenge war auch zuvor immer wieder zugespitzt; medial dokumentiert sind beispielsweise iranische Angriffe auf insgesamt 15 Handelsschiffe in der zweiten Novemberhälfte, die zeitlich nach KW34 liegen\n\nDie Bedrohungslage für Schiffe in der Region bleibt hoch.",
+   "value": "15",
+   "source": "idnfinancials.com, telepolis.de",
+   "url": "https://www.idnfinancials.com/de/news/73690/goldpreis-steigt-nachdem-der-%C3%96lpreis-nachgibt",
+   "urls": [
+    "https://www.idnfinancials.com/de/news/73690/goldpreis-steigt-nachdem-der-%C3%96lpreis-nachgibt",
+    "https://www.telepolis.de/article/Warum-der-Oelpreis-trotz-neuer-Angriffe-in-Hormus-faellt-11560927.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "Die Durchfahrten blieben auf einem Bruchteil des Vorkriegsniveaus: Vor dem Krieg passierten üblicherweise rund 140 Schiffe pro Tag die Meerenge; seit Kriegsbeginn sackten die Durchfahrten zeitweise massiv ab — der höchste Tag lag laut AIS-Daten bei 57 Durchfahrten\n\nAber: Es ist eine Risikoprämie, ke",
+   "value": "140",
+   "source": "tagesschau.de",
+   "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/strasse-von-hormus-schiffe-maut-iran-100.html",
+   "urls": [
+    "https://www.tagesschau.de/wirtschaft/weltwirtschaft/strasse-von-hormus-schiffe-maut-iran-100.html"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "g die Meerenge; seit Kriegsbeginn sackten die Durchfahrten zeitweise massiv ab — der höchste Tag lag laut AIS-Daten bei 57 Durchfahrten\n\nAber: Es ist eine Risikoprämie, kein Angebotsdefizit\n\nHier wird es wichtig für die Einordnung.",
+   "value": "57",
+   "source": "globaloilshock.com",
+   "url": "https://globaloilshock.com/de/daten/hormus-schiffsdurchfahrten",
+   "urls": [
+    "https://globaloilshock.com/de/daten/hormus-schiffsdurchfahrten"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "US-Rohöllager stiegen um 4,4 Millionen Barrel in der Woche bis zum 14.",
+   "value": "4,4 Millionen",
+   "source": "fxstreet.de.com, de.investing.com",
+   "url": "https://www.fxstreet.de.com/news/wti-driftet-auf-etwa-60-50-usd-nach-unten-da-die-us-roholbestande-steigen-und-die-risiken-von-sanktionen-im-fokus-stehen-202511190357",
+   "urls": [
+    "https://www.fxstreet.de.com/news/wti-driftet-auf-etwa-60-50-usd-nach-unten-da-die-us-roholbestande-steigen-und-die-risiken-von-sanktionen-im-fokus-stehen-202511190357",
+    "https://de.investing.com/news/commodities-news/usa-rohollagerbestande-steigen-um-44-millionen-barrel-93CH-3628801"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "US-Rohöllager stiegen um 4,4 Millionen Barrel in der Woche bis zum 14.",
+   "value": "14",
+   "source": "fxstreet.de.com, de.investing.com, wiwo.de",
+   "url": "https://www.fxstreet.de.com/news/wti-driftet-auf-etwa-60-50-usd-nach-unten-da-die-us-roholbestande-steigen-und-die-risiken-von-sanktionen-im-fokus-stehen-202511190357",
+   "urls": [
+    "https://www.fxstreet.de.com/news/wti-driftet-auf-etwa-60-50-usd-nach-unten-da-die-us-roholbestande-steigen-und-die-risiken-von-sanktionen-im-fokus-stehen-202511190357",
+    "https://de.investing.com/news/commodities-news/usa-rohollagerbestande-steigen-um-44-millionen-barrel-93CH-3628801",
+    "https://www.wiwo.de/finanzen/geldanlage/goldpreis-aktuell-goldpreis-erholt-sich-leicht-vom-14-monats-tief/29741802.html",
+    "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2900024-us-oil-production-hits-new-record-at-14mn-b-d-eia",
+    "https://expro.com.ua/en/tidings/us-crude-oil-production-hits-record-high-of-14-million-barrels-per-day"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "Die US-Ölproduktion liegt bei 14,0 Mio Barrel/Tag; die zuletzt datierte Raffinerieauslastung lag bei 98,2 % und damit 6,2 Punkte über dem Vergleichswert.",
+   "value": "14,0 Mio",
+   "source": "fxstreet.de.com, de.investing.com, it-boltwise.de",
+   "url": "https://www.fxstreet.de.com/news/wti-driftet-auf-etwa-60-50-usd-nach-unten-da-die-us-roholbestande-steigen-und-die-risiken-von-sanktionen-im-fokus-stehen-202511190357",
+   "urls": [
+    "https://www.fxstreet.de.com/news/wti-driftet-auf-etwa-60-50-usd-nach-unten-da-die-us-roholbestande-steigen-und-die-risiken-von-sanktionen-im-fokus-stehen-202511190357",
+    "https://de.investing.com/news/commodities-news/usa-rohollagerbestande-steigen-um-44-millionen-barrel-93CH-3628801",
+    "https://www.it-boltwise.de/us-rohoellager-ueberraschend-gestiegen-was-die-eia-daten-fuer-energieanalyse-und-handel-bedeuten.html",
+    "https://www.wiwo.de/finanzen/geldanlage/goldpreis-aktuell-goldpreis-erholt-sich-leicht-vom-14-monats-tief/29741802.html",
+    "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2900024-us-oil-production-hits-new-record-at-14mn-b-d-eia"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "Die US-Ölproduktion liegt bei 14,0 Mio Barrel/Tag; die zuletzt datierte Raffinerieauslastung lag bei 98,2 % und damit 6,2 Punkte über dem Vergleichswert.",
+   "value": "98,2 %",
+   "source": "globaloilshock.com",
+   "url": "https://globaloilshock.com/de/daten/us-oellagerbestaende",
+   "urls": [
+    "https://globaloilshock.com/de/daten/us-oellagerbestaende"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "Die US-Ölproduktion liegt bei 14,0 Mio Barrel/Tag; die zuletzt datierte Raffinerieauslastung lag bei 98,2 % und damit 6,2 Punkte über dem Vergleichswert.",
+   "value": "6,2",
+   "source": "globaloilshock.com",
+   "url": "https://globaloilshock.com/de/daten/us-oellagerbestaende",
+   "urls": [
+    "https://globaloilshock.com/de/daten/us-oellagerbestaende"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-31T12:43:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
