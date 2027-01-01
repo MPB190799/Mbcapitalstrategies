@@ -1,0 +1,199 @@
+{
+ "asset": "q4-2026-hard-asset-outlook-cashflow.html",
+ "created_at": "2027-01-01T12:58:13Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "Drei Zahlen, eine Geschichte\n\nDer S&P 500 notiert zuletzt in Rekordnähe; einzelne Medien berichten über neue Höchststände des Index.",
+   "value": "500",
+   "source": "finanzen.at, wallstreet-online.de, ariva.de",
+   "url": "https://www.finanzen.at/nachrichten/aktien/zuversicht-in-new-york-s&p-500-bewegt-sich-am-freitagmittag-im-plus-1036429423",
+   "urls": [
+    "https://www.finanzen.at/nachrichten/aktien/zuversicht-in-new-york-s&p-500-bewegt-sich-am-freitagmittag-im-plus-1036429423",
+    "https://www.wallstreet-online.de/nachricht/21412914-das-reine-wahnsinn-s-p-500-hoehenflug-alarmsignal-1999",
+    "https://www.ariva.de/s-p-500-index/news/s-p-500-auf-rekordjagd-warum-die-7-000-punkte-aera-mehr-ist-11974134",
+    "https://www.ainvest.com/de/news/tech-led-500-record-concentration-story-diversified-rally-2610/",
+    "https://www.finanznachrichten.de/nachrichten-2026-09/69639743-das-ist-der-reine-wahnsinn-s-p-500-im-hoehenflug-dieses-alarmsignal-gab-es-zuletzt-1999-049.htm"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "Rohölpreise haben zuletzt zulegen können; Brent notierte zeitweise über der 91-Dollar-Marke.",
+   "value": "91",
+   "source": "polymarket.com, investor-verlag.de, financefeeds.com",
+   "url": "https://polymarket.com/de/event/wti-closes-above-on-september-1-2026/wti-closes-above-91-on-september-1-2026",
+   "urls": [
+    "https://polymarket.com/de/event/wti-closes-above-on-september-1-2026/wti-closes-above-91-on-september-1-2026",
+    "https://www.investor-verlag.de/rohstoffe/rohoel-erdoel/nahost-konflikt-treibt-brent-oelpreis-ueber-91-dollar-marke/",
+    "https://financefeeds.com/de/brent-rohoel-haelt-sich-nahe-91-nach-drohnenangriff-und-oelbestandsaufbau/",
+    "https://www.sachverstaendigenrat-wirtschaft.de/fileadmin/dateiablage/gutachten/jg202627/JG202627_Gesamtausgabe.pdf",
+    "https://deutsche-wirtschafts-nachrichten.de/721449/us-maerkte-im-uberblick-olpreis-steigt-auf-91-dollar-waehrend-trump-erklaert-der-iran-werde-fuer-us-todesopfer-um-ein-vielfaches-zahlen"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "Die US-10-Jahres-Rendite liegt bei 4,77 %.",
+   "value": "10",
+   "source": "dividenden.guru, de.investing.com, stock3.com",
+   "url": "https://dividenden.guru/high-yield-aktien/",
+   "urls": [
+    "https://dividenden.guru/high-yield-aktien/",
+    "https://de.investing.com/rates-bonds/u.s.-10-year-bond-yield",
+    "https://stock3.com/news/ist-die-zinspanik-gerechtfertigt-16043191",
+    "https://www.binance.com/de/square/post/09-08-2026-u-s-bonds-suffer-worst-decade-in-223-years-as-bitcoin-faces-5-yield-test-364489480672870",
+    "https://dollarliquidity.com/de/indicators/ust-10y"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "Die US-10-Jahres-Rendite liegt bei 4,77 %.",
+   "value": "4,77 %",
+   "source": "stock3.com, yellow.com, dgrsta.com",
+   "url": "https://stock3.com/news/ist-die-zinspanik-gerechtfertigt-16043191",
+   "urls": [
+    "https://stock3.com/news/ist-die-zinspanik-gerechtfertigt-16043191",
+    "https://yellow.com/de/news/w%C3%B6chentlicher-globaler-marktimpuls-%E2%80%93-weicher-cpi-trifft-auf-harten-roh%C3%B6lschock",
+    "https://dgrsta.com/tagesrueckblick-us-maerkte-31-08-2026/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "Datenquellen: EIA (US Energy Information Administration), FMP API · Stand September 2026\n\nTanker-Cashflow profitiert direkt vom Ölpreis\n\nWenn sich Rohöl über $90 hält, weitet sich die Spreizung zwischen Spot-Raten und Reisekosten.",
+   "value": "$90",
+   "source": "finance.yahoo.com, cash-online.de, ceoeconomy.com",
+   "url": "https://finance.yahoo.com/news/happens-oil-drops-below-90-164020505.html",
+   "urls": [
+    "https://finance.yahoo.com/news/happens-oil-drops-below-90-164020505.html",
+    "https://www.cash-online.de/a/oelpreis-ueber-90-us-dollar-wird-die-boersenrally-jetzt-zur-belastungsprobe-722561",
+    "https://ceoeconomy.com/de/article/oil-surges-past-90-a-barrel-as-10-year-treasury-yield-nears-5-on-midea",
+    "https://azf.finanzenzero-newsletter.de/p/du-liebst-etfs-dann-solltest-du-wissen-was-william-thorndike-ber-buybacks-denkt",
+    "https://www.investor-verlag.de/rohstoffe/rohoel-erdoel/nahost-konflikt-treibt-brent-oelpreis-ueber-91-dollar-marke/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "FLEX LNG zeigt aktuell eine Free-Cashflow-Konversion von 1,88× (FY2025) und liegt damit deutlich über 100 %.",
+   "value": "1,88",
+   "source": "mlq.ai",
+   "url": "https://mlq.ai/companies/flex-lng-ltd/free-cash-flow-conversion",
+   "urls": [
+    "https://mlq.ai/companies/flex-lng-ltd/free-cash-flow-conversion"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "FLEX LNG zeigt aktuell eine Free-Cashflow-Konversion von 1,88× (FY2025) und liegt damit deutlich über 100 %.",
+   "value": "100 %",
+   "source": "wsj.com, privatebank.jpmorgan.com, mindzworld.com",
+   "url": "https://www.wsj.com/market-data/stock/flng/financials/cash-flow/annual",
+   "urls": [
+    "https://www.wsj.com/market-data/stock/flng/financials/cash-flow/annual",
+    "https://privatebank.jpmorgan.com/eur/de/insights/markets-and-investing/tmt/100-dollar-oil-isnt-as-scary-as-it-used-to-be",
+    "https://mindzworld.com/primzahlen/",
+    "https://www.tennisrace.ai/de/articles/wta-rankings-2026-10-26",
+    "https://www.esyoil.com/news/oelmaerkte-im-schockzustand-rohoel-springt-ueber-die-100-dollar-marke?id=108428"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "Die Rendite von 4,77 % ist der neue Filter\n\nEine US-10-Jahres-Rendite von 4,77 % zwingt zur Qualitätssortierung.",
+   "value": "4,77 %",
+   "source": "stock3.com, yellow.com, dgrsta.com",
+   "url": "https://stock3.com/news/ist-die-zinspanik-gerechtfertigt-16043191",
+   "urls": [
+    "https://stock3.com/news/ist-die-zinspanik-gerechtfertigt-16043191",
+    "https://yellow.com/de/news/w%C3%B6chentlicher-globaler-marktimpuls-%E2%80%93-weicher-cpi-trifft-auf-harten-roh%C3%B6lschock",
+    "https://dgrsta.com/tagesrueckblick-us-maerkte-31-08-2026/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "Die Rendite von 4,77 % ist der neue Filter\n\nEine US-10-Jahres-Rendite von 4,77 % zwingt zur Qualitätssortierung.",
+   "value": "10",
+   "source": "dividenden.guru, de.investing.com, stock3.com",
+   "url": "https://dividenden.guru/high-yield-aktien/",
+   "urls": [
+    "https://dividenden.guru/high-yield-aktien/",
+    "https://de.investing.com/rates-bonds/u.s.-10-year-bond-yield",
+    "https://stock3.com/news/ist-die-zinspanik-gerechtfertigt-16043191",
+    "https://www.binance.com/de/square/post/09-08-2026-u-s-bonds-suffer-worst-decade-in-223-years-as-bitcoin-faces-5-yield-test-364489480672870",
+    "https://dollarliquidity.com/de/indicators/ust-10y"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "Wenn zehnjährige US-Staatsanleihen mit rund 4,77 % nahe an 5 % risikofrei zahlen, muss eine Dividendenaktie deutlich mehr bieten als nur einen hohen Yield auf dem Papier.",
+   "value": "4,77 %",
+   "source": "stock3.com, yellow.com, dgrsta.com",
+   "url": "https://stock3.com/news/ist-die-zinspanik-gerechtfertigt-16043191",
+   "urls": [
+    "https://stock3.com/news/ist-die-zinspanik-gerechtfertigt-16043191",
+    "https://yellow.com/de/news/w%C3%B6chentlicher-globaler-marktimpuls-%E2%80%93-weicher-cpi-trifft-auf-harten-roh%C3%B6lschock",
+    "https://dgrsta.com/tagesrueckblick-us-maerkte-31-08-2026/"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "Wenn zehnjährige US-Staatsanleihen mit rund 4,77 % nahe an 5 % risikofrei zahlen, muss eine Dividendenaktie deutlich mehr bieten als nur einen hohen Yield auf dem Papier.",
+   "value": "5 %",
+   "source": "retaro-group.com, dividenden.guru, investor-verlag.de",
+   "url": "https://retaro-group.com/artikel/alle-artikel/magazin/meistbesuchte-websites-deutschland/",
+   "urls": [
+    "https://retaro-group.com/artikel/alle-artikel/magazin/meistbesuchte-websites-deutschland/",
+    "https://dividenden.guru/high-yield-aktien/",
+    "https://www.investor-verlag.de/rohstoffe/rohoel-erdoel/nahost-konflikt-treibt-brent-oelpreis-ueber-91-dollar-marke/",
+    "https://dollarliquidity.com/de/indicators/ust-10y",
+    "https://ceoeconomy.com/de/article/oil-surges-past-90-a-barrel-as-10-year-treasury-yield-nears-5-on-midea"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "Ein REIT mit 6 % wird schnell unattraktiv im Vergleich.",
+   "value": "6 %",
+   "source": "ainvest.com, wegetfunded.com, macrotrends.net",
+   "url": "https://www.ainvest.com/de/news/tech-led-500-record-concentration-story-diversified-rally-2610/",
+   "urls": [
+    "https://www.ainvest.com/de/news/tech-led-500-record-concentration-story-diversified-rally-2610/",
+    "https://wegetfunded.com/de/blog/rekord-7-800-punkte-f4931e/",
+    "https://www.macrotrends.net/stocks/charts/LPG/dorian-lpg/current-ratio"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:58:13Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}

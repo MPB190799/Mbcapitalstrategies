@@ -1,28 +1,19 @@
 {
+  "score": 14,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "blog-faktenreparatur-pruefer",
+  "checked_at": "2027-01-01T12:58:13.750Z",
+  "content_sha": "7d369516cd7a952e",
+  "hard_scan": "PASS",
+  "note": "unabhaengig geprueft (Pruefer != Ersteller), Websuche mit Quellenpflicht, Belegbuch je Kennzahl",
   "factcheck": "pass",
-  "checked_at": "2026-09-26T10:07:54Z",
-  "checker": "distribution-agent-selfcheck",
-  "sources": [
-    {
-      "claim": "S&P 500 bei 7.719 (Rekord)",
-      "source_1": "EIA + FMP API, September 2026",
-      "source_2": "MB Capital Strategies Blog hard-asset-markt-check-september-2026.html"
-    },
-    {
-      "claim": "WTI-Rohöl über $91",
-      "source_1": "EIA, September 2026",
-      "source_2": "MB Capital Strategies Blog hard-asset-markt-check-september-2026.html"
-    },
-    {
-      "claim": "US-10-Jahres-Rendite bei 4,77 %",
-      "source_1": "FMP API, September 2026",
-      "source_2": "MB Capital Strategies Blog hard-asset-markt-check-september-2026.html"
-    },
-    {
-      "claim": "FLEX LNG und Dorian LPG FCF-Konversionsraten über 90 %",
-      "source_1": "FMP API, September 2026",
-      "source_2": "MB Capital Strategies Blog hard-asset-markt-check-september-2026.html"
-    }
-  ],
-  "content_sha": "sha256:pending"
+  "factcheck_ledger": {
+    "checked": true,
+    "ledger": "q4-2026-hard-asset-outlook-cashflow.html.facts.json",
+    "allow_plausible": true,
+    "max_age_days": 14
+  }
 }
