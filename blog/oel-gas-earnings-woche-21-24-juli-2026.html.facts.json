@@ -1,0 +1,235 @@
+{
+ "asset": "oel-gas-earnings-woche-21-24-juli-2026.html",
+ "created_at": "2027-01-01T12:47:02Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "Öl-Earnings-Woche 21.–24.",
+   "value": "21",
+   "source": "mbcapitalstrategies.com, news.cision.com, macrotrends.net",
+   "url": "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html",
+   "urls": [
+    "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html",
+    "https://news.cision.com/var-energi-asa/r/var-energi--third-quarter-2026-trading-update,c4407231",
+    "https://www.macrotrends.net/stocks/charts/DSX/diana-shipping-inc/stock-price-history",
+    "https://ca.finance.yahoo.com/quote/DSZ.F/history",
+    "https://varenergi.no/en/newsroom/stock-exchange-announcements"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "Öl-Earnings-Woche 21.–24.",
+   "value": "24",
+   "source": "reuters.com, mbcapitalstrategies.com, dianashippinginc.com",
+   "url": "https://www.reuters.com/business/energy/oil-falls-more-than-1-greater-flows-despite-us-iran-war-2026-07-31",
+   "urls": [
+    "https://www.reuters.com/business/energy/oil-falls-more-than-1-greater-flows-despite-us-iran-war-2026-07-31",
+    "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html",
+    "https://www.dianashippinginc.com/diana-shipping-inc-sends-open-letter-to-genco-shipping-amp-trading-shareholders",
+    "https://www.macrotrends.net/stocks/charts/DSX/diana-shipping-inc/stock-price-history",
+    "https://totalenergies.com/system/files/documents/totalenergies_pr-results-2q26_2026_en.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "Juli: 5 Berichte, Brent $86\n\nVorschau — Stand Datum, 5 Berichte noch offen\n\nÖl- und Gas-Earnings-Woche 21.–24.",
+   "value": "$86",
+   "source": "oilprice.com, mbcapitalstrategies.com",
+   "url": "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+   "urls": [
+    "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+    "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z004",
+   "claim": "Juli: 5 Berichte, Brent $86\n\nVorschau — Stand Datum, 5 Berichte noch offen\n\nÖl- und Gas-Earnings-Woche 21.–24.",
+   "value": "21",
+   "source": "mbcapitalstrategies.com, news.cision.com, macrotrends.net",
+   "url": "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html",
+   "urls": [
+    "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html",
+    "https://news.cision.com/var-energi-asa/r/var-energi--third-quarter-2026-trading-update,c4407231",
+    "https://www.macrotrends.net/stocks/charts/DSX/diana-shipping-inc/stock-price-history",
+    "https://ca.finance.yahoo.com/quote/DSZ.F/history",
+    "https://varenergi.no/en/newsroom/stock-exchange-announcements"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z005",
+   "claim": "Juli: 5 Berichte, Brent $86\n\nVorschau — Stand Datum, 5 Berichte noch offen\n\nÖl- und Gas-Earnings-Woche 21.–24.",
+   "value": "24",
+   "source": "reuters.com, mbcapitalstrategies.com, dianashippinginc.com",
+   "url": "https://www.reuters.com/business/energy/oil-falls-more-than-1-greater-flows-despite-us-iran-war-2026-07-31",
+   "urls": [
+    "https://www.reuters.com/business/energy/oil-falls-more-than-1-greater-flows-despite-us-iran-war-2026-07-31",
+    "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html",
+    "https://www.dianashippinginc.com/diana-shipping-inc-sends-open-letter-to-genco-shipping-amp-trading-shareholders",
+    "https://www.macrotrends.net/stocks/charts/DSX/diana-shipping-inc/stock-price-history",
+    "https://totalenergies.com/system/files/documents/totalenergies_pr-results-2q26_2026_en.pdf"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z006",
+   "claim": "Juli 2026: 5 Berichte in 4 Tagen, Brent bei $86 und die Hormuz-Prämie\n\nKurz & klar: In derselben Woche legen Vår Energi, Philip Morris, Equinor, TotalEnergies und Verizon nach Unternehmensangaben ihre Q2-Zahlen vor — drei davon (Vår Energi, Equinor, TotalEnergies) sind Öl-&-Gas-Positionen aus meinem",
+   "value": "$86",
+   "source": "oilprice.com, mbcapitalstrategies.com",
+   "url": "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+   "urls": [
+    "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+    "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z007",
+   "claim": "Brent notiert bei rund 86 USD/Barrel, getragen von der Hormuz-Risikoprämie.",
+   "value": "86",
+   "source": "oilprice.com, mbcapitalstrategies.com",
+   "url": "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+   "urls": [
+    "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+    "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z008",
+   "claim": "verifiziert\n\nVerizon\n\nVZ\n\nTermin laut Unternehmens-IR (per Redaktionsschluss nicht unabhängig verifiziert)\n\nFr, Datum, 17:00 EST\n\nDiana Shipping / Genco (Übernahmefrist)\n\nDSX / GNK\n\nkein Earnings, separates M&A-Event\n\nMi, Datum\n\nEni\n\nE\n\naußerhalb des 4-Tage-Fensters, Termin laut Unternehmens-IR (ke",
+   "value": "17",
+   "source": "fortune.com, ris.bka.gv.at, dianashippinginc.com",
+   "url": "https://fortune.com/article/price-of-oil-07-17-2026",
+   "urls": [
+    "https://fortune.com/article/price-of-oil-07-17-2026",
+    "https://www.ris.bka.gv.at/Dokumente/Bvwg/BVWGT_20260907_W182_2240641_2_00/BVWGT_20260907_W182_2240641_2_00.pdf",
+    "https://www.dianashippinginc.com/diana-shipping-inc-raises-offer-to-acquire-genco-shipping-amp-trading-to-27-34-per-share-comprised-of-24-80-in-cash-and-one-diana-share",
+    "https://investors.gencoshipping.com/news/press-releases/news-details/2026/Genco-Shipping--Trading-Limited-Issues-Open-Letter-to-Shareholders-Following-Withdrawal-by-Diana-Shipping-Inc--of-its-Offer/default.aspx",
+    "https://www.finanzen.net/aktien/diana_shipping-aktie"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z009",
+   "claim": "Makro-Einordnung: Warum Brent bei ~86 USD steht\n\nFakt: Brent notierte am Datum oberhalb von 85 USD/Barrel und damit nahe einem Ein-Monats-Hoch — nach dem Anstieg auf über 85 bzw.",
+   "value": "86",
+   "source": "oilprice.com, mbcapitalstrategies.com",
+   "url": "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+   "urls": [
+    "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+    "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z010",
+   "claim": "Makro-Einordnung: Warum Brent bei ~86 USD steht\n\nFakt: Brent notierte am Datum oberhalb von 85 USD/Barrel und damit nahe einem Ein-Monats-Hoch — nach dem Anstieg auf über 85 bzw.",
+   "value": "85",
+   "source": "aljazeera.com, comdirect.de, xtb.com",
+   "url": "https://www.aljazeera.com/economy/2026/7/14/oil-hits-1-month-high-as-us-iran-fighting-clouds-strait-of-hormuz-outlook",
+   "urls": [
+    "https://www.aljazeera.com/economy/2026/7/14/oil-hits-1-month-high-as-us-iran-fighting-clouds-strait-of-hormuz-outlook",
+    "https://www.comdirect.de/inf/news/detail.html?ID_NEWS=1164588431",
+    "https://www.xtb.com/de/Marktanalysen/Trading-News/oelpreise-steigen-nach-eskalation-im-iran",
+    "https://www.boerse.de/historische-kurse/Diana-Shipping-Inc-Aktie/MHY2066G1044",
+    "https://www.dashboard-konjunktur.de/konjunktur/Aktuelles/1750232185265"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z011",
+   "claim": "86 USD in den Tagen zuvor.",
+   "value": "86",
+   "source": "oilprice.com, mbcapitalstrategies.com",
+   "url": "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+   "urls": [
+    "https://oilprice.com/Energy/Oil-Prices/Brent-Surges-Above-86-After-Iran-Strikes-Two-UAE-Tankers-in-Hormuz.html",
+    "https://mbcapitalstrategies.com/blog/oel-gas-earnings-woche-21-24-juli-2026.html"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z012",
+   "claim": "ipping (DSX) hat seine Übernahmeofferte für Genco Shipping & Trading (GNK) mehrfach verlängert — zuletzt bis zum Datum, 17:00 Uhr New Yorker Zeit.",
+   "value": "17",
+   "source": "fortune.com, ris.bka.gv.at, dianashippinginc.com",
+   "url": "https://fortune.com/article/price-of-oil-07-17-2026",
+   "urls": [
+    "https://fortune.com/article/price-of-oil-07-17-2026",
+    "https://www.ris.bka.gv.at/Dokumente/Bvwg/BVWGT_20260907_W182_2240641_2_00/BVWGT_20260907_W182_2240641_2_00.pdf",
+    "https://www.dianashippinginc.com/diana-shipping-inc-raises-offer-to-acquire-genco-shipping-amp-trading-to-27-34-per-share-comprised-of-24-80-in-cash-and-one-diana-share",
+    "https://investors.gencoshipping.com/news/press-releases/news-details/2026/Genco-Shipping--Trading-Limited-Issues-Open-Letter-to-Shareholders-Following-Withdrawal-by-Diana-Shipping-Inc--of-its-Offer/default.aspx",
+    "https://www.finanzen.net/aktien/diana_shipping-aktie"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z013",
+   "claim": "Diana bietet inzwischen 24,80 USD in bar je Aktie; das ursprüngliche Erstangebot an den Genco-Vorstand vom November 2025 lag bei 20,60 USD, das Angebot wurde danach mehrfach erhöht; zusätzlich liegt ein direktes Vorschlagspaket an den Genco-Vorstand im Wert von rechnerisch rund 27,34 USD je Aktie vo",
+   "value": "24,80",
+   "source": "dianashippinginc.com",
+   "url": "https://www.dianashippinginc.com/diana-shipping-inc-announces-extension-of-tender-offer-for-all-outstanding-shares-of-genco-shipping-amp-trading-2",
+   "urls": [
+    "https://www.dianashippinginc.com/diana-shipping-inc-announces-extension-of-tender-offer-for-all-outstanding-shares-of-genco-shipping-amp-trading-2"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z014",
+   "claim": "Diana bietet inzwischen 24,80 USD in bar je Aktie; das ursprüngliche Erstangebot an den Genco-Vorstand vom November 2025 lag bei 20,60 USD, das Angebot wurde danach mehrfach erhöht; zusätzlich liegt ein direktes Vorschlagspaket an den Genco-Vorstand im Wert von rechnerisch rund 27,34 USD je Aktie vo",
+   "value": "20,60",
+   "source": "dianashippinginc.com",
+   "url": "https://www.dianashippinginc.com/diana-shipping-inc-sends-open-letter-to-genco-shipping-amp-trading-shareholders",
+   "urls": [
+    "https://www.dianashippinginc.com/diana-shipping-inc-sends-open-letter-to-genco-shipping-amp-trading-shareholders"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z015",
+   "claim": "anach mehrfach erhöht; zusätzlich liegt ein direktes Vorschlagspaket an den Genco-Vorstand im Wert von rechnerisch rund 27,34 USD je Aktie vor (Bar-Komponente plus eine Diana-Aktie).",
+   "value": "27,34",
+   "source": "dianashippinginc.com",
+   "url": "https://www.dianashippinginc.com/diana-shipping-inc-announces-extension-of-financing-to-support-acquisition-of-all-outstanding-shares-of-genco-shipping-amp-trading",
+   "urls": [
+    "https://www.dianashippinginc.com/diana-shipping-inc-announces-extension-of-financing-to-support-acquisition-of-all-outstanding-shares-of-genco-shipping-amp-trading"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2027-01-01T12:47:02Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
