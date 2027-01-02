@@ -1,0 +1,18 @@
+{
+  "score": 13,
+  "max": 14,
+  "compliance": "PASS",
+  "lang": "de",
+  "platform": "blog",
+  "checker": "skript-faktencheck-claude",
+  "checked_at": "2027-01-02T10:27:57.464Z",
+  "content_sha": "9acc4db5dd2b7dce",
+  "hard_scan": "PASS",
+  "note": "talk-beitrag.py (distribution-agent), Faktencheck-Schleife gruen",
+  "factcheck": "pass",
+  "factcheck_ledger": {
+    "checked": false,
+    "basis": "Talk-Beitrag: lokal gegliedert aus Videobeschreibung + Transkript (/home/mbcap/mb-evolution/output/blog-inhalte/talks/vorabpauschale-2027-was-du-beachten-musst/quelle.txt), Zahlenriegel + Zitat-Woertlichkeit, unabhaengiger Faktencheck gruen",
+    "note": "abgeleitetes Artefakt — Beleg liegt beim benannten Original, hier nicht nachgeprueft"
+  }
+}
