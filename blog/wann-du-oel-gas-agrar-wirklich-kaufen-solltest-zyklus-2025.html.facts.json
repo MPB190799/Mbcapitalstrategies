@@ -1,0 +1,54 @@
+{
+ "asset": "wann-du-oel-gas-agrar-wirklich-kaufen-solltest-zyklus-2025.html",
+ "created_at": "2026-12-24T17:54:40Z",
+ "erzeugt_von": "blog-faktenreparatur.py (blog_ledger)",
+ "claims": [
+  {
+   "id": "z001",
+   "claim": "Wer das versteht, investiert günstiger.\n\n„Wann du Öl, Gas & Agrar wirklich kaufen solltest – Zyklus-Strategie erklärt\n\nVeröffentlicht: 11.12.2026  ·  Zahlenstand: Stand des Videos von 2025  · \nHinweis: Dieser Beitrag stellt keine Anlageberatung dar, sondern dient ausschließlich der Information und p",
+   "value": "11.12",
+   "source": "google.com",
+   "url": "https://www.google.com/goto?url=CAESlQEBxCJF13Rc3Io-8krPvYmw2jO3OyFXB7fpErSFKqVFEvhNj7URoK9hVLnGnUPsSsrLMz-ocnD818ioAnlD10fDDDpFcsMjiOI7y1RntXHqGrpPNkGQlaxRnYJNnEcubVbeo4Euro_B14KXDH974Z35XI3yk6VwtcXaetI4PQK5oY8jR-X37yHBqAOvMkOSJiYwQGvMKw&gsessionid=RqOQNDWo1-uZn9rZuuTgvqICJaAHZIq7a7AdkijGaSCRoWQHHONEtg",
+   "urls": [
+    "https://www.google.com/goto?url=CAESlQEBxCJF13Rc3Io-8krPvYmw2jO3OyFXB7fpErSFKqVFEvhNj7URoK9hVLnGnUPsSsrLMz-ocnD818ioAnlD10fDDDpFcsMjiOI7y1RntXHqGrpPNkGQlaxRnYJNnEcubVbeo4Euro_B14KXDH974Z35XI3yk6VwtcXaetI4PQK5oY8jR-X37yHBqAOvMkOSJiYwQGvMKw&gsessionid=RqOQNDWo1-uZn9rZuuTgvqICJaAHZIq7a7AdkijGaSCRoWQHHONEtg"
+   ],
+   "verdict": "PLAUSIBLE",
+   "checked_at": "2026-12-24T17:54:40Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z002",
+   "claim": "Die Monatsrenditen vom DAX und dem S&P 500 zeigen, dass Mai bis September historisch oft schwach waren.",
+   "value": "500",
+   "source": "curvo.eu, justetf.com, finanzen.net",
+   "url": "https://curvo.eu/backtest/en/compare-indexes/dax-vs-sp-500",
+   "urls": [
+    "https://curvo.eu/backtest/en/compare-indexes/dax-vs-sp-500",
+    "https://www.justetf.com/en/asset-comparisons/index-comparisons/sp-500-vs-dax",
+    "https://www.finanzen.net/index/s&p_500/performance",
+    "https://www.macrotrends.net/2324/sp-500-historical-chart-data",
+    "https://fred.stlouisfed.org/series/sp500"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-24T17:54:40Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  },
+  {
+   "id": "z003",
+   "claim": "Die Monatsrenditen von DAX und S&P 500 zeigen, dass Mai bis September historisch oft schwach waren – eine Phase, in der Dividendeninvestoren günstiger einsteigen können.",
+   "value": "500",
+   "source": "curvo.eu, justetf.com, finanzen.net",
+   "url": "https://curvo.eu/backtest/en/compare-indexes/dax-vs-sp-500",
+   "urls": [
+    "https://curvo.eu/backtest/en/compare-indexes/dax-vs-sp-500",
+    "https://www.justetf.com/en/asset-comparisons/index-comparisons/sp-500-vs-dax",
+    "https://www.finanzen.net/index/s&p_500/performance",
+    "https://www.macrotrends.net/2324/sp-500-historical-chart-data",
+    "https://fred.stlouisfed.org/series/sp500"
+   ],
+   "verdict": "VERIFIED",
+   "checked_at": "2026-12-24T17:54:40Z",
+   "note": "Zahl (woertlich oder gerundet) in Treffer(n) gefunden"
+  }
+ ]
+}
