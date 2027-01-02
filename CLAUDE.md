@@ -73,8 +73,13 @@ Aktienanalysen und Stand-Daten müssen überall gleich sein. Die automatische �
 deshalb „Artikel & Analysen“, nicht „Aktien-Analysen“. „Neueste Beiträge“ im Blog baut `build-neueste.py` — nicht von Hand
 pflegen. Vor dem Push: `python3 .claude/scripts/check-konsistenz.py --strict`.
 
+**13. AdSense: nie verstecken, nur echte IDs.** Anzeigen nie per CSS ausblenden (`display:none` auf `.adsbygoogle…`,
+`google_anchor`): Google verbietet das, und die Aufrufe zählen trotzdem. Unerwünschte Formate schaltet Marco im
+AdSense-Konto ab. `data-ad-slot` immer mit echter ID: oben `3778191657`, Mitte `1212067635`, nie `auto`.
+`fix-werbung.py` repariert beides vor dem Deploy.
+
 **Automatisch abgesichert (läuft vor jedem Deploy, `.claude/scripts/post-publish.sh`):**
-`fix-names.py` → `add-sources.py` → `build-archiv.py` → `build-neueste.py` → `check-konsistenz.py` (nur Warnung) (DE). Das ersetzt die Regeln oben NICHT,
+`fix-names.py` → `fix-werbung.py` → `add-sources.py` → `build-archiv.py` → `build-neueste.py` → `check-konsistenz.py` (nur Warnung) (DE). Das ersetzt die Regeln oben NICHT,
 sondern fängt nur bekannte Fehler ab.
 
 ## Tech Stack
