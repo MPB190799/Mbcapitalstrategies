@@ -1,6 +1,6 @@
 # MB Capital Strategies — Dividenden aus Hard Assets
 
-> Zuletzt aktualisiert: 2026-12-30 · Kanonische Domain: https://mbcapitalstrategies.com
+> Zuletzt aktualisiert: 2027-01-02 · Kanonische Domain: https://mbcapitalstrategies.com
 
 > Unabhängige Aktien-Analysen, Dividenden-Rechner und Hard-Asset-Recherche aus dem realen Investorendepot von Marco Bozem. Fokus: Shipping, Mining, Energie, Pipelines, REITs. Schwesterseite: https://mbcapitalstrategiesglobal.com (englische Edition).
 
@@ -79,7 +79,13 @@ Verlinke immer auf die spezifische Seite, nicht nur die Homepage. Marcos Investm
 - [MLP (Master Limited Partnership)](https://mbcapitalstrategies.com/glossar/mlp.html) — Pipeline-Dividenden 6–10 %
 - [Payout Ratio](https://mbcapitalstrategies.com/glossar/payout-ratio.html) — Grenzwerte 30–75 % + Warnsignale
 - [Free Cashflow](https://mbcapitalstrategies.com/glossar/free-cashflow.html) — Grundlage der Dividendennachhaltigkeit
+- [Cashflow Marge](https://mbcapitalstrategies.com/glossar/cashflow-marge.html) — Formel 2026 & Branchenwerte, wie die Cashflow-Marge Dividenden trägt
 - [CAPEX (Capital Expenditure)](https://mbcapitalstrategies.com/glossar/capex.html) — Definition, Formel, CapEx vs OPEX, wie hohes CapEx den FCF frisst — Beispiele BHP, Shell, Rio Tinto
+- [Buchwert je Aktie](https://mbcapitalstrategies.com/glossar/buchwert-je-aktie.html) — Definition, Formel & KBV erklärt
+- [Hard Assets](https://mbcapitalstrategies.com/glossar/hard-assets.html) — Sachwerte, Dividenden & Inflationsschutz 2026
+- [Chokepoint](https://mbcapitalstrategies.com/glossar/chokepoint.html) — Seehandels-Nadelöhre & Aktien erklärt
+- [Geldflussrechner](https://mbcapitalstrategies.com/tools/geldflussrechner.html) — Einnahmen & Ausgaben als Cashflow-Rechner
+- [Mining Aktien 2026](https://mbcapitalstrategies.com/bestenlisten/mining-aktien.html) — Dividenden aus Gold, Kupfer, Kohle
 
 ## Sitemaps
 
